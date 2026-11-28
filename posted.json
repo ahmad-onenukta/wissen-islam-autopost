@@ -620,5 +620,22 @@
         "video_id": "RNIhMowhozc"
       }
     }
+  },
+  {
+    "id": "054",
+    "brand": "nurwissen",
+    "file": "nurwissen-054-reel.mp4",
+    "media_id": "18187161787437857",
+    "posted_at": "2026-11-28T18:40:18.216Z",
+    "trial": "SS_PERFORMANCE",
+    "results": {
+      "instagram": {
+        "media_id": "18187161787437857",
+        "trial": "SS_PERFORMANCE"
+      },
+      "youtube": {
+        "video_id": "U-Xzik4NViQ"
+      }
+    }
   }
 ]
