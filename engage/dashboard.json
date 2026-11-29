@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T23:58:20.210Z",
+  "generated_at": "2026-11-29T07:12:02.765Z",
   "brands": [
     {
       "slug": "nurwissen",
@@ -20,7 +20,7 @@
         "facebook": ""
       },
       "voice": "robert",
-      "followers": 1402,
+      "followers": 1405,
       "counts": {
         "script": 1,
         "checked": 0,
@@ -33,8 +33,8 @@
       },
       "runway_days": 0,
       "next": null,
-      "views_total": 48965,
-      "avg_views": 1959,
+      "views_total": 49000,
+      "avg_views": 1960,
       "engagement_rate": 7.8
     }
   ],
@@ -83,8 +83,8 @@
       "media_id": "18117667283182445",
       "permalink": "https://www.instagram.com/reel/DgPzIR7hP3s/",
       "metrics": {
-        "views": 1199,
-        "reach": 1069,
+        "views": 1201,
+        "reach": 1073,
         "likes": 50,
         "comments": 1,
         "shares": 5,
@@ -141,8 +141,8 @@
       "media_id": "18115425956156516",
       "permalink": "https://www.instagram.com/reel/DgNOt0WJBBi/",
       "metrics": {
-        "views": 216,
-        "reach": 176,
+        "views": 220,
+        "reach": 178,
         "likes": 0,
         "comments": 1,
         "shares": 1,
@@ -569,7 +569,7 @@
       "media_id": "18158649061503405",
       "permalink": "https://www.instagram.com/reel/Df4iQhsiN9p/",
       "metrics": {
-        "views": 2075,
+        "views": 2076,
         "reach": 1677,
         "likes": 96,
         "comments": 1,
@@ -627,7 +627,7 @@
       "media_id": "18428033140152991",
       "permalink": "https://www.instagram.com/reel/Df0P9tlAtyY/",
       "metrics": {
-        "views": 2367,
+        "views": 2368,
         "reach": 2006,
         "likes": 94,
         "comments": 1,
@@ -890,7 +890,7 @@
       "media_id": "18005572367809798",
       "permalink": "https://www.instagram.com/reel/DfzXAjxFfT2/",
       "metrics": {
-        "views": 2337,
+        "views": 2338,
         "reach": 1990,
         "likes": 111,
         "comments": 1,
@@ -942,7 +942,7 @@
       "media_id": "18106103903528793",
       "permalink": "https://www.instagram.com/reel/Df5O2AmDwdF/",
       "metrics": {
-        "views": 3633,
+        "views": 3635,
         "reach": 3145,
         "likes": 160,
         "comments": 2,
@@ -1057,8 +1057,8 @@
       "media_id": "18048249335823792",
       "permalink": "https://www.instagram.com/reel/DfxYBX5pQlR/",
       "metrics": {
-        "views": 2244,
-        "reach": 1988,
+        "views": 2248,
+        "reach": 1990,
         "likes": 69,
         "comments": 1,
         "shares": 33,
@@ -1339,8 +1339,8 @@
       "media_id": "18030154736696806",
       "permalink": "https://www.instagram.com/reel/Df1-RDGk9BN/",
       "metrics": {
-        "views": 4035,
-        "reach": 3299,
+        "views": 4036,
+        "reach": 3304,
         "likes": 182,
         "comments": 1,
         "shares": 72,
@@ -1397,8 +1397,8 @@
       "media_id": "17969988672230050",
       "permalink": "https://www.instagram.com/reel/Df2stM2F4jw/",
       "metrics": {
-        "views": 324,
-        "reach": 244,
+        "views": 333,
+        "reach": 246,
         "likes": 8,
         "comments": 1,
         "shares": 4,
@@ -1658,7 +1658,7 @@
       "media_id": "18141452479629059",
       "permalink": "https://www.instagram.com/reel/DfsQ6hxmYvx/",
       "metrics": {
-        "views": 8948,
+        "views": 8950,
         "reach": 7049,
         "likes": 229,
         "comments": 11,
@@ -1792,8 +1792,8 @@
       "media_id": "17908314675355394",
       "permalink": "https://www.instagram.com/reel/Df70aU_jcVH/",
       "metrics": {
-        "views": 2398,
-        "reach": 1872,
+        "views": 2401,
+        "reach": 1877,
         "likes": 58,
         "comments": 1,
         "shares": 15,
@@ -2162,8 +2162,8 @@
       "media_id": "18083275460377601",
       "permalink": "https://www.instagram.com/reel/DgFj7hgldDR/",
       "metrics": {
-        "views": 236,
-        "reach": 186,
+        "views": 239,
+        "reach": 188,
         "likes": 2,
         "comments": 1,
         "shares": 0,
@@ -2214,7 +2214,7 @@
       "media_id": "18009979823789606",
       "permalink": "https://www.instagram.com/reel/DgKsTyrsPjA/",
       "metrics": {
-        "views": 1717,
+        "views": 1719,
         "reach": 1438,
         "likes": 54,
         "comments": 1,
@@ -2324,11 +2324,11 @@
   "stats": {
     "account": {
       "username": "nurwissen_official",
-      "followers_count": 1402,
+      "followers_count": 1405,
       "follows_count": 0,
       "media_count": 45,
       "id": "28768435396155579",
-      "at": "2026-11-28T23:58:05.468Z"
+      "at": "2026-11-29T07:11:43.637Z"
     },
     "history": [
       {
@@ -3045,6 +3045,11 @@
         "at": "2026-11-28T23:58:05.468Z",
         "followers": 1402,
         "views_total": 48965
+      },
+      {
+        "at": "2026-11-29T07:11:43.637Z",
+        "followers": 1405,
+        "views_total": 49000
       }
     ],
     "reels": [
@@ -3068,60 +3073,60 @@
         "permalink": "https://www.instagram.com/reel/DgPzIR7hP3s/",
         "posted": "2026-11-27T13:35:26+0000",
         "caption": "Jemand grüßt dich. Ab diesem Moment schuldest du etwas zurüc",
-        "views": 1199,
-        "reach": 1069,
+        "views": 1201,
+        "reach": 1073,
         "likes": 50,
         "comments": 1,
         "shares": 5,
         "saved": 13,
         "total_interactions": 69,
-        "ig_reels_avg_watch_time": 11316,
-        "ig_reels_video_view_total_time": 12199713
+        "ig_reels_avg_watch_time": 11290,
+        "ig_reels_video_view_total_time": 12205081
       },
       {
         "id": "18115425956156516",
         "permalink": "https://www.instagram.com/reel/DgNOt0WJBBi/",
         "posted": "2026-11-26T13:38:51+0000",
         "caption": "Dieser Vers steht auf Plakaten gegen den Islam. Und in den S",
-        "views": 216,
-        "reach": 176,
+        "views": 220,
+        "reach": 178,
         "likes": 0,
         "comments": 1,
         "shares": 1,
         "saved": 1,
         "total_interactions": 3,
-        "ig_reels_avg_watch_time": 7406,
-        "ig_reels_video_view_total_time": 1340518
+        "ig_reels_avg_watch_time": 7441,
+        "ig_reels_video_view_total_time": 1361863
       },
       {
         "id": "18009979823789606",
         "permalink": "https://www.instagram.com/reel/DgKsTyrsPjA/",
         "posted": "2026-11-25T13:59:37+0000",
         "caption": "Es gibt eine Sünde, die selbst der Märtyrer nicht loswird.\n\n",
-        "views": 1717,
+        "views": 1719,
         "reach": 1438,
         "likes": 54,
         "comments": 1,
         "shares": 17,
         "saved": 25,
         "total_interactions": 103,
-        "ig_reels_avg_watch_time": 15322,
-        "ig_reels_video_view_total_time": 22218190
+        "ig_reels_avg_watch_time": 15319,
+        "ig_reels_video_view_total_time": 22229255
       },
       {
         "id": "18083275460377601",
         "permalink": "https://www.instagram.com/reel/DgFj7hgldDR/",
         "posted": "2026-11-23T14:10:17+0000",
         "caption": "DEIN GELD — TEIL 2 VON 8\n\nEs gibt eine Zahl, an der die meis",
-        "views": 236,
-        "reach": 186,
+        "views": 239,
+        "reach": 188,
         "likes": 2,
         "comments": 1,
         "shares": 0,
         "saved": 2,
         "total_interactions": 5,
-        "ig_reels_avg_watch_time": 7673,
-        "ig_reels_video_view_total_time": 1465590
+        "ig_reels_avg_watch_time": 7603,
+        "ig_reels_video_view_total_time": 1467381
       },
       {
         "id": "18035413973681352",
@@ -3218,120 +3223,120 @@
         "permalink": "https://www.instagram.com/reel/Df70aU_jcVH/",
         "posted": "2026-11-19T19:22:07+0000",
         "caption": "Ob Musik erlaubt ist, entscheidet sich an einem einzigen Had",
-        "views": 2398,
-        "reach": 1872,
+        "views": 2401,
+        "reach": 1877,
         "likes": 58,
         "comments": 1,
         "shares": 15,
         "saved": 42,
         "total_interactions": 116,
-        "ig_reels_avg_watch_time": 41091,
-        "ig_reels_video_view_total_time": 80251116
+        "ig_reels_avg_watch_time": 41082,
+        "ig_reels_video_view_total_time": 80356827
       },
       {
         "id": "18106103903528793",
         "permalink": "https://www.instagram.com/reel/Df5O2AmDwdF/",
         "posted": "2026-11-18T19:15:10+0000",
         "caption": "Der Prophet (saw) hat eine Regel gegeben, die aus genau zwei",
-        "views": 3633,
+        "views": 3635,
         "reach": 3145,
         "likes": 160,
         "comments": 2,
         "shares": 58,
         "saved": 46,
         "total_interactions": 277,
-        "ig_reels_avg_watch_time": 16231,
-        "ig_reels_video_view_total_time": 51194680
+        "ig_reels_avg_watch_time": 16222,
+        "ig_reels_video_view_total_time": 51196734
       },
       {
         "id": "18158649061503405",
         "permalink": "https://www.instagram.com/reel/Df4iQhsiN9p/",
         "posted": "2026-11-18T12:45:33+0000",
         "caption": "Jede Nacht geht ein Fenster auf — immer zur gleichen Zeit. U",
-        "views": 2075,
+        "views": 2076,
         "reach": 1677,
         "likes": 96,
         "comments": 1,
         "shares": 45,
         "saved": 36,
         "total_interactions": 186,
-        "ig_reels_avg_watch_time": 19807,
-        "ig_reels_video_view_total_time": 34028796
+        "ig_reels_avg_watch_time": 19796,
+        "ig_reels_video_view_total_time": 34030425
       },
       {
         "id": "17969988672230050",
         "permalink": "https://www.instagram.com/reel/Df2stM2F4jw/",
         "posted": "2026-11-17T19:38:30+0000",
         "caption": "„Der Mensch ist auf der Religion seines engen Freundes — so ",
-        "views": 324,
-        "reach": 244,
+        "views": 333,
+        "reach": 246,
         "likes": 8,
         "comments": 1,
         "shares": 4,
         "saved": 1,
         "total_interactions": 14,
-        "ig_reels_avg_watch_time": 10289,
-        "ig_reels_video_view_total_time": 2572360
+        "ig_reels_avg_watch_time": 10513,
+        "ig_reels_video_view_total_time": 2649505
       },
       {
         "id": "18030154736696806",
         "permalink": "https://www.instagram.com/reel/Df1-RDGk9BN/",
         "posted": "2026-11-17T12:52:35+0000",
         "caption": "Es gibt einen Satz, den Muslime sagen, wenn jemand stirbt. A",
-        "views": 4035,
-        "reach": 3299,
+        "views": 4036,
+        "reach": 3304,
         "likes": 182,
         "comments": 1,
         "shares": 72,
         "saved": 54,
         "total_interactions": 322,
-        "ig_reels_avg_watch_time": 26191,
-        "ig_reels_video_view_total_time": 87453785
+        "ig_reels_avg_watch_time": 26186,
+        "ig_reels_video_view_total_time": 87461549
       },
       {
         "id": "18428033140152991",
         "permalink": "https://www.instagram.com/reel/Df0P9tlAtyY/",
         "posted": "2026-11-16T20:48:53+0000",
         "caption": "Er verliert sein Vermögen, seine Kinder, seine Gesundheit. U",
-        "views": 2367,
+        "views": 2368,
         "reach": 2006,
         "likes": 94,
         "comments": 1,
         "shares": 17,
         "saved": 28,
         "total_interactions": 145,
-        "ig_reels_avg_watch_time": 25508,
-        "ig_reels_video_view_total_time": 51553178
+        "ig_reels_avg_watch_time": 25486,
+        "ig_reels_video_view_total_time": 51559251
       },
       {
         "id": "18005572367809798",
         "permalink": "https://www.instagram.com/reel/DfzXAjxFfT2/",
         "posted": "2026-11-16T12:31:13+0000",
         "caption": "Du kannst Sadaqa geben, ohne einen Cent zu haben.\n\n„Dein Läc",
-        "views": 2337,
+        "views": 2338,
         "reach": 1990,
         "likes": 111,
         "comments": 1,
         "shares": 36,
         "saved": 32,
         "total_interactions": 189,
-        "ig_reels_avg_watch_time": 15373,
-        "ig_reels_video_view_total_time": 31268731
+        "ig_reels_avg_watch_time": 15369,
+        "ig_reels_video_view_total_time": 31276151
       },
       {
         "id": "18048249335823792",
         "permalink": "https://www.instagram.com/reel/DfxYBX5pQlR/",
         "posted": "2026-11-15T18:01:29+0000",
         "caption": "Ein Mann fragt den Propheten (saw): Wer verdient es am meist",
-        "views": 2244,
-        "reach": 1988,
+        "views": 2248,
+        "reach": 1990,
         "likes": 69,
         "comments": 1,
         "shares": 33,
         "saved": 17,
         "total_interactions": 123,
-        "ig_reels_avg_watch_time": 17247,
-        "ig_reels_video_view_total_time": 34218160
+        "ig_reels_avg_watch_time": 17231,
+        "ig_reels_video_view_total_time": 34222721
       },
       {
         "id": "17915237094482339",
@@ -3383,15 +3388,15 @@
         "permalink": "https://www.instagram.com/reel/DfsQ6hxmYvx/",
         "posted": "2026-11-13T18:23:47+0000",
         "caption": "Du willst ein Haus kaufen. In Deutschland führt praktisch je",
-        "views": 8948,
+        "views": 8950,
         "reach": 7049,
         "likes": 229,
         "comments": 11,
         "shares": 137,
         "saved": 126,
         "total_interactions": 518,
-        "ig_reels_avg_watch_time": 33163,
-        "ig_reels_video_view_total_time": 240865007
+        "ig_reels_avg_watch_time": 33150,
+        "ig_reels_video_view_total_time": 240874281
       },
       {
         "id": "18120562949074138",
@@ -3488,8 +3493,8 @@
   "health": {
     "min_runway": 3,
     "last_post": "2026-11-28T18:40:18.216Z",
-    "last_post_hours": 5,
-    "last_engage": "2026-11-28T23:58:05.468Z",
+    "last_post_hours": 13,
+    "last_engage": "2026-11-29T07:11:43.637Z",
     "last_engage_hours": 0,
     "scripts_total": 48,
     "videos_ready": 0,
