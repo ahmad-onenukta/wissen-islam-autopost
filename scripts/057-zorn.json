@@ -1,0 +1,78 @@
+{
+  "id": "057",
+  "thema": "Alltag",
+  "title": "Zorn zurückhalten steht im Koran als Rang, nicht als Schwäche",
+  "hook": "Jemand macht dich wütend. Und du schluckst es runter.",
+  "appeal": "Jemand macht dich wütend. Welcher der beiden Schritte fällt dir schwerer?",
+  "caption": "Jemand macht dich wütend. Und du schluckst es runter.\n\nDer Koran beschreibt die Gottesfürchtigen — und nennt dabei zwei Schritte, die oft als einer gelesen werden.\n\n„Die ihren Zorn zurückhalten und den Menschen verzeihen.\" (3:134, andere Zählung 3:135)\n\nErst zurückhalten, dann verzeihen. Zurückhalten heißt nicht, dass der Zorn verschwunden ist — er ist da, er kommt nur nicht heraus. Verzeihen ist der zweite, eigene Schritt.\n\nDer Satz steht zwischen zwei anderen Eigenschaften: dem Geben in guten und in schweren Zeiten, und dem Vergeben.\n\nQuellen: Koran 3:134 (andere Zählung 3:135)\n\n#islam #koran #muslim #wissen #deutsch",
+  "first_comment": "Zurückhalten und verzeihen sind zwei verschiedene Schritte. Welcher fällt dir schwerer?",
+  "thumb_offset": 2000,
+  "vo_full": "Jemand macht dich wütend. Und du schluckst es runter. [pause] Genau das steht im Koran als Eigenschaft. Nicht als Schwäche, sondern als Rang. [pause] Die ihren Zorn zurückhalten und den Menschen verzeihen. Sure drei, Vers hundertvierunddreißig. [pause] Zwei Schritte stehen da, nicht einer. Erst zurückhalten. Dann verzeihen. [pause] Zurückhalten heißt nicht, dass der Zorn weg ist. Er ist da. Er kommt nur nicht raus. [pause] Der Vers verlangt nicht, nichts zu fühlen. Er verlangt, es nicht an anderen auszulassen. [pause] Und das Verzeihen gilt den Menschen allgemein. Nicht nur denen, die sich entschuldigen. [pause] Der Vers steht mitten in einer Beschreibung der Gottesfürchtigen. Zwischen Geben und Vergeben. [pause] Jemand macht dich wütend. Welcher der beiden Schritte fällt dir schwerer?",
+  "sources": [
+    "Koran 3:134 (andere Zählung 3:135)"
+  ],
+  "blocks": [
+    {
+      "top": "Jemand macht dich wütend.",
+      "big": "Und du schluckst es *runter*.",
+      "visual": "none"
+    },
+    {
+      "top": "Genau das steht im Koran als *Eigenschaft*.",
+      "big": "Nicht als Schwäche, sondern als *Rang*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Die ihren Zorn zurückhalten und den Menschen verzeihen.",
+      "big": "Sure drei, Vers *hundertvierunddreißig*.",
+      "visual": "ayah",
+      "ar": "*وَٱلْكَـٰظِمِينَ ٱلْغَيْظَ* وَٱلْعَافِينَ عَنِ ٱلنَّاسِ",
+      "de": "Die ihren Zorn zurückhalten und den Menschen verzeihen.",
+      "ref": "SURE 3 · VERS 134"
+    },
+    {
+      "top": "Zwei Schritte stehen da, nicht einer.",
+      "big": "Erst zurückhalten. Dann *verzeihen*.",
+      "visual": "slider"
+    },
+    {
+      "top": "Zurückhalten heißt nicht, dass der Zorn weg ist.",
+      "big": "Er ist da. Er kommt nur nicht *raus*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Der Vers verlangt nicht, nichts zu fühlen.",
+      "big": "Er verlangt, es nicht an anderen *auszulassen*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Und das Verzeihen gilt den Menschen allgemein.",
+      "big": "Nicht nur denen, die sich *entschuldigen*.",
+      "visual": "slider"
+    },
+    {
+      "top": "Der Vers steht mitten in einer Beschreibung der Gottesfürchtigen.",
+      "big": "Zwischen Geben und *Vergeben*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Jemand macht dich wütend.",
+      "big": "Welcher der beiden Schritte fällt dir *schwerer*?",
+      "visual": "question"
+    },
+    {
+      "top": "",
+      "big": "",
+      "visual": "sources",
+      "sources": [
+        "Koran 3:134 (andere Zählung 3:135)"
+      ]
+    }
+  ],
+  "handle": "@nurwissen_official",
+  "theme": "dark",
+  "captions": false,
+  "variant": "A-essay-wordsync",
+  "align": "left",
+  "voice": "robert"
+}

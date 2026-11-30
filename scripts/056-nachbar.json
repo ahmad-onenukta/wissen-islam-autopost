@@ -1,0 +1,78 @@
+{
+  "id": "056",
+  "thema": "Alltag",
+  "title": "Der Koran nennt den Nachbarn zweimal — auch den fremden",
+  "hook": "Dein Nachbar grüßt seit Jahren nicht zurück. Der Koran nennt ihn trotzdem zweimal.",
+  "appeal": "Dein Nachbar grüßt nicht zurück. Grüßt du weiter?",
+  "caption": "Dein Nachbar grüßt seit Jahren nicht zurück. Der Koran nennt ihn trotzdem zweimal.\n\nDer Vers zählt auf, wem Gutes zu tun ist — und nennt den Nachbarn zweimal: den verwandten und den fremden.\n\n„Und dem Nachbarn, der verwandt ist, und dem Nachbarn, der fremd ist.\" (4:36, andere Zählung 4:37)\n\nDer fremde Nachbar steht dabei nicht hinter der Verwandtschaft, sondern daneben. Und der Vers stellt keine Bedingung: nicht, ob der Nachbar freundlich ist, nicht, ob er es verdient hat.\n\nIn derselben Aufzählung stehen die Eltern, die Verwandten, die Waisen und die Armen.\n\nQuellen: Koran 4:36 (andere Zählung 4:37)\n\n#islam #koran #muslim #wissen #deutsch",
+  "first_comment": "Hast du einen Nachbarn, mit dem es schwierig ist? Schreib, wie du damit umgehst.",
+  "thumb_offset": 2000,
+  "vo_full": "Dein Nachbar grüßt seit Jahren nicht zurück. Der Koran nennt ihn trotzdem zweimal. [pause] Einmal den Nachbarn, der verwandt ist. Und einmal den, der dir fremd ist. [pause] Und dem Nachbarn, der verwandt ist, und dem Nachbarn, der fremd ist. Sure vier, Vers sechsunddreißig. [pause] Der Vers stellt den Fremden neben die Verwandtschaft. Nicht darunter, sondern daneben. [pause] Und er fragt nicht, ob der Nachbar es verdient hat. Er fragt nur, ob er dein Nachbar ist. [pause] Dabei nennt der Vers keine Religion. Er sagt nur: dein Nachbar. [pause] In derselben Liste stehen die Eltern, die Waisen und die Armen. Der Nachbar steht in dieser Reihe. [pause] In derselben Liste stehen auch Reisende und die, die von dir abhängen. Sie reicht weit über die Familie hinaus. [pause] Dein Nachbar grüßt nicht zurück. Grüßt du weiter?",
+  "sources": [
+    "Koran 4:36 (andere Zählung 4:37)"
+  ],
+  "blocks": [
+    {
+      "top": "Dein Nachbar grüßt seit Jahren nicht zurück.",
+      "big": "Der Koran nennt ihn trotzdem *zweimal*.",
+      "visual": "none"
+    },
+    {
+      "top": "Einmal den Nachbarn, der verwandt ist.",
+      "big": "Und einmal den, der dir *fremd* ist.",
+      "visual": "compare"
+    },
+    {
+      "top": "Und dem Nachbarn, der verwandt ist, und dem Nachbarn, der fremd ist.",
+      "big": "Sure vier, Vers *sechsunddreißig*.",
+      "visual": "ayah",
+      "ar": "*وَٱلْجَارِ ذِى ٱلْقُرْبَىٰ* وَٱلْجَارِ ٱلْجُنُبِ",
+      "de": "Und dem Nachbarn, der verwandt ist, und dem Nachbarn, der fremd ist.",
+      "ref": "SURE 4 · VERS 36"
+    },
+    {
+      "top": "Der Vers stellt den Fremden neben die Verwandtschaft.",
+      "big": "Nicht darunter, sondern *daneben*.",
+      "visual": "slider"
+    },
+    {
+      "top": "Und er fragt nicht, ob der Nachbar es verdient hat.",
+      "big": "Er fragt nur, ob er dein Nachbar *ist*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Dabei nennt der Vers keine Religion.",
+      "big": "Er sagt nur: dein *Nachbar*.",
+      "visual": "compare"
+    },
+    {
+      "top": "In derselben Liste stehen die Eltern, die Waisen und die Armen.",
+      "big": "Der Nachbar steht in dieser *Reihe*.",
+      "visual": "compare"
+    },
+    {
+      "top": "In derselben Liste stehen auch Reisende und die, die von dir abhängen.",
+      "big": "Sie reicht weit über die Familie *hinaus*.",
+      "visual": "slider"
+    },
+    {
+      "top": "Dein Nachbar grüßt nicht zurück.",
+      "big": "Grüßt du *weiter*?",
+      "visual": "question"
+    },
+    {
+      "top": "",
+      "big": "",
+      "visual": "sources",
+      "sources": [
+        "Koran 4:36 (andere Zählung 4:37)"
+      ]
+    }
+  ],
+  "handle": "@nurwissen_official",
+  "theme": "dark",
+  "captions": false,
+  "variant": "A-essay-wordsync",
+  "align": "left",
+  "voice": "robert"
+}
