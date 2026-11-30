@@ -7,18 +7,18 @@
     "grund": "vom Nutzer verworfen - darf nicht veroeffentlicht werden"
   },
   {
-    "op": "pause",
+    "op": "resume",
     "brand": "nurwissen",
     "id": "053",
-    "at": "2026-11-27T17:50:00.000Z",
-    "grund": "Meta-Hook ueber den Kanal - als Trial Reel an Nicht-Follower verschenkt. Bleibt liegen, kann spaeter regulaer laufen."
+    "at": "2026-11-30T08:50:00.000Z",
+    "grund": "Queue war leer, zwei Tage ohne Post. Laeuft heute Abend."
   },
   {
     "op": "move",
     "brand": "nurwissen",
-    "id": "054",
-    "at": "2026-11-27T17:50:00.000Z",
-    "publish_at": "2026-11-28T18:00:00.000Z",
-    "grund": "erstes echtes Trial Reel"
+    "id": "053",
+    "at": "2026-11-30T08:50:00.000Z",
+    "publish_at": "2026-11-30T18:00:00.000Z",
+    "grund": "Slot heute 19:00 Berlin statt des abgelaufenen Termins"
   }
 ]
