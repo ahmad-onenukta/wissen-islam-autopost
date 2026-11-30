@@ -157,6 +157,21 @@ try {
     // stats.history - tragfaehig, solange genau ein Reel pro Tag laeuft.
     reels.push({ id: m.id, permalink: m.permalink, posted: m.timestamp, caption: (m.caption || "").slice(0, 60), ...ins });
   }
+  // Konto-Trichter. Ohne diese Zahlen ist die Frage "warum gehen wir nicht
+  // viral" nicht beantwortbar: Reel-Insights zeigen Reichweite, aber nicht,
+  // wie viele davon aufs Profil gehen und dort auf Folgen tippen. Genau
+  // dazwischen liegt der Verlust (Stand 30.11.: 92 Reach je Follower).
+  // Eigener Aufruf, damit ein nicht unterstuetzter Metrikname den Rest nicht
+  // mitreisst - wie bei follows/profile_visits je Reel, die es nicht gibt.
+  try {
+    const t = await api(`${USER}/insights`, {
+      metric: "reach,profile_views,accounts_engaged,total_interactions",
+      metric_type: "total_value", period: "day" });
+    const tag = {};
+    for (const d of t.data || []) tag[d.name] = d.total_value?.value ?? d.values?.[0]?.value ?? null;
+    stats.konto_tag = { ...tag, at: now };
+    stats.trichter = (stats.trichter || []).concat([{ at: now, followers: acc.followers_count, ...tag }]).slice(-200);
+  } catch (e) { console.log("Konto-Insights uebersprungen:", String(e.message).slice(0, 180)); }
   stats.account = { ...acc, at: now };
   stats.reels = reels;
   stats.history.push({ at: now, followers: acc.followers_count, views_total: reels.reduce((s, r) => s + (r.views || 0), 0) });
@@ -170,7 +185,8 @@ write("engage/state.json", state);
 write("engage/inbox.json", inbox.filter(i => i.status !== "done").slice(-300));
 write("engage/outbox.json", outbox.filter(o => o.status === "pending" || (o.sent_at && o.sent_at > new Date(Date.now() - 7 * 864e5).toISOString())));
 write("engage/stats.json", stats);
-console.log("Follower:", stats.account?.followers_count, "| Reels:", stats.reels?.length);
+console.log("Follower:", stats.account?.followers_count, "| Reels:", stats.reels?.length,
+  "| Profilaufrufe heute:", stats.konto_tag?.profile_views ?? "-");
 
 // ---------- Archiv-Befehle anwenden ------------------------------------------
 // "archive"/"unarchive" aus dem Dashboard. Die Liste liegt in engage/, weil dieser
