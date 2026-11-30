@@ -1,0 +1,81 @@
+{
+  "id": "055",
+  "thema": "Geld",
+  "title": "Der Vers über unbezahlte Schulden richtet sich an den Gläubiger",
+  "hook": "Du hast jemandem Geld geliehen. Und er zahlt nicht zurück.",
+  "appeal": "Wie lange würdest du warten?",
+  "caption": "Du hast jemandem Geld geliehen. Und er zahlt nicht zurück.\n\nDer Koran hat dazu einen Satz — und der richtet sich an den Gläubiger, nicht an den Schuldner.\n\n„Und wenn einer in Schwierigkeiten ist, dann Aufschub, bis es ihm leichter fällt. Und dass ihr sie erlasst, ist besser für euch, wenn ihr es nur wüsstet.\" (2:280, andere Zählung 2:281)\n\nAufschub steht da nicht als Empfehlung, sondern als Anweisung. Und wer kann, erlässt die Schuld ganz.\n\nWichtig: Der Vers spricht von echter Not. Er nimmt dem Schuldner nicht die Pflicht, zurückzuzahlen, und wer zahlen könnte und es nicht tut, kann sich darauf nicht berufen.\n\nWie lange würdest du warten?\n\nQuellen: Koran 2:280 (andere Zählung 2:281)\n\n#islam #koran #muslim #wissen #deutsch",
+  "first_comment": "Der Vers spricht von echter Zahlungsunfähigkeit — nicht von jemandem, der zahlen könnte. Wie lange hast du schon gewartet?",
+  "thumb_offset": 2000,
+  "vo_full": "Du hast jemandem Geld geliehen. Und er zahlt nicht zurück. [pause] Der Koran hat dazu einen Satz. Und der richtet sich an dich. Nicht an ihn. [pause] Und wenn einer in Schwierigkeiten ist, dann gewährt Aufschub, bis es ihm leichter fällt. Sure zwei, Vers zweihundertachtzig. [pause] Aufschub ist hier keine Empfehlung. Er steht da als Anweisung. [pause] Und wer kann, geht einen Schritt weiter. Er erlässt die Schuld ganz. [pause] Und dass ihr sie erlasst, ist besser für euch. Wenn ihr es nur wüsstet. [pause] Zwei Wege stehen da also offen. Warten — oder ganz streichen. [pause] Dabei bleibt die Schuld eine Schuld. Der Vers spricht von Not, nicht von Unwillen. [pause] Du hast jemandem Geld geliehen. Wie lange würdest du warten?",
+  "sources": [
+    "Koran 2:280 (andere Zählung 2:281)"
+  ],
+  "blocks": [
+    {
+      "top": "Du hast jemandem Geld geliehen.",
+      "big": "Und er zahlt nicht *zurück*.",
+      "visual": "none"
+    },
+    {
+      "top": "Der Koran hat dazu einen Satz.",
+      "big": "Und der richtet sich an *dich*. Nicht an ihn.",
+      "visual": "compare"
+    },
+    {
+      "top": "Und wenn einer in Schwierigkeiten ist, dann gewährt Aufschub, bis es ihm leichter fällt.",
+      "big": "Sure zwei, Vers *zweihundertachtzig*.",
+      "visual": "ayah",
+      "ar": "وَإِن كَانَ ذُو عُسْرَةٍ *فَنَظِرَةٌ إِلَىٰ مَيْسَرَةٍ*",
+      "de": "Und wenn einer in Schwierigkeiten ist, dann Aufschub, bis es ihm leichter fällt.",
+      "ref": "SURE 2 · VERS 280"
+    },
+    {
+      "top": "Aufschub ist hier keine Empfehlung.",
+      "big": "Er steht da als *Anweisung*.",
+      "visual": "none"
+    },
+    {
+      "top": "Und wer kann, geht einen Schritt weiter.",
+      "big": "Er erlässt die Schuld *ganz*.",
+      "visual": "slider"
+    },
+    {
+      "top": "Und dass ihr sie erlasst, ist besser für euch.",
+      "big": "Wenn ihr es nur *wüsstet*.",
+      "visual": "ayah",
+      "ar": "*وَأَن تَصَدَّقُوا۟ خَيْرٌ لَّكُمْ* ۖ إِن كُنتُمْ تَعْلَمُونَ",
+      "de": "Und dass ihr sie erlasst, ist besser für euch, wenn ihr es nur wüsstet.",
+      "ref": "SURE 2 · VERS 280"
+    },
+    {
+      "top": "Zwei Wege stehen da also offen.",
+      "big": "Warten — oder ganz *streichen*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Dabei bleibt die Schuld eine Schuld.",
+      "big": "Der Vers spricht von Not, nicht von *Unwillen*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Du hast jemandem Geld geliehen.",
+      "big": "Wie lange würdest du *warten*?",
+      "visual": "question"
+    },
+    {
+      "top": "",
+      "big": "",
+      "visual": "sources",
+      "sources": [
+        "Koran 2:280 (andere Zählung 2:281)"
+      ]
+    }
+  ],
+  "handle": "@nurwissen_official",
+  "theme": "dark",
+  "captions": false,
+  "variant": "A-essay-wordsync",
+  "align": "left",
+  "voice": "robert"
+}
