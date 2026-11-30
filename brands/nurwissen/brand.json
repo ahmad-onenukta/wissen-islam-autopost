@@ -15,10 +15,11 @@
   ],
   "schedule": {
     "slots_berlin": [
+      "13:00",
       "19:00"
     ],
     "slot_berlin": "19:00",
-    "per_day": 1
+    "per_day": 2
   },
   "renderer": {
     "composition": "Essay",
@@ -72,7 +73,7 @@
     ]
   },
   "reach_regeln": {
-    "hinweis": "Messung 26.11.: Haltezeit >=20s -> Median 3984 Views, 12-20s -> 2112, <12s -> 225. Die Kante liegt bei 12 Sekunden.",
+    "hinweis": "Messung 30.11.: Reach-Median 1.990 bis 19.11., 190 ab 20.11. - bei zu dem Zeitpunkt unveraenderter Taktung von 2/Tag. Der Einbruch kam vom Inhalt (Apologetik, Serien-Label), nicht von der Frequenz.",
     "hashtags_nur_eigene_nische": true,
     "keine_fremdnischen_tags": [
       "#gta6",
@@ -115,10 +116,12 @@
         "Mehrteiler, die sich als Mehrteiler ankuendigen",
         "reine Vers-Erklaerung ohne Lage des Zuschauers"
       ]
-    }
+    },
+    "queue_mindestbestand": 4
   },
   "env_prefix": "NURWISSEN",
   "active": true,
-  "trial": true,
-  "trial_hinweis": "Testphase: jedes Reel laeuft als Trial Reel (nur Nicht-Follower), damit der neue Look an fremdem Publikum gemessen wird. Nach der Auswertung auf false setzen."
+  "trial": false,
+  "trial_hinweis": "Aus. Trial Reels deckeln die Reichweite (054: 103 Reach als Trial gegen 185 regulaer), und story.mjs spielt jedes Reel eine Stunde spaeter ohnehin als Story an alle Follower - damit ist ein Trial kein Trial. Erst Basis-Reichweite zurueck, dann wieder testen.",
+  "trial_voraussetzung": "Vor dem naechsten Trial-Versuch story.mjs fuer Trial-Reels aussetzen."
 }
