@@ -15,11 +15,11 @@
   ],
   "schedule": {
     "slots_berlin": [
-      "13:00",
       "19:00"
     ],
     "slot_berlin": "19:00",
-    "per_day": 2
+    "per_day": 1,
+    "hinweis": "Ein Reel pro Tag, hoechste Qualitaet. Von Noman am 30.11.2026 entschieden. Menge war nie der Hebel: der Reichweiten-Einbruch am 20.11. ist bei zwei Reels pro Tag passiert."
   },
   "renderer": {
     "composition": "Essay",
@@ -87,6 +87,7 @@
     ],
     "hook_regel": "Erster Satz beschreibt die Lage des Zuschauers, nicht das Thema. Form: 'Du <konkrete Lage>.' + ein Satz, der daran etwas kippt. Keine Meta-Ansage ueber Kanal oder Reel, kein Zitat als Einstieg, keine Aussage ueber den Islam als ersten Satz.",
     "abbruch_schwelle_sekunden": 12,
+    "schlussfrage_regel": "Die letzte Karte stellt eine Frage, die aus eigener Erfahrung beantwortbar ist, nicht aus Wissen. Das treibt Kommentare: die beiden Spitzenreels haben 137 und 117 Shares bei 126 und 110 Saves.",
     "hook_belege": {
       "traegt": [
         "Du willst ein Haus kaufen (8904 Views, 33,2 s)",
