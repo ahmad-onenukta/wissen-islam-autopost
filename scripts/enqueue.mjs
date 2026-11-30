@@ -8,8 +8,27 @@ const brand = loadBrand(brandArg || process.env.BRAND || DEFAULT_BRAND);
 const scriptPath = [`brands/${brand.slug}/scripts`, "scripts"]
   .filter(d => fs.existsSync(d))
   .flatMap(d => fs.readdirSync(d).filter(f => (f === `${id}.json` || f.startsWith(id + "-")) && f.endsWith(".json")).map(f => `${d}/${f}`))[0];
+if (!scriptPath) { console.error(`ABBRUCH: kein Script zu ${id} gefunden.`); process.exit(1); }
 const script = JSON.parse(fs.readFileSync(scriptPath, "utf8"));
-const queue  = JSON.parse(fs.readFileSync("queue.json", "utf8"));
+
+// Ohne Caption geht kein Reel raus. Am 28.11. ist 054 ohne Text, ohne Quellen
+// und ohne den Vorbehalt zu den Rechtsschulen online gegangen, weil hier ein
+// Script-Objekt ankam, dem caption, thema und title fehlten - und der Eintrag
+// wurde trotzdem geschrieben (JSON.stringify laesst undefined einfach weg).
+// Ein Reel ist nicht zurueckzunehmen, ein fehlgeschlagener Lauf schon.
+const fehlt = ["caption", "vo_full", "blocks"].filter(k => {
+  const v = script[k];
+  return v == null || (typeof v === "string" && !v.trim()) || (Array.isArray(v) && !v.length);
+});
+if (!script.thema && !script.title) fehlt.push("thema/title");
+if (fehlt.length) {
+  console.error(`ABBRUCH: ${scriptPath} fehlt: ${fehlt.join(", ")}.`
+    + " Ohne Caption wuerde das Reel ohne Text, Quellen und Vorbehalt veroeffentlicht."
+    + ` Gelesene Felder: ${Object.keys(script).join(", ") || "keine"}`);
+  process.exit(1);
+}
+
+const queue = JSON.parse(fs.readFileSync("queue.json", "utf8"));
 if (queue.some(q => q.id === id && (q.brand || DEFAULT_BRAND) === brand.slug)) {
   console.log(`Reel ${id} (${brand.slug}) ist schon in der Queue.`); process.exit(0);
 }
@@ -57,7 +76,7 @@ fs.copyFileSync(mp4, `videos/${file}`);
 queue.push({
   id, brand: brand.slug, file, publish_at: next.toISOString(), status: "ready",
   targets: brand.targets || ["instagram"],
-  caption: script.caption || script.title,
+  caption: script.caption,
   first_comment: script.first_comment || brand.caption?.cta || "",
   thumb_offset: script.thumb_offset ?? 3000,
 });
