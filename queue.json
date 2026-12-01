@@ -1056,14 +1056,27 @@
     "brand": "nurwissen",
     "file": "nurwissen-055-geld.mp4",
     "publish_at": "2026-11-30T18:00:00.000Z",
-    "status": "ready",
+    "status": "posted",
     "targets": [
       "instagram",
       "youtube"
     ],
     "caption": "Du hast jemandem Geld geliehen. Und er zahlt nicht zurück.\n\nDer Koran hat dazu einen Satz — und der richtet sich an den Gläubiger, nicht an den Schuldner.\n\n„Und wenn einer in Schwierigkeiten ist, dann Aufschub, bis es ihm leichter fällt. Und dass ihr sie erlasst, ist besser für euch, wenn ihr es nur wüsstet.\" (2:280, andere Zählung 2:281)\n\nAufschub steht da nicht als Empfehlung, sondern als Anweisung. Und wer kann, erlässt die Schuld ganz.\n\nWichtig: Der Vers spricht von echter Not. Er nimmt dem Schuldner nicht die Pflicht, zurückzuzahlen, und wer zahlen könnte und es nicht tut, kann sich darauf nicht berufen.\n\nWie lange würdest du warten?\n\nQuellen: Koran 2:280 (andere Zählung 2:281)\n\n#islam #koran #muslim #wissen #deutsch",
     "first_comment": "Der Vers spricht von echter Zahlungsunfähigkeit — nicht von jemandem, der zahlen könnte. Wie lange hast du schon gewartet?",
-    "thumb_offset": 2000
+    "thumb_offset": 2000,
+    "results": {
+      "instagram": {
+        "media_id": "18136578505749655",
+        "trial": false
+      },
+      "youtube": {
+        "video_id": "AwMTkjx4I_4"
+      }
+    },
+    "media_id": "18136578505749655",
+    "first_comment_id": "18080029862762186",
+    "youtube_id": "AwMTkjx4I_4",
+    "posted_at": "2026-12-01T04:17:16.048Z"
   },
   {
     "id": "056",

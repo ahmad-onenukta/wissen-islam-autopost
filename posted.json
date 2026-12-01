@@ -654,5 +654,22 @@
         "video_id": "7Rtfby1rfSM"
       }
     }
+  },
+  {
+    "id": "055",
+    "brand": "nurwissen",
+    "file": "nurwissen-055-geld.mp4",
+    "media_id": "18136578505749655",
+    "posted_at": "2026-12-01T04:17:16.048Z",
+    "trial": false,
+    "results": {
+      "instagram": {
+        "media_id": "18136578505749655",
+        "trial": false
+      },
+      "youtube": {
+        "video_id": "AwMTkjx4I_4"
+      }
+    }
   }
 ]
