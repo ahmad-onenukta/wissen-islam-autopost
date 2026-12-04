@@ -1,32 +1,51 @@
 // Fertiges Video in videos/ + Eintrag in queue.json (naechster freier Slot DIESER Brand)
 // Aufruf: node scripts/enqueue.mjs <id> <mp4-pfad> [brand]
 import fs from "node:fs";
-import { loadBrand, DEFAULT_BRAND } from "../lib/brand.mjs";
+import { loadBrand, secret, DEFAULT_BRAND } from "../lib/brand.mjs";
 
 const [id, mp4, brandArg] = process.argv.slice(2);
 const brand = loadBrand(brandArg || process.env.BRAND || DEFAULT_BRAND);
-const scriptPath = [`brands/${brand.slug}/scripts`, "scripts"]
-  .filter(d => fs.existsSync(d))
-  .flatMap(d => fs.readdirSync(d).filter(f => (f === `${id}.json` || f.startsWith(id + "-")) && f.endsWith(".json")).map(f => `${d}/${f}`))[0];
-if (!scriptPath) { console.error(`ABBRUCH: kein Script zu ${id} gefunden.`); process.exit(1); }
-const script = JSON.parse(fs.readFileSync(scriptPath, "utf8"));
 
-// Ohne Caption geht kein Reel raus. Am 28.11. ist 054 ohne Text, ohne Quellen
-// und ohne den Vorbehalt zu den Rechtsschulen online gegangen, weil hier ein
-// Script-Objekt ankam, dem caption, thema und title fehlten - und der Eintrag
-// wurde trotzdem geschrieben (JSON.stringify laesst undefined einfach weg).
-// Ein Reel ist nicht zurueckzunehmen, ein fehlgeschlagener Lauf schon.
-const fehlt = ["caption", "vo_full", "blocks"].filter(k => {
-  const v = script[k];
-  return v == null || (typeof v === "string" && !v.trim()) || (Array.isArray(v) && !v.length);
-});
-if (!script.thema && !script.title) fehlt.push("thema/title");
-if (fehlt.length) {
-  console.error(`ABBRUCH: ${scriptPath} fehlt: ${fehlt.join(", ")}.`
-    + " Ohne Caption wuerde das Reel ohne Text, Quellen und Vorbehalt veroeffentlicht."
-    + ` Gelesene Felder: ${Object.keys(script).join(", ") || "keine"}`);
+// Ein Script muss diese Felder haben. Ohne caption ginge das Reel ohne Text,
+// Quellen und Vorbehalt online - das ist am 28.11. mit 054 passiert.
+const PFLICHT = ["caption", "vo_full", "blocks"];
+const istScript = o => o && typeof o === "object"
+  && PFLICHT.every(k => {
+    const v = o[k];
+    return v != null && !(typeof v === "string" && !v.trim()) && !(Array.isArray(v) && !v.length);
+  })
+  && (o.thema || o.title);
+
+// Die Produktion legt beim Voice-Over scripts/<id>-words.json ab (Scribe-
+// Zeitstempel). Die beginnt ebenfalls mit "<id>-" und stand alphabetisch vor
+// dem eigentlichen Script, wenn dessen Name mit x, y oder z anfing - "words"
+// vor "zorn", "words" vor "zakat". Darum wird sie hier ausgeschlossen, und
+// zusaetzlich jede Datei, die nicht wie ein Script aussieht.
+const kandidaten = [`brands/${brand.slug}/scripts`, "scripts"]
+  .filter(d => fs.existsSync(d))
+  .flatMap(d => fs.readdirSync(d)
+    .filter(f => (f === `${id}.json` || f.startsWith(id + "-")) && f.endsWith(".json"))
+    .filter(f => !/-words\.json$/.test(f) && !/-(align|events|audio|meta)\.json$/.test(f))
+    .sort()
+    .map(f => `${d}/${f}`));
+
+let scriptPath = null, script = null;
+const verworfen = [];
+for (const p of kandidaten) {
+  let o = null;
+  try { o = JSON.parse(fs.readFileSync(p, "utf8")); }
+  catch (e) { verworfen.push(`${p} (nicht lesbar: ${e.message.slice(0, 60)})`); continue; }
+  if (istScript(o)) { scriptPath = p; script = o; break; }
+  verworfen.push(`${p} (Felder: ${Object.keys(o || {}).join(", ").slice(0, 120)})`);
+}
+if (!script) {
+  console.error(`ABBRUCH: kein brauchbares Script zu ${id} gefunden.`
+    + ` Geprueft: ${kandidaten.join(", ") || "keine Datei"}.`
+    + (verworfen.length ? ` Verworfen: ${verworfen.join(" | ")}` : "")
+    + " Ein Script braucht caption, vo_full, blocks und thema/title.");
   process.exit(1);
 }
+console.log(`Script: ${scriptPath}`);
 
 const queue = JSON.parse(fs.readFileSync("queue.json", "utf8"));
 if (queue.some(q => q.id === id && (q.brand || DEFAULT_BRAND) === brand.slug)) {
