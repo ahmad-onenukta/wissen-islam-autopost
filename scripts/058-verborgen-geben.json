@@ -1,0 +1,73 @@
+{
+  "id": "058",
+  "thema": "Geld",
+  "title": "Der Koran stellt die verborgene Gabe über die offene",
+  "hook": "Du gibst Geld — und keiner sieht es. Genau das nennt der Koran besser.",
+  "appeal": "Wann hast du das zuletzt gemacht?",
+  "caption": "Du gibst Geld — und keiner sieht es. Genau das nennt der Koran besser.\n\nDer Koran vergleicht zwei Arten zu geben — und stellt die verborgene über die offene.\n\n„Und wenn ihr sie verbirgt und den Armen gibt, so ist das besser für euch.\" (2:271, andere Zählung 2:272)\n\nVerboten ist das offene Geben damit nicht; der Vers nennt es im Satz davor ausdrücklich gut. Aber beim offenen Geben ist immer jemand dabei, der zuschaut — und damit ein Anteil, der nicht beim Armen ankommt.\n\nVerborgen heißt auch: der Empfänger weiß nicht, von wem. Er muss sich nicht bedanken und dir nicht wie einem Gläubiger in die Augen sehen.\n\nWann hast du das zuletzt gemacht?\n\nHier gibt es jeden Abend einen Vers mit Quelle und Zählung — @nurwissen_official\n\nQuellen: Koran 2:271 (andere Zählung 2:272)\n\n#islam #koran #muslim #wissen #deutsch",
+  "first_comment": "Der Vers verbietet das offene Geben nicht — er stellt das verborgene darüber. Wann hast du das zuletzt gemacht?",
+  "thumb_offset": 2000,
+  "vo_full": "Du gibst Geld — und keiner sieht es. Genau das nennt der Koran besser. [pause] Nicht die Gabe, über die alle reden. Sondern die, von der niemand weiß. [pause] Und wenn ihr sie verbirgt und den Armen gibt, so ist das besser für euch. Sure zwei, Vers zweihunderteinundsiebzig. [pause] Der Vers verbietet das offene Geben nicht. Er stellt das verborgene nur darüber. [pause] Denn beim offenen Geben ist immer einer dabei, der zuschaut. Und damit etwas, das nicht mehr der Arme bekommt. [pause] Verborgen heißt auch: der Empfänger weiß nicht, von wem. Dann muss er sich nicht bedanken. [pause] Und er muss dir nicht mehr in die Augen sehen wie einem Gläubiger. Sondern wie einem Nachbarn. [pause] Du gibst Geld — und keiner sieht es. Wann hast du das zuletzt gemacht?",
+  "sources": [
+    "Koran 2:271 (andere Zählung 2:272)"
+  ],
+  "blocks": [
+    {
+      "top": "Du gibst Geld — und keiner sieht es.",
+      "big": "Genau das nennt der Koran *besser*.",
+      "visual": "none"
+    },
+    {
+      "top": "Nicht die Gabe, über die alle reden.",
+      "big": "Sondern die, von der niemand *weiß*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Und wenn ihr sie verbirgt und den Armen gibt, so ist das besser für euch.",
+      "big": "Sure zwei, Vers *zweihunderteinundsiebzig*.",
+      "visual": "ayah",
+      "ar": "وَإِن تُخْفُوهَا وَتُؤْتُوهَا ٱلْفُقَرَآءَ *فَهُوَ خَيْرٌ لَّكُمْ*",
+      "de": "Und wenn ihr sie verbirgt und den Armen gibt, so ist das besser für euch.",
+      "ref": "SURE 2 · VERS 271"
+    },
+    {
+      "top": "Der Vers verbietet das offene Geben nicht.",
+      "big": "Er stellt das verborgene nur *darüber*.",
+      "visual": "slider"
+    },
+    {
+      "top": "Denn beim offenen Geben ist immer einer dabei, der zuschaut.",
+      "big": "Und damit etwas, das nicht mehr der Arme *bekommt*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Verborgen heißt auch: der Empfänger weiß nicht, von wem.",
+      "big": "Dann muss er sich nicht *bedanken*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Und er muss dir nicht mehr in die Augen sehen wie einem *Gläubiger*.",
+      "big": "Sondern wie einem *Nachbarn*.",
+      "visual": "slider"
+    },
+    {
+      "top": "Du gibst Geld — und keiner sieht es.",
+      "big": "Wann hast du das zuletzt *gemacht*?",
+      "visual": "question"
+    },
+    {
+      "top": "",
+      "big": "",
+      "visual": "sources",
+      "sources": [
+        "Koran 2:271 (andere Zählung 2:272)"
+      ]
+    }
+  ],
+  "handle": "@nurwissen_official",
+  "theme": "dark",
+  "captions": false,
+  "variant": "A-essay-wordsync",
+  "align": "left",
+  "voice": "robert"
+}
