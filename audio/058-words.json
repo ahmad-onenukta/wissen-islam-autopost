@@ -1,0 +1,1710 @@
+{
+  "language_code": "deu",
+  "language_probability": 1,
+  "text": "Du gibst Geld und keiner sieht es. Genau das nennt der Koran besser. Nicht die Gabe, über die alle reden, sondern die, von der niemand weiß. „Und wenn ihr sie verbirgt und den Armen gibt, so ist das besser für euch.“ Sure 2, Vers 271. Der Vers verbietet das offene Geben nicht. Er stellt das Verborgene nur darüber. Denn beim offenen Geben ist immer einer dabei, der zuschaut und damit etwas, das nicht mehr der Arme bekommt. Verborgen heißt auch, der Empfänger weiß nicht, von wem. Dann muss er sich nicht bedanken und er muss dir nicht mehr in die Augen sehen wie einem Gläubiger, sondern wie einem Nachbarn. Du gibst Geld und keiner sieht es. Wann hast du das zuletzt gemacht?",
+  "words": [
+    {
+      "text": "Du",
+      "start": 0.1,
+      "end": 0.18,
+      "type": "word",
+      "logprob": -0.0002019201492657885
+    },
+    {
+      "text": " ",
+      "start": 0.18,
+      "end": 0.24,
+      "type": "spacing",
+      "logprob": -0.0002681849291548133
+    },
+    {
+      "text": "gibst",
+      "start": 0.24,
+      "end": 0.54,
+      "type": "word",
+      "logprob": -0.00016691906057531014
+    },
+    {
+      "text": " ",
+      "start": 0.54,
+      "end": 0.58,
+      "type": "spacing",
+      "logprob": -0.000018954096958623268
+    },
+    {
+      "text": "Geld",
+      "start": 0.6,
+      "end": 0.96,
+      "type": "word",
+      "logprob": -0.000018954096958623268
+    },
+    {
+      "text": " ",
+      "start": 0.96,
+      "end": 1.44,
+      "type": "spacing",
+      "logprob": -0.00008165503095369786
+    },
+    {
+      "text": "und",
+      "start": 1.44,
+      "end": 1.62,
+      "type": "word",
+      "logprob": -0.00008165503095369786
+    },
+    {
+      "text": " ",
+      "start": 1.62,
+      "end": 1.78,
+      "type": "spacing",
+      "logprob": -0.000039219088648678735
+    },
+    {
+      "text": "keiner",
+      "start": 1.78,
+      "end": 2.12,
+      "type": "word",
+      "logprob": -0.000039219088648678735
+    },
+    {
+      "text": " ",
+      "start": 2.12,
+      "end": 2.2,
+      "type": "spacing",
+      "logprob": -0.000021219027985353023
+    },
+    {
+      "text": "sieht",
+      "start": 2.2,
+      "end": 2.38,
+      "type": "word",
+      "logprob": -0.000021219027985353023
+    },
+    {
+      "text": " ",
+      "start": 2.38,
+      "end": 2.44,
+      "type": "spacing",
+      "logprob": -0.0000014305104514278355
+    },
+    {
+      "text": "es.",
+      "start": 2.44,
+      "end": 2.68,
+      "type": "word",
+      "logprob": -0.0000014305104514278355
+    },
+    {
+      "text": " ",
+      "start": 2.68,
+      "end": 3.22,
+      "type": "spacing",
+      "logprob": -0.00002002696055569686
+    },
+    {
+      "text": "Genau",
+      "start": 3.22,
+      "end": 3.54,
+      "type": "word",
+      "logprob": -0.00002002696055569686
+    },
+    {
+      "text": " ",
+      "start": 3.54,
+      "end": 3.62,
+      "type": "spacing",
+      "logprob": -0.0000032186455882765586
+    },
+    {
+      "text": "das",
+      "start": 3.62,
+      "end": 3.94,
+      "type": "word",
+      "logprob": -0.0000032186455882765586
+    },
+    {
+      "text": " ",
+      "start": 3.94,
+      "end": 4.019,
+      "type": "spacing",
+      "logprob": -0.00004684815212385729
+    },
+    {
+      "text": "nennt",
+      "start": 4.019,
+      "end": 4.18,
+      "type": "word",
+      "logprob": -0.00004684815212385729
+    },
+    {
+      "text": " ",
+      "start": 4.18,
+      "end": 4.22,
+      "type": "spacing",
+      "logprob": -0.000001311301275563892
+    },
+    {
+      "text": "der",
+      "start": 4.22,
+      "end": 4.32,
+      "type": "word",
+      "logprob": -0.000001311301275563892
+    },
+    {
+      "text": " ",
+      "start": 4.32,
+      "end": 4.38,
+      "type": "spacing",
+      "logprob": -0.0002172949316445738
+    },
+    {
+      "text": "Koran",
+      "start": 4.38,
+      "end": 4.76,
+      "type": "word",
+      "logprob": -0.0002172949316445738
+    },
+    {
+      "text": " ",
+      "start": 4.76,
+      "end": 4.82,
+      "type": "spacing",
+      "logprob": -0.000105375460407231
+    },
+    {
+      "text": "besser.",
+      "start": 4.82,
+      "end": 5.2,
+      "type": "word",
+      "logprob": -0.0003419552376726642
+    },
+    {
+      "text": " ",
+      "start": 5.2,
+      "end": 5.78,
+      "type": "spacing",
+      "logprob": -0.00025197668583132327
+    },
+    {
+      "text": "Nicht",
+      "start": 5.78,
+      "end": 5.96,
+      "type": "word",
+      "logprob": -0.00025197668583132327
+    },
+    {
+      "text": " ",
+      "start": 5.96,
+      "end": 6,
+      "type": "spacing",
+      "logprob": -4.768370445162873e-7
+    },
+    {
+      "text": "die",
+      "start": 6,
+      "end": 6.12,
+      "type": "word",
+      "logprob": -4.768370445162873e-7
+    },
+    {
+      "text": " ",
+      "start": 6.12,
+      "end": 6.18,
+      "type": "spacing",
+      "logprob": -0.000102037942269817
+    },
+    {
+      "text": "Gabe,",
+      "start": 6.18,
+      "end": 6.56,
+      "type": "word",
+      "logprob": -0.00008220255758715212
+    },
+    {
+      "text": " ",
+      "start": 6.56,
+      "end": 6.7,
+      "type": "spacing",
+      "logprob": -0.000051020273531321436
+    },
+    {
+      "text": "über",
+      "start": 6.7,
+      "end": 6.88,
+      "type": "word",
+      "logprob": -0.000051020273531321436
+    },
+    {
+      "text": " ",
+      "start": 6.88,
+      "end": 6.92,
+      "type": "spacing",
+      "logprob": -8.344646857949556e-7
+    },
+    {
+      "text": "die",
+      "start": 6.92,
+      "end": 7.02,
+      "type": "word",
+      "logprob": -8.344646857949556e-7
+    },
+    {
+      "text": " ",
+      "start": 7.02,
+      "end": 7.08,
+      "type": "spacing",
+      "logprob": -0.00000250339189733495
+    },
+    {
+      "text": "alle",
+      "start": 7.08,
+      "end": 7.26,
+      "type": "word",
+      "logprob": -0.00000250339189733495
+    },
+    {
+      "text": " ",
+      "start": 7.26,
+      "end": 7.32,
+      "type": "spacing",
+      "logprob": -0.00004172238186583854
+    },
+    {
+      "text": "reden,",
+      "start": 7.32,
+      "end": 7.66,
+      "type": "word",
+      "logprob": -0.000035444169498077827
+    },
+    {
+      "text": " ",
+      "start": 7.66,
+      "end": 8.16,
+      "type": "spacing",
+      "logprob": -0.000005125986263010418
+    },
+    {
+      "text": "sondern",
+      "start": 8.16,
+      "end": 8.5,
+      "type": "word",
+      "logprob": -0.000005125986263010418
+    },
+    {
+      "text": " ",
+      "start": 8.5,
+      "end": 8.58,
+      "type": "spacing",
+      "logprob": -0.0000011920922133867862
+    },
+    {
+      "text": "die,",
+      "start": 8.58,
+      "end": 8.8,
+      "type": "word",
+      "logprob": -0.0000019073460748586513
+    },
+    {
+      "text": " ",
+      "start": 8.8,
+      "end": 9.06,
+      "type": "spacing",
+      "logprob": -0.000015139465176616795
+    },
+    {
+      "text": "von",
+      "start": 9.06,
+      "end": 9.16,
+      "type": "word",
+      "logprob": -0.000015139465176616795
+    },
+    {
+      "text": " ",
+      "start": 9.16,
+      "end": 9.2,
+      "type": "spacing",
+      "logprob": -0.0000107287787614041
+    },
+    {
+      "text": "der",
+      "start": 9.2,
+      "end": 9.36,
+      "type": "word",
+      "logprob": -0.0000107287787614041
+    },
+    {
+      "text": " ",
+      "start": 9.36,
+      "end": 9.46,
+      "type": "spacing",
+      "logprob": -0.000040649541915627196
+    },
+    {
+      "text": "niemand",
+      "start": 9.46,
+      "end": 9.8,
+      "type": "word",
+      "logprob": -0.000040649541915627196
+    },
+    {
+      "text": " ",
+      "start": 9.8,
+      "end": 9.86,
+      "type": "spacing",
+      "logprob": -0.00002932505594799295
+    },
+    {
+      "text": "weiß.",
+      "start": 9.86,
+      "end": 10.24,
+      "type": "word",
+      "logprob": -0.00006081674655433744
+    },
+    {
+      "text": " ",
+      "start": 10.24,
+      "end": 10.72,
+      "type": "spacing",
+      "logprob": -0.34869661927223206
+    },
+    {
+      "text": "„Und",
+      "start": 10.72,
+      "end": 10.9,
+      "type": "word",
+      "logprob": -0.08724746494590363
+    },
+    {
+      "text": " ",
+      "start": 10.9,
+      "end": 10.94,
+      "type": "spacing",
+      "logprob": -0.000011444026313256472
+    },
+    {
+      "text": "wenn",
+      "start": 10.94,
+      "end": 11.1,
+      "type": "word",
+      "logprob": -0.000011444026313256472
+    },
+    {
+      "text": " ",
+      "start": 11.1,
+      "end": 11.14,
+      "type": "spacing",
+      "logprob": -0.00004768258077092469
+    },
+    {
+      "text": "ihr",
+      "start": 11.14,
+      "end": 11.24,
+      "type": "word",
+      "logprob": -0.00004768258077092469
+    },
+    {
+      "text": " ",
+      "start": 11.24,
+      "end": 11.28,
+      "type": "spacing",
+      "logprob": -0.000030397906812140718
+    },
+    {
+      "text": "sie",
+      "start": 11.28,
+      "end": 11.38,
+      "type": "word",
+      "logprob": -0.000030397906812140718
+    },
+    {
+      "text": " ",
+      "start": 11.38,
+      "end": 11.44,
+      "type": "spacing",
+      "logprob": -0.0003909300430677831
+    },
+    {
+      "text": "verbirgt",
+      "start": 11.44,
+      "end": 12,
+      "type": "word",
+      "logprob": -0.0009159902110695839
+    },
+    {
+      "text": " ",
+      "start": 12,
+      "end": 12.2,
+      "type": "spacing",
+      "logprob": -0.000001311301275563892
+    },
+    {
+      "text": "und",
+      "start": 12.2,
+      "end": 12.28,
+      "type": "word",
+      "logprob": -0.000001311301275563892
+    },
+    {
+      "text": " ",
+      "start": 12.28,
+      "end": 12.32,
+      "type": "spacing",
+      "logprob": -0.000014424220353248529
+    },
+    {
+      "text": "den",
+      "start": 12.32,
+      "end": 12.48,
+      "type": "word",
+      "logprob": -0.000014424220353248529
+    },
+    {
+      "text": " ",
+      "start": 12.48,
+      "end": 12.56,
+      "type": "spacing",
+      "logprob": -0.00014172980445437133
+    },
+    {
+      "text": "Armen",
+      "start": 12.56,
+      "end": 12.82,
+      "type": "word",
+      "logprob": -0.00014172980445437133
+    },
+    {
+      "text": " ",
+      "start": 12.82,
+      "end": 12.9,
+      "type": "spacing",
+      "logprob": -0.4743799865245819
+    },
+    {
+      "text": "gibt,",
+      "start": 12.9,
+      "end": 13.16,
+      "type": "word",
+      "logprob": -0.3795040845870744
+    },
+    {
+      "text": " ",
+      "start": 13.16,
+      "end": 13.54,
+      "type": "spacing",
+      "logprob": -0.000010013530300057027
+    },
+    {
+      "text": "so",
+      "start": 13.54,
+      "end": 13.64,
+      "type": "word",
+      "logprob": -0.000010013530300057027
+    },
+    {
+      "text": " ",
+      "start": 13.64,
+      "end": 13.68,
+      "type": "spacing",
+      "logprob": -0.000041126360883936286
+    },
+    {
+      "text": "ist",
+      "start": 13.68,
+      "end": 13.78,
+      "type": "word",
+      "logprob": -0.000041126360883936286
+    },
+    {
+      "text": " ",
+      "start": 13.78,
+      "end": 13.82,
+      "type": "spacing",
+      "logprob": -0.000002622600959512056
+    },
+    {
+      "text": "das",
+      "start": 13.82,
+      "end": 14.04,
+      "type": "word",
+      "logprob": -0.000002622600959512056
+    },
+    {
+      "text": " ",
+      "start": 14.04,
+      "end": 14.08,
+      "type": "spacing",
+      "logprob": -0.000027656173188006505
+    },
+    {
+      "text": "besser",
+      "start": 14.08,
+      "end": 14.36,
+      "type": "word",
+      "logprob": -0.000027656173188006505
+    },
+    {
+      "text": " ",
+      "start": 14.36,
+      "end": 14.42,
+      "type": "spacing",
+      "logprob": -0.00000250339189733495
+    },
+    {
+      "text": "für",
+      "start": 14.42,
+      "end": 14.54,
+      "type": "word",
+      "logprob": -0.00000250339189733495
+    },
+    {
+      "text": " ",
+      "start": 14.54,
+      "end": 14.62,
+      "type": "spacing",
+      "logprob": -0.000011444026313256472
+    },
+    {
+      "text": "euch.“",
+      "start": 14.62,
+      "end": 14.9,
+      "type": "word",
+      "logprob": -0.007260123224114068
+    },
+    {
+      "text": " ",
+      "start": 14.9,
+      "end": 15.56,
+      "type": "spacing",
+      "logprob": -0.002397878561168909
+    },
+    {
+      "text": "Sure",
+      "start": 15.58,
+      "end": 15.86,
+      "type": "word",
+      "logprob": -0.002397878561168909
+    },
+    {
+      "text": " ",
+      "start": 15.86,
+      "end": 15.96,
+      "type": "spacing",
+      "logprob": -0.01642339862883091
+    },
+    {
+      "text": "2,",
+      "start": 15.96,
+      "end": 16.26,
+      "type": "word",
+      "logprob": -0.0049011589217116125
+    },
+    {
+      "text": " ",
+      "start": 16.26,
+      "end": 16.56,
+      "type": "spacing",
+      "logprob": -0.00010859376925509423
+    },
+    {
+      "text": "Vers",
+      "start": 16.56,
+      "end": 16.86,
+      "type": "word",
+      "logprob": -0.00010859376925509423
+    },
+    {
+      "text": " ",
+      "start": 16.86,
+      "end": 16.92,
+      "type": "spacing",
+      "logprob": -0.0000011920922133867862
+    },
+    {
+      "text": "271.",
+      "start": 16.94,
+      "end": 18.22,
+      "type": "word",
+      "logprob": -0.00001639111474105448
+    },
+    {
+      "text": " ",
+      "start": 18.22,
+      "end": 18.22,
+      "type": "spacing",
+      "logprob": -0.00003981510963058099
+    },
+    {
+      "text": "Der",
+      "start": 19.12,
+      "end": 19.24,
+      "type": "word",
+      "logprob": -0.00003981510963058099
+    },
+    {
+      "text": " ",
+      "start": 19.24,
+      "end": 19.32,
+      "type": "spacing",
+      "logprob": -0.0001382732152706012
+    },
+    {
+      "text": "Vers",
+      "start": 19.32,
+      "end": 19.6,
+      "type": "word",
+      "logprob": -0.0001382732152706012
+    },
+    {
+      "text": " ",
+      "start": 19.6,
+      "end": 19.66,
+      "type": "spacing",
+      "logprob": -0.0001711698860162869
+    },
+    {
+      "text": "verbietet",
+      "start": 19.66,
+      "end": 20.1,
+      "type": "word",
+      "logprob": -0.00014130313252280757
+    },
+    {
+      "text": " ",
+      "start": 20.1,
+      "end": 20.16,
+      "type": "spacing",
+      "logprob": -0.000003099436753473128
+    },
+    {
+      "text": "das",
+      "start": 20.16,
+      "end": 20.4,
+      "type": "word",
+      "logprob": -0.000003099436753473128
+    },
+    {
+      "text": " ",
+      "start": 20.4,
+      "end": 20.48,
+      "type": "spacing",
+      "logprob": -0.00024923557066358626
+    },
+    {
+      "text": "offene",
+      "start": 20.48,
+      "end": 20.8,
+      "type": "word",
+      "logprob": -0.00015161796000029426
+    },
+    {
+      "text": " ",
+      "start": 20.8,
+      "end": 20.88,
+      "type": "spacing",
+      "logprob": -0.0011951930355280638
+    },
+    {
+      "text": "Geben",
+      "start": 20.88,
+      "end": 21.16,
+      "type": "word",
+      "logprob": -0.0007190231654021773
+    },
+    {
+      "text": " ",
+      "start": 21.16,
+      "end": 21.22,
+      "type": "spacing",
+      "logprob": -0.00002396077979938127
+    },
+    {
+      "text": "nicht.",
+      "start": 21.22,
+      "end": 21.54,
+      "type": "word",
+      "logprob": -0.00003075540795786461
+    },
+    {
+      "text": " ",
+      "start": 21.54,
+      "end": 21.96,
+      "type": "spacing",
+      "logprob": -0.000010609570381348021
+    },
+    {
+      "text": "Er",
+      "start": 21.96,
+      "end": 22.04,
+      "type": "word",
+      "logprob": -0.000010609570381348021
+    },
+    {
+      "text": " ",
+      "start": 22.04,
+      "end": 22.08,
+      "type": "spacing",
+      "logprob": -0.00008165503095369786
+    },
+    {
+      "text": "stellt",
+      "start": 22.08,
+      "end": 22.32,
+      "type": "word",
+      "logprob": -0.00008165503095369786
+    },
+    {
+      "text": " ",
+      "start": 22.32,
+      "end": 22.34,
+      "type": "spacing",
+      "logprob": -0.0000011920922133867862
+    },
+    {
+      "text": "das",
+      "start": 22.34,
+      "end": 22.5,
+      "type": "word",
+      "logprob": -0.0000011920922133867862
+    },
+    {
+      "text": " ",
+      "start": 22.5,
+      "end": 22.54,
+      "type": "spacing",
+      "logprob": -0.0017851145239546895
+    },
+    {
+      "text": "Verborgene",
+      "start": 22.54,
+      "end": 23.16,
+      "type": "word",
+      "logprob": -0.0015156985595240259
+    },
+    {
+      "text": " ",
+      "start": 23.16,
+      "end": 23.22,
+      "type": "spacing",
+      "logprob": -0.000005125986263010418
+    },
+    {
+      "text": "nur",
+      "start": 23.22,
+      "end": 23.34,
+      "type": "word",
+      "logprob": -0.000005125986263010418
+    },
+    {
+      "text": " ",
+      "start": 23.34,
+      "end": 23.4,
+      "type": "spacing",
+      "logprob": -0.00007581423415103927
+    },
+    {
+      "text": "darüber.",
+      "start": 23.4,
+      "end": 23.84,
+      "type": "word",
+      "logprob": -0.004272663779374852
+    },
+    {
+      "text": " ",
+      "start": 23.84,
+      "end": 24.3,
+      "type": "spacing",
+      "logprob": -0.000016093124941107817
+    },
+    {
+      "text": "Denn",
+      "start": 24.3,
+      "end": 24.46,
+      "type": "word",
+      "logprob": -0.000016093124941107817
+    },
+    {
+      "text": " ",
+      "start": 24.46,
+      "end": 24.5,
+      "type": "spacing",
+      "logprob": -0.000009417489309271332
+    },
+    {
+      "text": "beim",
+      "start": 24.5,
+      "end": 24.72,
+      "type": "word",
+      "logprob": -0.000009417489309271332
+    },
+    {
+      "text": " ",
+      "start": 24.72,
+      "end": 24.78,
+      "type": "spacing",
+      "logprob": -0.00028046013903804123
+    },
+    {
+      "text": "offenen",
+      "start": 24.78,
+      "end": 25.16,
+      "type": "word",
+      "logprob": -0.00028046013903804123
+    },
+    {
+      "text": " ",
+      "start": 25.16,
+      "end": 25.22,
+      "type": "spacing",
+      "logprob": -0.0011157722910866141
+    },
+    {
+      "text": "Geben",
+      "start": 25.22,
+      "end": 25.52,
+      "type": "word",
+      "logprob": -0.0006706077821945656
+    },
+    {
+      "text": " ",
+      "start": 25.52,
+      "end": 25.68,
+      "type": "spacing",
+      "logprob": -0.000013470558769768104
+    },
+    {
+      "text": "ist",
+      "start": 25.68,
+      "end": 25.92,
+      "type": "word",
+      "logprob": -0.000013470558769768104
+    },
+    {
+      "text": " ",
+      "start": 25.92,
+      "end": 26,
+      "type": "spacing",
+      "logprob": -0.000028609820219571702
+    },
+    {
+      "text": "immer",
+      "start": 26,
+      "end": 26.2,
+      "type": "word",
+      "logprob": -0.000028609820219571702
+    },
+    {
+      "text": " ",
+      "start": 26.2,
+      "end": 26.26,
+      "type": "spacing",
+      "logprob": -0.00004434487345861271
+    },
+    {
+      "text": "einer",
+      "start": 26.26,
+      "end": 26.46,
+      "type": "word",
+      "logprob": -0.00004434487345861271
+    },
+    {
+      "text": " ",
+      "start": 26.46,
+      "end": 26.5,
+      "type": "spacing",
+      "logprob": -0.000012874520507466514
+    },
+    {
+      "text": "dabei,",
+      "start": 26.5,
+      "end": 26.82,
+      "type": "word",
+      "logprob": -0.00001082810813575937
+    },
+    {
+      "text": " ",
+      "start": 26.82,
+      "end": 26.88,
+      "type": "spacing",
+      "logprob": -0.000001311301275563892
+    },
+    {
+      "text": "der",
+      "start": 26.88,
+      "end": 27,
+      "type": "word",
+      "logprob": -0.000001311301275563892
+    },
+    {
+      "text": " ",
+      "start": 27,
+      "end": 27.08,
+      "type": "spacing",
+      "logprob": -0.0004524161049630493
+    },
+    {
+      "text": "zuschaut",
+      "start": 27.1,
+      "end": 27.6,
+      "type": "word",
+      "logprob": -0.0004006615163234528
+    },
+    {
+      "text": " ",
+      "start": 27.6,
+      "end": 27.98,
+      "type": "spacing",
+      "logprob": -0.04891113564372063
+    },
+    {
+      "text": "und",
+      "start": 27.98,
+      "end": 28.06,
+      "type": "word",
+      "logprob": -0.04891113564372063
+    },
+    {
+      "text": " ",
+      "start": 28.06,
+      "end": 28.12,
+      "type": "spacing",
+      "logprob": -0.000003576272320060525
+    },
+    {
+      "text": "damit",
+      "start": 28.12,
+      "end": 28.38,
+      "type": "word",
+      "logprob": -0.000003576272320060525
+    },
+    {
+      "text": " ",
+      "start": 28.38,
+      "end": 28.44,
+      "type": "spacing",
+      "logprob": -0.000010490362910786644
+    },
+    {
+      "text": "etwas,",
+      "start": 28.44,
+      "end": 28.82,
+      "type": "word",
+      "logprob": -0.000009179069252240879
+    },
+    {
+      "text": " ",
+      "start": 28.82,
+      "end": 29.02,
+      "type": "spacing",
+      "logprob": -0.00007688703772146255
+    },
+    {
+      "text": "das",
+      "start": 29.02,
+      "end": 29.2,
+      "type": "word",
+      "logprob": -0.00007688703772146255
+    },
+    {
+      "text": " ",
+      "start": 29.2,
+      "end": 29.28,
+      "type": "spacing",
+      "logprob": -0.000027894584491150454
+    },
+    {
+      "text": "nicht",
+      "start": 29.28,
+      "end": 29.5,
+      "type": "word",
+      "logprob": -0.000027894584491150454
+    },
+    {
+      "text": " ",
+      "start": 29.5,
+      "end": 29.52,
+      "type": "spacing",
+      "logprob": -0.000006318072337307967
+    },
+    {
+      "text": "mehr",
+      "start": 29.52,
+      "end": 29.64,
+      "type": "word",
+      "logprob": -0.000006318072337307967
+    },
+    {
+      "text": " ",
+      "start": 29.64,
+      "end": 29.68,
+      "type": "spacing",
+      "logprob": -1.1920928244535389e-7
+    },
+    {
+      "text": "der",
+      "start": 29.68,
+      "end": 29.78,
+      "type": "word",
+      "logprob": -1.1920928244535389e-7
+    },
+    {
+      "text": " ",
+      "start": 29.78,
+      "end": 29.86,
+      "type": "spacing",
+      "logprob": -0.0012230543652549386
+    },
+    {
+      "text": "Arme",
+      "start": 29.86,
+      "end": 30.06,
+      "type": "word",
+      "logprob": -0.0009176782038196052
+    },
+    {
+      "text": " ",
+      "start": 30.06,
+      "end": 30.1,
+      "type": "spacing",
+      "logprob": -0.00004029192859889008
+    },
+    {
+      "text": "bekommt.",
+      "start": 30.1,
+      "end": 30.56,
+      "type": "word",
+      "logprob": -0.00003537464675673618
+    },
+    {
+      "text": " ",
+      "start": 30.56,
+      "end": 31.12,
+      "type": "spacing",
+      "logprob": -0.008673494681715965
+    },
+    {
+      "text": "Verborgen",
+      "start": 31.12,
+      "end": 31.66,
+      "type": "word",
+      "logprob": -0.004127610177319083
+    },
+    {
+      "text": " ",
+      "start": 31.66,
+      "end": 31.72,
+      "type": "spacing",
+      "logprob": -0.00003635817120084539
+    },
+    {
+      "text": "heißt",
+      "start": 31.72,
+      "end": 31.96,
+      "type": "word",
+      "logprob": -0.00003635817120084539
+    },
+    {
+      "text": " ",
+      "start": 31.96,
+      "end": 32.08,
+      "type": "spacing",
+      "logprob": -0.000003576272320060525
+    },
+    {
+      "text": "auch,",
+      "start": 32.08,
+      "end": 32.28,
+      "type": "word",
+      "logprob": -0.00973447560754721
+    },
+    {
+      "text": " ",
+      "start": 32.28,
+      "end": 32.64,
+      "type": "spacing",
+      "logprob": -0.000005364403477869928
+    },
+    {
+      "text": "der",
+      "start": 32.64,
+      "end": 32.74,
+      "type": "word",
+      "logprob": -0.000005364403477869928
+    },
+    {
+      "text": " ",
+      "start": 32.74,
+      "end": 32.78,
+      "type": "spacing",
+      "logprob": -0.0002797450579237193
+    },
+    {
+      "text": "Empfänger",
+      "start": 32.78,
+      "end": 33.24,
+      "type": "word",
+      "logprob": -0.00019552207474286357
+    },
+    {
+      "text": " ",
+      "start": 33.24,
+      "end": 33.32,
+      "type": "spacing",
+      "logprob": -0.000028729025871143676
+    },
+    {
+      "text": "weiß",
+      "start": 33.32,
+      "end": 33.58,
+      "type": "word",
+      "logprob": -0.000028729025871143676
+    },
+    {
+      "text": " ",
+      "start": 33.58,
+      "end": 33.64,
+      "type": "spacing",
+      "logprob": -0.00002109982233378105
+    },
+    {
+      "text": "nicht,",
+      "start": 33.64,
+      "end": 33.86,
+      "type": "word",
+      "logprob": -0.0008899940191137526
+    },
+    {
+      "text": " ",
+      "start": 33.86,
+      "end": 33.92,
+      "type": "spacing",
+      "logprob": -0.000004887569048150908
+    },
+    {
+      "text": "von",
+      "start": 33.92,
+      "end": 34.06,
+      "type": "word",
+      "logprob": -0.000004887569048150908
+    },
+    {
+      "text": " ",
+      "start": 34.06,
+      "end": 34.12,
+      "type": "spacing",
+      "logprob": -0.0005704921204596758
+    },
+    {
+      "text": "wem.",
+      "start": 34.12,
+      "end": 34.44,
+      "type": "word",
+      "logprob": -0.0001568683605910337
+    },
+    {
+      "text": " ",
+      "start": 34.44,
+      "end": 34.84,
+      "type": "spacing",
+      "logprob": -0.0000034570634852570947
+    },
+    {
+      "text": "Dann",
+      "start": 34.84,
+      "end": 35.06,
+      "type": "word",
+      "logprob": -0.0000034570634852570947
+    },
+    {
+      "text": " ",
+      "start": 35.06,
+      "end": 35.12,
+      "type": "spacing",
+      "logprob": -0.000010847986231965479
+    },
+    {
+      "text": "muss",
+      "start": 35.12,
+      "end": 35.24,
+      "type": "word",
+      "logprob": -0.000010847986231965479
+    },
+    {
+      "text": " ",
+      "start": 35.24,
+      "end": 35.28,
+      "type": "spacing",
+      "logprob": -1.1920928244535389e-7
+    },
+    {
+      "text": "er",
+      "start": 35.28,
+      "end": 35.36,
+      "type": "word",
+      "logprob": -1.1920928244535389e-7
+    },
+    {
+      "text": " ",
+      "start": 35.36,
+      "end": 35.4,
+      "type": "spacing",
+      "logprob": -7.152555099310121e-7
+    },
+    {
+      "text": "sich",
+      "start": 35.4,
+      "end": 35.52,
+      "type": "word",
+      "logprob": -7.152555099310121e-7
+    },
+    {
+      "text": " ",
+      "start": 35.52,
+      "end": 35.56,
+      "type": "spacing",
+      "logprob": -0.000013828182090946939
+    },
+    {
+      "text": "nicht",
+      "start": 35.56,
+      "end": 35.7,
+      "type": "word",
+      "logprob": -0.000013828182090946939
+    },
+    {
+      "text": " ",
+      "start": 35.7,
+      "end": 35.74,
+      "type": "spacing",
+      "logprob": -0.00004017272294731811
+    },
+    {
+      "text": "bedanken",
+      "start": 35.74,
+      "end": 36.22,
+      "type": "word",
+      "logprob": -0.00007272960465343203
+    },
+    {
+      "text": " ",
+      "start": 36.22,
+      "end": 36.66,
+      "type": "spacing",
+      "logprob": -0.02334316074848175
+    },
+    {
+      "text": "und",
+      "start": 36.66,
+      "end": 36.84,
+      "type": "word",
+      "logprob": -0.02334316074848175
+    },
+    {
+      "text": " ",
+      "start": 36.84,
+      "end": 36.88,
+      "type": "spacing",
+      "logprob": -3.576278118089249e-7
+    },
+    {
+      "text": "er",
+      "start": 36.88,
+      "end": 36.96,
+      "type": "word",
+      "logprob": -3.576278118089249e-7
+    },
+    {
+      "text": " ",
+      "start": 36.96,
+      "end": 37,
+      "type": "spacing",
+      "logprob": -0.000009298280929215252
+    },
+    {
+      "text": "muss",
+      "start": 37,
+      "end": 37.14,
+      "type": "word",
+      "logprob": -0.000009298280929215252
+    },
+    {
+      "text": " ",
+      "start": 37.14,
+      "end": 37.18,
+      "type": "spacing",
+      "logprob": -0.000006556489552167477
+    },
+    {
+      "text": "dir",
+      "start": 37.18,
+      "end": 37.3,
+      "type": "word",
+      "logprob": -0.000006556489552167477
+    },
+    {
+      "text": " ",
+      "start": 37.3,
+      "end": 37.34,
+      "type": "spacing",
+      "logprob": -0.000013351351299206726
+    },
+    {
+      "text": "nicht",
+      "start": 37.34,
+      "end": 37.52,
+      "type": "word",
+      "logprob": -0.000013351351299206726
+    },
+    {
+      "text": " ",
+      "start": 37.52,
+      "end": 37.56,
+      "type": "spacing",
+      "logprob": -0.000003933898824470816
+    },
+    {
+      "text": "mehr",
+      "start": 37.56,
+      "end": 37.66,
+      "type": "word",
+      "logprob": -0.000003933898824470816
+    },
+    {
+      "text": " ",
+      "start": 37.66,
+      "end": 37.68,
+      "type": "spacing",
+      "logprob": -7.152555099310121e-7
+    },
+    {
+      "text": "in",
+      "start": 37.7,
+      "end": 37.74,
+      "type": "word",
+      "logprob": -7.152555099310121e-7
+    },
+    {
+      "text": " ",
+      "start": 37.74,
+      "end": 37.78,
+      "type": "spacing",
+      "logprob": -4.768370445162873e-7
+    },
+    {
+      "text": "die",
+      "start": 37.78,
+      "end": 37.9,
+      "type": "word",
+      "logprob": -4.768370445162873e-7
+    },
+    {
+      "text": " ",
+      "start": 37.9,
+      "end": 37.98,
+      "type": "spacing",
+      "logprob": -0.00002610649426060263
+    },
+    {
+      "text": "Augen",
+      "start": 37.98,
+      "end": 38.24,
+      "type": "word",
+      "logprob": -0.00002610649426060263
+    },
+    {
+      "text": " ",
+      "start": 38.24,
+      "end": 38.32,
+      "type": "spacing",
+      "logprob": -0.0003856868715956807
+    },
+    {
+      "text": "sehen",
+      "start": 38.32,
+      "end": 38.56,
+      "type": "word",
+      "logprob": -0.0003856868715956807
+    },
+    {
+      "text": " ",
+      "start": 38.56,
+      "end": 38.62,
+      "type": "spacing",
+      "logprob": -0.003186626825481653
+    },
+    {
+      "text": "wie",
+      "start": 38.62,
+      "end": 38.72,
+      "type": "word",
+      "logprob": -0.003186626825481653
+    },
+    {
+      "text": " ",
+      "start": 38.72,
+      "end": 38.74,
+      "type": "spacing",
+      "logprob": -0.000048874615458771586
+    },
+    {
+      "text": "einem",
+      "start": 38.74,
+      "end": 38.96,
+      "type": "word",
+      "logprob": -0.000048874615458771586
+    },
+    {
+      "text": " ",
+      "start": 38.96,
+      "end": 39,
+      "type": "spacing",
+      "logprob": -0.0005192600074224174
+    },
+    {
+      "text": "Gläubiger,",
+      "start": 39,
+      "end": 39.5,
+      "type": "word",
+      "logprob": -0.00255429470407762
+    },
+    {
+      "text": " ",
+      "start": 39.5,
+      "end": 39.96,
+      "type": "spacing",
+      "logprob": -0.000004887569048150908
+    },
+    {
+      "text": "sondern",
+      "start": 39.96,
+      "end": 40.52,
+      "type": "word",
+      "logprob": -0.000004887569048150908
+    },
+    {
+      "text": " ",
+      "start": 40.52,
+      "end": 40.56,
+      "type": "spacing",
+      "logprob": -0.000005960446742392378
+    },
+    {
+      "text": "wie",
+      "start": 40.56,
+      "end": 40.66,
+      "type": "word",
+      "logprob": -0.000005960446742392378
+    },
+    {
+      "text": " ",
+      "start": 40.66,
+      "end": 40.7,
+      "type": "spacing",
+      "logprob": -0.000034927710657939315
+    },
+    {
+      "text": "einem",
+      "start": 40.7,
+      "end": 40.9,
+      "type": "word",
+      "logprob": -0.000034927710657939315
+    },
+    {
+      "text": " ",
+      "start": 40.9,
+      "end": 40.94,
+      "type": "spacing",
+      "logprob": -0.000058053239627042785
+    },
+    {
+      "text": "Nachbarn.",
+      "start": 40.94,
+      "end": 41.46,
+      "type": "word",
+      "logprob": -0.00017211341921413096
+    },
+    {
+      "text": " ",
+      "start": 41.46,
+      "end": 42.2,
+      "type": "spacing",
+      "logprob": -0.000034927710657939315
+    },
+    {
+      "text": "Du",
+      "start": 42.2,
+      "end": 42.28,
+      "type": "word",
+      "logprob": -0.000034927710657939315
+    },
+    {
+      "text": " ",
+      "start": 42.28,
+      "end": 42.32,
+      "type": "spacing",
+      "logprob": -0.0002338612830499187
+    },
+    {
+      "text": "gibst",
+      "start": 42.32,
+      "end": 42.62,
+      "type": "word",
+      "logprob": -0.00014088897401052237
+    },
+    {
+      "text": " ",
+      "start": 42.62,
+      "end": 42.68,
+      "type": "spacing",
+      "logprob": -0.00001597391747054644
+    },
+    {
+      "text": "Geld",
+      "start": 42.68,
+      "end": 43.02,
+      "type": "word",
+      "logprob": -0.00001597391747054644
+    },
+    {
+      "text": " ",
+      "start": 43.02,
+      "end": 43.52,
+      "type": "spacing",
+      "logprob": -0.000006318072337307967
+    },
+    {
+      "text": "und",
+      "start": 43.52,
+      "end": 43.76,
+      "type": "word",
+      "logprob": -0.000006318072337307967
+    },
+    {
+      "text": " ",
+      "start": 43.76,
+      "end": 43.84,
+      "type": "spacing",
+      "logprob": -0.000039457496313843876
+    },
+    {
+      "text": "keiner",
+      "start": 43.84,
+      "end": 44.2,
+      "type": "word",
+      "logprob": -0.000039457496313843876
+    },
+    {
+      "text": " ",
+      "start": 44.2,
+      "end": 44.26,
+      "type": "spacing",
+      "logprob": -0.000011801649634435307
+    },
+    {
+      "text": "sieht",
+      "start": 44.26,
+      "end": 44.46,
+      "type": "word",
+      "logprob": -0.000011801649634435307
+    },
+    {
+      "text": " ",
+      "start": 44.46,
+      "end": 44.52,
+      "type": "spacing",
+      "logprob": -0.0000011920922133867862
+    },
+    {
+      "text": "es.",
+      "start": 44.52,
+      "end": 44.74,
+      "type": "word",
+      "logprob": -0.0000012715649594004692
+    },
+    {
+      "text": " ",
+      "start": 44.74,
+      "end": 45.3,
+      "type": "spacing",
+      "logprob": -0.00007772143726469949
+    },
+    {
+      "text": "Wann",
+      "start": 45.3,
+      "end": 45.44,
+      "type": "word",
+      "logprob": -0.00007772143726469949
+    },
+    {
+      "text": " ",
+      "start": 45.44,
+      "end": 45.48,
+      "type": "spacing",
+      "logprob": -0.000021815061700181104
+    },
+    {
+      "text": "hast",
+      "start": 45.48,
+      "end": 45.64,
+      "type": "word",
+      "logprob": -0.000021815061700181104
+    },
+    {
+      "text": " ",
+      "start": 45.64,
+      "end": 45.68,
+      "type": "spacing",
+      "logprob": -0.000024199192921514623
+    },
+    {
+      "text": "du",
+      "start": 45.7,
+      "end": 45.78,
+      "type": "word",
+      "logprob": -0.000024199192921514623
+    },
+    {
+      "text": " ",
+      "start": 45.78,
+      "end": 45.82,
+      "type": "spacing",
+      "logprob": -0.0000036954811548639555
+    },
+    {
+      "text": "das",
+      "start": 45.82,
+      "end": 45.98,
+      "type": "word",
+      "logprob": -0.0000036954811548639555
+    },
+    {
+      "text": " ",
+      "start": 45.98,
+      "end": 46.04,
+      "type": "spacing",
+      "logprob": -0.00008296622399939224
+    },
+    {
+      "text": "zuletzt",
+      "start": 46.04,
+      "end": 46.4,
+      "type": "word",
+      "logprob": -0.00008296622399939224
+    },
+    {
+      "text": " ",
+      "start": 46.4,
+      "end": 46.42,
+      "type": "spacing",
+      "logprob": -0.000029682672902708873
+    },
+    {
+      "text": "gemacht?",
+      "start": 46.42,
+      "end": 46.8,
+      "type": "word",
+      "logprob": -0.00002676209783203376
+    }
+  ],
+  "transcription_id": "LSfYvTlROSqqU97KnycF",
+  "audio_duration_secs": 47.04
+}
