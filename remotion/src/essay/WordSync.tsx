@@ -35,17 +35,23 @@ export const WordSync: React.FC<{ b: Block; p: EssayPalette; align: "left" | "ce
   const big = b.words.filter((w) => w.line === "big");
   // block fade out at end
   const out = interpolate(t, [b.end - 0.18, b.end - 0.02], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+
+  // Der Block weiss selbst, ob unter ihm eine Karte steht. Das aus dem Block
+  // zu lesen statt es durchreichen zu lassen heisst: ein Aufrufer kann es
+  // nicht vergessen und die Ueberlappung zurueckholen.
+  const karte = hasVisual ?? (!!b.visual && b.visual !== "none");
+
   const bigLen = (b.big ?? "").length;
   // Mit Karte steht weniger Hoehe zur Verfuegung, also kleinere Grade. Ohne
   // Karte darf der Text den ganzen mittleren Bildraum nehmen.
-  const bigSize = hasVisual
+  const bigSize = karte
     ? (bigLen > 90 ? 58 : bigLen > 70 ? 66 : bigLen > 44 ? 76 : 88)
     : (bigLen > 90 ? 76 : bigLen > 70 ? 86 : bigLen > 44 ? 100 : 116);
   const topLen = (b.top ?? "").length;
-  const topSize = hasVisual ? (topLen > 64 ? 38 : 44) : (topLen > 64 ? 46 : 54);
+  const topSize = karte ? (topLen > 64 ? 38 : 44) : (topLen > 64 ? 46 : 54);
   // Die Karte steht ab 700. Darum endet der Text bei Karten-Bloecken auf 660
   // und schliesst nach unten ab, statt mittig durch die Karte zu laufen.
-  const rahmen: React.CSSProperties = hasVisual
+  const rahmen: React.CSSProperties = karte
     ? { top: 300, height: 360, justifyContent: "flex-end" }
     : { top: 340, bottom: 300, justifyContent: "center" };
   return (
@@ -64,7 +70,7 @@ export const WordSync: React.FC<{ b: Block; p: EssayPalette; align: "left" | "ce
       }}
     >
       {top.length ? (
-        <div style={{ fontSize: topSize, fontWeight: 600, lineHeight: 1.28, letterSpacing: "-0.005em", marginBottom: hasVisual ? 12 : 18, display: "flex", flexWrap: "wrap", justifyContent: align === "center" ? "center" : "flex-start" }}>
+        <div style={{ fontSize: topSize, fontWeight: 600, lineHeight: 1.28, letterSpacing: "-0.005em", marginBottom: karte ? 12 : 18, display: "flex", flexWrap: "wrap", justifyContent: align === "center" ? "center" : "flex-start" }}>
           {top.map((w, i) => <WordSpan key={i} w={w} t={t} p={p} big={false} />)}
         </div>
       ) : null}
