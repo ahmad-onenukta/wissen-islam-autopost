@@ -769,15 +769,20 @@
       "at": "2026-12-04T21:59:08.235Z",
       "followers": 1435,
       "views_total": 45412
+    },
+    {
+      "at": "2026-12-05T03:35:31.286Z",
+      "followers": 1436,
+      "views_total": 45550
     }
   ],
   "account": {
     "username": "nurwissen_official",
-    "followers_count": 1435,
+    "followers_count": 1436,
     "follows_count": 0,
     "media_count": 48,
     "id": "28768435396155579",
-    "at": "2026-12-04T21:59:08.235Z"
+    "at": "2026-12-05T03:35:31.286Z"
   },
   "reels": [
     {
@@ -785,45 +790,45 @@
       "permalink": "https://www.instagram.com/reel/DgieBr-Rcsc/",
       "posted": "2026-12-04T19:36:22+0000",
       "caption": "Jemand macht dich wütend. Und du schluckst es runter.\n\nDer K",
-      "views": 1375,
-      "reach": 1173,
-      "likes": 72,
+      "views": 1474,
+      "reach": 1271,
+      "likes": 76,
       "comments": 2,
-      "shares": 7,
-      "saved": 24,
-      "total_interactions": 107,
-      "ig_reels_avg_watch_time": 10624,
-      "ig_reels_video_view_total_time": 12579943
+      "shares": 17,
+      "saved": 26,
+      "total_interactions": 123,
+      "ig_reels_avg_watch_time": 10555,
+      "ig_reels_video_view_total_time": 13511051
     },
     {
       "id": "17991153725881277",
       "permalink": "https://www.instagram.com/reel/DgcIIbTTlAn/",
       "posted": "2026-12-02T08:29:45+0000",
       "caption": "Dein Nachbar grüßt seit Jahren nicht zurück. Der Koran nennt",
-      "views": 1449,
-      "reach": 1182,
+      "views": 1454,
+      "reach": 1185,
       "likes": 35,
       "comments": 1,
       "shares": 2,
       "saved": 16,
       "total_interactions": 56,
-      "ig_reels_avg_watch_time": 17054,
-      "ig_reels_video_view_total_time": 20243591
+      "ig_reels_avg_watch_time": 17042,
+      "ig_reels_video_view_total_time": 20263409
     },
     {
       "id": "18136578505749655",
       "permalink": "https://www.instagram.com/reel/DgZGjXfBawm/",
       "posted": "2026-12-01T04:18:21+0000",
       "caption": "Du hast jemandem Geld geliehen. Und er zahlt nicht zurück.\n\n",
-      "views": 8037,
-      "reach": 6576,
+      "views": 8062,
+      "reach": 6624,
       "likes": 269,
       "comments": 3,
       "shares": 139,
-      "saved": 101,
-      "total_interactions": 526,
-      "ig_reels_avg_watch_time": 17392,
-      "ig_reels_video_view_total_time": 115639528
+      "saved": 102,
+      "total_interactions": 527,
+      "ig_reels_avg_watch_time": 17398,
+      "ig_reels_video_view_total_time": 116030969
     },
     {
       "id": "18187161787437857",
@@ -845,30 +850,30 @@
       "permalink": "https://www.instagram.com/reel/DgPzIR7hP3s/",
       "posted": "2026-11-27T13:35:26+0000",
       "caption": "Jemand grüßt dich. Ab diesem Moment schuldest du etwas zurüc",
-      "views": 1238,
+      "views": 1240,
       "reach": 1107,
       "likes": 49,
       "comments": 1,
       "shares": 5,
       "saved": 13,
       "total_interactions": 68,
-      "ig_reels_avg_watch_time": 11230,
-      "ig_reels_video_view_total_time": 12522537
+      "ig_reels_avg_watch_time": 11223,
+      "ig_reels_video_view_total_time": 12525345
     },
     {
       "id": "18115425956156516",
       "permalink": "https://www.instagram.com/reel/DgNOt0WJBBi/",
       "posted": "2026-11-26T13:38:51+0000",
       "caption": "Dieser Vers steht auf Plakaten gegen den Islam. Und in den S",
-      "views": 253,
-      "reach": 200,
+      "views": 254,
+      "reach": 201,
       "likes": 0,
       "comments": 1,
       "shares": 1,
       "saved": 1,
       "total_interactions": 3,
-      "ig_reels_avg_watch_time": 7427,
-      "ig_reels_video_view_total_time": 1552430
+      "ig_reels_avg_watch_time": 7397,
+      "ig_reels_video_view_total_time": 1553493
     },
     {
       "id": "18009979823789606",
@@ -912,23 +917,23 @@
       "shares": 2,
       "saved": 17,
       "total_interactions": 60,
-      "ig_reels_avg_watch_time": 10506,
-      "ig_reels_video_view_total_time": 10874143
+      "ig_reels_avg_watch_time": 10499,
+      "ig_reels_video_view_total_time": 10877130
     },
     {
       "id": "18211653349371162",
       "permalink": "https://www.instagram.com/reel/DgCysyPD92C/",
       "posted": "2026-11-22T12:21:37+0000",
       "caption": "Dieser Vers wird gegen Serien, Spiele und Musik zitiert: „Ge",
-      "views": 281,
-      "reach": 205,
+      "views": 284,
+      "reach": 206,
       "likes": 1,
       "comments": 1,
       "shares": 0,
       "saved": 1,
       "total_interactions": 3,
-      "ig_reels_avg_watch_time": 11899,
-      "ig_reels_video_view_total_time": 2498859
+      "ig_reels_avg_watch_time": 11862,
+      "ig_reels_video_view_total_time": 2502982
     },
     {
       "id": "18112279132908263",
@@ -936,14 +941,14 @@
       "posted": "2026-11-21T18:01:04+0000",
       "caption": "Es gibt einen Hadith, der nicht das Glücksspiel bestraft, so",
       "views": 256,
-      "reach": 196,
+      "reach": 197,
       "likes": 5,
       "comments": 1,
       "shares": 0,
       "saved": 0,
       "total_interactions": 6,
-      "ig_reels_avg_watch_time": 9404,
-      "ig_reels_video_view_total_time": 1927834
+      "ig_reels_avg_watch_time": 9361,
+      "ig_reels_video_view_total_time": 1928378
     },
     {
       "id": "17986423538898704",
@@ -951,14 +956,14 @@
       "posted": "2026-11-21T12:15:56+0000",
       "caption": "DEIN GELD — TEIL 1 VON 8\n\nDu hast ein Sparbuch. Dann richtet",
       "views": 257,
-      "reach": 201,
+      "reach": 202,
       "likes": 5,
       "comments": 1,
       "shares": 0,
       "saved": 2,
       "total_interactions": 8,
-      "ig_reels_avg_watch_time": 5219,
-      "ig_reels_video_view_total_time": 1085690
+      "ig_reels_avg_watch_time": 5203,
+      "ig_reels_video_view_total_time": 1087428
     },
     {
       "id": "18010194677828804",
@@ -1010,30 +1015,30 @@
       "permalink": "https://www.instagram.com/reel/Df5O2AmDwdF/",
       "posted": "2026-11-18T19:15:10+0000",
       "caption": "Der Prophet (saw) hat eine Regel gegeben, die aus genau zwei",
-      "views": 3656,
+      "views": 3657,
       "reach": 3159,
       "likes": 161,
       "comments": 2,
       "shares": 58,
-      "saved": 47,
-      "total_interactions": 279,
-      "ig_reels_avg_watch_time": 16219,
-      "ig_reels_video_view_total_time": 51514157
+      "saved": 48,
+      "total_interactions": 280,
+      "ig_reels_avg_watch_time": 16241,
+      "ig_reels_video_view_total_time": 51598174
     },
     {
       "id": "18158649061503405",
       "permalink": "https://www.instagram.com/reel/Df4iQhsiN9p/",
       "posted": "2026-11-18T12:45:33+0000",
       "caption": "Jede Nacht geht ein Fenster auf — immer zur gleichen Zeit. U",
-      "views": 2096,
-      "reach": 1684,
+      "views": 2097,
+      "reach": 1686,
       "likes": 96,
       "comments": 1,
       "shares": 45,
       "saved": 36,
       "total_interactions": 186,
-      "ig_reels_avg_watch_time": 19763,
-      "ig_reels_video_view_total_time": 34289604
+      "ig_reels_avg_watch_time": 19753,
+      "ig_reels_video_view_total_time": 34291427
     },
     {
       "id": "17969988672230050",
@@ -1055,15 +1060,15 @@
       "permalink": "https://www.instagram.com/reel/Df1-RDGk9BN/",
       "posted": "2026-11-17T12:52:35+0000",
       "caption": "Es gibt einen Satz, den Muslime sagen, wenn jemand stirbt. A",
-      "views": 4060,
+      "views": 4061,
       "reach": 3319,
       "likes": 183,
       "comments": 1,
       "shares": 72,
       "saved": 54,
       "total_interactions": 323,
-      "ig_reels_avg_watch_time": 26144,
-      "ig_reels_video_view_total_time": 87870296
+      "ig_reels_avg_watch_time": 26136,
+      "ig_reels_video_view_total_time": 87871275
     },
     {
       "id": "18428033140152991",
@@ -1157,11 +1162,11 @@
     }
   ],
   "konto_tag": {
-    "reach": 2719,
-    "profile_views": 10,
-    "accounts_engaged": 200,
-    "total_interactions": 265,
-    "at": "2026-12-04T21:59:08.235Z"
+    "reach": 3014,
+    "profile_views": 12,
+    "accounts_engaged": 221,
+    "total_interactions": 296,
+    "at": "2026-12-05T03:35:31.286Z"
   },
   "trichter": [
     {
@@ -1219,6 +1224,14 @@
       "profile_views": 10,
       "accounts_engaged": 200,
       "total_interactions": 265
+    },
+    {
+      "at": "2026-12-05T03:35:31.286Z",
+      "followers": 1436,
+      "reach": 3014,
+      "profile_views": 12,
+      "accounts_engaged": 221,
+      "total_interactions": 296
     }
   ]
 }
