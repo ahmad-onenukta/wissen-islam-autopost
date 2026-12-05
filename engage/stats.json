@@ -779,61 +779,81 @@
       "at": "2026-12-05T12:36:20.598Z",
       "followers": 1435,
       "views_total": 45697
+    },
+    {
+      "at": "2026-12-05T20:54:26.789Z",
+      "followers": 1437,
+      "views_total": 43614
     }
   ],
   "account": {
     "username": "nurwissen_official",
-    "followers_count": 1435,
+    "followers_count": 1437,
     "follows_count": 0,
-    "media_count": 48,
+    "media_count": 49,
     "id": "28768435396155579",
-    "at": "2026-12-05T12:36:20.598Z"
+    "at": "2026-12-05T20:54:26.789Z"
   },
   "reels": [
+    {
+      "id": "18140282311637740",
+      "permalink": "https://www.instagram.com/reel/Dgk_UQ_zluk/",
+      "posted": "2026-12-05T19:06:00+0000",
+      "caption": "Du gibst Geld — und keiner sieht es. Genau das nennt der Kor",
+      "views": 149,
+      "reach": 126,
+      "likes": 1,
+      "comments": 1,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 2,
+      "ig_reels_avg_watch_time": 6739,
+      "ig_reels_video_view_total_time": 835720
+    },
     {
       "id": "18098451578680177",
       "permalink": "https://www.instagram.com/reel/DgieBr-Rcsc/",
       "posted": "2026-12-04T19:36:22+0000",
       "caption": "Jemand macht dich wütend. Und du schluckst es runter.\n\nDer K",
-      "views": 1561,
-      "reach": 1341,
-      "likes": 78,
+      "views": 1638,
+      "reach": 1402,
+      "likes": 82,
       "comments": 2,
       "shares": 18,
       "saved": 27,
-      "total_interactions": 127,
-      "ig_reels_avg_watch_time": 10634,
-      "ig_reels_video_view_total_time": 14387808
+      "total_interactions": 131,
+      "ig_reels_avg_watch_time": 10853,
+      "ig_reels_video_view_total_time": 15444633
     },
     {
       "id": "17991153725881277",
       "permalink": "https://www.instagram.com/reel/DgcIIbTTlAn/",
       "posted": "2026-12-02T08:29:45+0000",
       "caption": "Dein Nachbar grüßt seit Jahren nicht zurück. Der Koran nennt",
-      "views": 1464,
-      "reach": 1191,
+      "views": 1474,
+      "reach": 1194,
       "likes": 35,
       "comments": 1,
       "shares": 2,
       "saved": 16,
       "total_interactions": 56,
-      "ig_reels_avg_watch_time": 17106,
-      "ig_reels_video_view_total_time": 20424598
+      "ig_reels_avg_watch_time": 17092,
+      "ig_reels_video_view_total_time": 20476738
     },
     {
       "id": "18136578505749655",
       "permalink": "https://www.instagram.com/reel/DgZGjXfBawm/",
       "posted": "2026-12-01T04:18:21+0000",
       "caption": "Du hast jemandem Geld geliehen. Und er zahlt nicht zurück.\n\n",
-      "views": 8101,
-      "reach": 6660,
+      "views": 8161,
+      "reach": 6716,
       "likes": 269,
       "comments": 3,
       "shares": 139,
       "saved": 103,
       "total_interactions": 528,
-      "ig_reels_avg_watch_time": 17429,
-      "ig_reels_video_view_total_time": 116672648
+      "ig_reels_avg_watch_time": 17463,
+      "ig_reels_video_view_total_time": 117704200
     },
     {
       "id": "18187161787437857",
@@ -870,30 +890,30 @@
       "permalink": "https://www.instagram.com/reel/DgNOt0WJBBi/",
       "posted": "2026-11-26T13:38:51+0000",
       "caption": "Dieser Vers steht auf Plakaten gegen den Islam. Und in den S",
-      "views": 256,
-      "reach": 202,
+      "views": 261,
+      "reach": 204,
       "likes": 0,
       "comments": 1,
       "shares": 1,
       "saved": 1,
       "total_interactions": 3,
-      "ig_reels_avg_watch_time": 7373,
-      "ig_reels_video_view_total_time": 1555727
+      "ig_reels_avg_watch_time": 7518,
+      "ig_reels_video_view_total_time": 1616453
     },
     {
       "id": "18009979823789606",
       "permalink": "https://www.instagram.com/reel/DgKsTyrsPjA/",
       "posted": "2026-11-25T13:59:37+0000",
       "caption": "Es gibt eine Sünde, die selbst der Märtyrer nicht loswird.\n\n",
-      "views": 1782,
-      "reach": 1478,
+      "views": 1783,
+      "reach": 1480,
       "likes": 56,
       "comments": 1,
       "shares": 18,
       "saved": 25,
       "total_interactions": 106,
-      "ig_reels_avg_watch_time": 15264,
-      "ig_reels_video_view_total_time": 22865485
+      "ig_reels_avg_watch_time": 15254,
+      "ig_reels_video_view_total_time": 22867193
     },
     {
       "id": "18083275460377601",
@@ -915,15 +935,15 @@
       "permalink": "https://www.instagram.com/reel/DgDquEegsy5/",
       "posted": "2026-11-22T20:30:58+0000",
       "caption": "Der letzte Vorwurf lautet Ablenkung von den Pflichten. Beleg",
-      "views": 1165,
+      "views": 1166,
       "reach": 1016,
       "likes": 38,
       "comments": 1,
       "shares": 2,
       "saved": 17,
       "total_interactions": 60,
-      "ig_reels_avg_watch_time": 10489,
-      "ig_reels_video_view_total_time": 10877650
+      "ig_reels_avg_watch_time": 10480,
+      "ig_reels_video_view_total_time": 10878786
     },
     {
       "id": "18211653349371162",
@@ -945,15 +965,15 @@
       "permalink": "https://www.instagram.com/reel/DgA0v_WlS5N/",
       "posted": "2026-11-21T18:01:04+0000",
       "caption": "Es gibt einen Hadith, der nicht das Glücksspiel bestraft, so",
-      "views": 256,
-      "reach": 197,
+      "views": 258,
+      "reach": 199,
       "likes": 5,
       "comments": 1,
       "shares": 0,
       "saved": 0,
       "total_interactions": 6,
-      "ig_reels_avg_watch_time": 9361,
-      "ig_reels_video_view_total_time": 1928378
+      "ig_reels_avg_watch_time": 9300,
+      "ig_reels_video_view_total_time": 1934594
     },
     {
       "id": "17986423538898704",
@@ -1149,29 +1169,14 @@
       "total_interactions": 110,
       "ig_reels_avg_watch_time": 15462,
       "ig_reels_video_view_total_time": 25435167
-    },
-    {
-      "id": "18116442044136802",
-      "permalink": "https://www.instagram.com/reel/DfuE3z7k7NC/",
-      "posted": "2026-11-14T11:16:21+0000",
-      "caption": "„Die Sonne geht in einer schlammigen Quelle unter.\" (18:87, ",
-      "views": 2388,
-      "reach": 2011,
-      "likes": 83,
-      "comments": 4,
-      "shares": 8,
-      "saved": 20,
-      "total_interactions": 117,
-      "ig_reels_avg_watch_time": 16851,
-      "ig_reels_video_view_total_time": 35523859
     }
   ],
   "konto_tag": {
-    "reach": 2071,
-    "profile_views": 8,
-    "accounts_engaged": 155,
-    "total_interactions": 210,
-    "at": "2026-12-05T12:36:20.598Z"
+    "reach": 2401,
+    "profile_views": 11,
+    "accounts_engaged": 169,
+    "total_interactions": 235,
+    "at": "2026-12-05T20:54:26.789Z"
   },
   "trichter": [
     {
@@ -1245,6 +1250,14 @@
       "profile_views": 8,
       "accounts_engaged": 155,
       "total_interactions": 210
+    },
+    {
+      "at": "2026-12-05T20:54:26.789Z",
+      "followers": 1437,
+      "reach": 2401,
+      "profile_views": 11,
+      "accounts_engaged": 169,
+      "total_interactions": 235
     }
   ]
 }
