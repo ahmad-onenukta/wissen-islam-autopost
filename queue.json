@@ -1137,13 +1137,26 @@
     "brand": "nurwissen",
     "file": "nurwissen-058-geld.mp4",
     "publish_at": "2026-12-05T18:00:00.000Z",
-    "status": "ready",
+    "status": "posted",
     "targets": [
       "instagram",
       "youtube"
     ],
     "caption": "Du gibst Geld — und keiner sieht es. Genau das nennt der Koran besser.\n\nDer Koran vergleicht zwei Arten zu geben — und stellt die verborgene über die offene.\n\n„Und wenn ihr sie verbirgt und den Armen gibt, so ist das besser für euch.\" (2:271, andere Zählung 2:272)\n\nVerboten ist das offene Geben damit nicht; der Vers nennt es im Satz davor ausdrücklich gut. Aber beim offenen Geben ist immer jemand dabei, der zuschaut — und damit ein Anteil, der nicht beim Armen ankommt.\n\nVerborgen heißt auch: der Empfänger weiß nicht, von wem. Er muss sich nicht bedanken und dir nicht wie einem Gläubiger in die Augen sehen.\n\nWann hast du das zuletzt gemacht?\n\nHier gibt es jeden Abend einen Vers mit Quelle und Zählung — @nurwissen_official\n\nQuellen: Koran 2:271 (andere Zählung 2:272)\n\n#islam #koran #muslim #wissen #deutsch",
     "first_comment": "Der Vers verbietet das offene Geben nicht — er stellt das verborgene darüber. Wann hast du das zuletzt gemacht?",
-    "thumb_offset": 2000
+    "thumb_offset": 2000,
+    "results": {
+      "instagram": {
+        "media_id": "18140282311637740",
+        "trial": false
+      },
+      "youtube": {
+        "video_id": "e7gC6KnTSxE"
+      }
+    },
+    "media_id": "18140282311637740",
+    "first_comment_id": "18130080371022737",
+    "youtube_id": "e7gC6KnTSxE",
+    "posted_at": "2026-12-05T19:04:16.231Z"
   }
 ]
