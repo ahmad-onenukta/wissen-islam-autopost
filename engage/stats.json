@@ -784,6 +784,11 @@
       "at": "2026-12-05T20:54:26.789Z",
       "followers": 1437,
       "views_total": 43614
+    },
+    {
+      "at": "2026-12-06T02:16:14.873Z",
+      "followers": 1437,
+      "views_total": 43677
     }
   ],
   "account": {
@@ -792,7 +797,7 @@
     "follows_count": 0,
     "media_count": 49,
     "id": "28768435396155579",
-    "at": "2026-12-05T20:54:26.789Z"
+    "at": "2026-12-06T02:16:14.873Z"
   },
   "reels": [
     {
@@ -800,60 +805,60 @@
       "permalink": "https://www.instagram.com/reel/Dgk_UQ_zluk/",
       "posted": "2026-12-05T19:06:00+0000",
       "caption": "Du gibst Geld — und keiner sieht es. Genau das nennt der Kor",
-      "views": 149,
-      "reach": 126,
+      "views": 171,
+      "reach": 137,
       "likes": 1,
       "comments": 1,
       "shares": 0,
       "saved": 0,
       "total_interactions": 2,
-      "ig_reels_avg_watch_time": 6739,
-      "ig_reels_video_view_total_time": 835720
+      "ig_reels_avg_watch_time": 6420,
+      "ig_reels_video_view_total_time": 879623
     },
     {
       "id": "18098451578680177",
       "permalink": "https://www.instagram.com/reel/DgieBr-Rcsc/",
       "posted": "2026-12-04T19:36:22+0000",
       "caption": "Jemand macht dich wütend. Und du schluckst es runter.\n\nDer K",
-      "views": 1638,
-      "reach": 1402,
-      "likes": 82,
+      "views": 1653,
+      "reach": 1412,
+      "likes": 83,
       "comments": 2,
-      "shares": 18,
+      "shares": 19,
       "saved": 27,
-      "total_interactions": 131,
-      "ig_reels_avg_watch_time": 10853,
-      "ig_reels_video_view_total_time": 15444633
+      "total_interactions": 133,
+      "ig_reels_avg_watch_time": 10874,
+      "ig_reels_video_view_total_time": 15615961
     },
     {
       "id": "17991153725881277",
       "permalink": "https://www.instagram.com/reel/DgcIIbTTlAn/",
       "posted": "2026-12-02T08:29:45+0000",
       "caption": "Dein Nachbar grüßt seit Jahren nicht zurück. Der Koran nennt",
-      "views": 1474,
-      "reach": 1194,
+      "views": 1476,
+      "reach": 1198,
       "likes": 35,
       "comments": 1,
       "shares": 2,
       "saved": 16,
       "total_interactions": 56,
-      "ig_reels_avg_watch_time": 17092,
-      "ig_reels_video_view_total_time": 20476738
+      "ig_reels_avg_watch_time": 17068,
+      "ig_reels_video_view_total_time": 20482587
     },
     {
       "id": "18136578505749655",
       "permalink": "https://www.instagram.com/reel/DgZGjXfBawm/",
       "posted": "2026-12-01T04:18:21+0000",
       "caption": "Du hast jemandem Geld geliehen. Und er zahlt nicht zurück.\n\n",
-      "views": 8161,
-      "reach": 6716,
-      "likes": 269,
+      "views": 8182,
+      "reach": 6737,
+      "likes": 270,
       "comments": 3,
       "shares": 139,
-      "saved": 103,
-      "total_interactions": 528,
-      "ig_reels_avg_watch_time": 17463,
-      "ig_reels_video_view_total_time": 117704200
+      "saved": 104,
+      "total_interactions": 530,
+      "ig_reels_avg_watch_time": 17454,
+      "ig_reels_video_view_total_time": 118027483
     },
     {
       "id": "18187161787437857",
@@ -1025,15 +1030,15 @@
       "permalink": "https://www.instagram.com/reel/Df70aU_jcVH/",
       "posted": "2026-11-19T19:22:07+0000",
       "caption": "Ob Musik erlaubt ist, entscheidet sich an einem einzigen Had",
-      "views": 2431,
+      "views": 2433,
       "reach": 1890,
       "likes": 59,
       "comments": 1,
       "shares": 15,
       "saved": 43,
       "total_interactions": 118,
-      "ig_reels_avg_watch_time": 40807,
-      "ig_reels_video_view_total_time": 80757513
+      "ig_reels_avg_watch_time": 40787,
+      "ig_reels_video_view_total_time": 80758898
     },
     {
       "id": "18106103903528793",
@@ -1085,15 +1090,15 @@
       "permalink": "https://www.instagram.com/reel/Df1-RDGk9BN/",
       "posted": "2026-11-17T12:52:35+0000",
       "caption": "Es gibt einen Satz, den Muslime sagen, wenn jemand stirbt. A",
-      "views": 4061,
+      "views": 4062,
       "reach": 3319,
       "likes": 183,
       "comments": 1,
       "shares": 72,
       "saved": 54,
       "total_interactions": 323,
-      "ig_reels_avg_watch_time": 26136,
-      "ig_reels_video_view_total_time": 87871275
+      "ig_reels_avg_watch_time": 26129,
+      "ig_reels_video_view_total_time": 87871950
     },
     {
       "id": "18428033140152991",
@@ -1172,11 +1177,11 @@
     }
   ],
   "konto_tag": {
-    "reach": 2401,
-    "profile_views": 11,
-    "accounts_engaged": 169,
-    "total_interactions": 235,
-    "at": "2026-12-05T20:54:26.789Z"
+    "reach": 2627,
+    "profile_views": 12,
+    "accounts_engaged": 188,
+    "total_interactions": 261,
+    "at": "2026-12-06T02:16:14.873Z"
   },
   "trichter": [
     {
@@ -1258,6 +1263,14 @@
       "profile_views": 11,
       "accounts_engaged": 169,
       "total_interactions": 235
+    },
+    {
+      "at": "2026-12-06T02:16:14.873Z",
+      "followers": 1437,
+      "reach": 2627,
+      "profile_views": 12,
+      "accounts_engaged": 188,
+      "total_interactions": 261
     }
   ]
 }
