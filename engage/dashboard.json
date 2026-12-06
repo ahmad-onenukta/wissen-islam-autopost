@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T10:50:03.316Z",
+  "generated_at": "2026-12-06T19:14:20.375Z",
   "brands": [
     {
       "slug": "nurwissen",
@@ -33,8 +33,8 @@
       },
       "runway_days": 0,
       "next": null,
-      "views_total": 43714,
-      "avg_views": 1749,
+      "views_total": 43786,
+      "avg_views": 1751,
       "engagement_rate": 7.3
     }
   ],
@@ -83,8 +83,8 @@
       "media_id": "18117667283182445",
       "permalink": "https://www.instagram.com/reel/DgPzIR7hP3s/",
       "metrics": {
-        "views": 1241,
-        "reach": 1108,
+        "views": 1242,
+        "reach": 1110,
         "likes": 49,
         "comments": 1,
         "shares": 5,
@@ -1050,7 +1050,7 @@
       "media_id": "18048249335823792",
       "permalink": "https://www.instagram.com/reel/DfxYBX5pQlR/",
       "metrics": {
-        "views": 2254,
+        "views": 2255,
         "reach": 1995,
         "likes": 69,
         "comments": 1,
@@ -2082,7 +2082,7 @@
       "media_id": "17986423538898704",
       "permalink": "https://www.instagram.com/reel/DgANO-IjrOD/",
       "metrics": {
-        "views": 258,
+        "views": 259,
         "reach": 203,
         "likes": 5,
         "comments": 1,
@@ -2344,9 +2344,9 @@
       "media_id": "18136578505749655",
       "permalink": "https://www.instagram.com/reel/DgZGjXfBawm/",
       "metrics": {
-        "views": 8202,
-        "reach": 6770,
-        "likes": 270,
+        "views": 8241,
+        "reach": 6829,
+        "likes": 273,
         "comments": 3,
         "shares": 139,
         "saved": 105
@@ -2397,8 +2397,8 @@
       "media_id": "17991153725881277",
       "permalink": "https://www.instagram.com/reel/DgcIIbTTlAn/",
       "metrics": {
-        "views": 1483,
-        "reach": 1203,
+        "views": 1497,
+        "reach": 1207,
         "likes": 36,
         "comments": 1,
         "shares": 2,
@@ -2450,8 +2450,8 @@
       "media_id": "18098451578680177",
       "permalink": "https://www.instagram.com/reel/DgieBr-Rcsc/",
       "metrics": {
-        "views": 1654,
-        "reach": 1414,
+        "views": 1659,
+        "reach": 1416,
         "likes": 83,
         "comments": 2,
         "shares": 19,
@@ -2503,8 +2503,8 @@
       "media_id": "18140282311637740",
       "permalink": "https://www.instagram.com/reel/Dgk_UQ_zluk/",
       "metrics": {
-        "views": 177,
-        "reach": 139,
+        "views": 188,
+        "reach": 147,
         "likes": 1,
         "comments": 1,
         "shares": 0,
@@ -2520,7 +2520,7 @@
       "follows_count": 0,
       "media_count": 49,
       "id": "28768435396155579",
-      "at": "2026-12-06T10:49:48.577Z"
+      "at": "2026-12-06T19:14:07.335Z"
     },
     "history": [
       {
@@ -3317,6 +3317,11 @@
         "at": "2026-12-06T10:49:48.577Z",
         "followers": 1437,
         "views_total": 43714
+      },
+      {
+        "at": "2026-12-06T19:14:07.335Z",
+        "followers": 1437,
+        "views_total": 43786
       }
     ],
     "reels": [
@@ -3325,60 +3330,60 @@
         "permalink": "https://www.instagram.com/reel/Dgk_UQ_zluk/",
         "posted": "2026-12-05T19:06:00+0000",
         "caption": "Du gibst Geld — und keiner sieht es. Genau das nennt der Kor",
-        "views": 177,
-        "reach": 139,
+        "views": 188,
+        "reach": 147,
         "likes": 1,
         "comments": 1,
         "shares": 0,
         "saved": 0,
         "total_interactions": 2,
-        "ig_reels_avg_watch_time": 6321,
-        "ig_reels_video_view_total_time": 891327
+        "ig_reels_avg_watch_time": 6225,
+        "ig_reels_video_view_total_time": 927657
       },
       {
         "id": "18098451578680177",
         "permalink": "https://www.instagram.com/reel/DgieBr-Rcsc/",
         "posted": "2026-12-04T19:36:22+0000",
         "caption": "Jemand macht dich wütend. Und du schluckst es runter.\n\nDer K",
-        "views": 1654,
-        "reach": 1414,
+        "views": 1659,
+        "reach": 1416,
         "likes": 83,
         "comments": 2,
         "shares": 19,
         "saved": 27,
         "total_interactions": 133,
-        "ig_reels_avg_watch_time": 10865,
-        "ig_reels_video_view_total_time": 15624779
+        "ig_reels_avg_watch_time": 10834,
+        "ig_reels_video_view_total_time": 15633559
       },
       {
         "id": "17991153725881277",
         "permalink": "https://www.instagram.com/reel/DgcIIbTTlAn/",
         "posted": "2026-12-02T08:29:45+0000",
         "caption": "Dein Nachbar grüßt seit Jahren nicht zurück. Der Koran nennt",
-        "views": 1483,
-        "reach": 1203,
+        "views": 1497,
+        "reach": 1207,
         "likes": 36,
         "comments": 1,
         "shares": 2,
         "saved": 16,
         "total_interactions": 57,
-        "ig_reels_avg_watch_time": 16997,
-        "ig_reels_video_view_total_time": 20516452
+        "ig_reels_avg_watch_time": 17009,
+        "ig_reels_video_view_total_time": 20615243
       },
       {
         "id": "18136578505749655",
         "permalink": "https://www.instagram.com/reel/DgZGjXfBawm/",
         "posted": "2026-12-01T04:18:21+0000",
         "caption": "Du hast jemandem Geld geliehen. Und er zahlt nicht zurück.\n\n",
-        "views": 8202,
-        "reach": 6770,
-        "likes": 270,
+        "views": 8241,
+        "reach": 6829,
+        "likes": 273,
         "comments": 3,
         "shares": 139,
         "saved": 105,
-        "total_interactions": 531,
-        "ig_reels_avg_watch_time": 17466,
-        "ig_reels_video_view_total_time": 118391056
+        "total_interactions": 533,
+        "ig_reels_avg_watch_time": 17419,
+        "ig_reels_video_view_total_time": 118699400
       },
       {
         "id": "18187161787437857",
@@ -3400,15 +3405,15 @@
         "permalink": "https://www.instagram.com/reel/DgPzIR7hP3s/",
         "posted": "2026-11-27T13:35:26+0000",
         "caption": "Jemand grüßt dich. Ab diesem Moment schuldest du etwas zurüc",
-        "views": 1241,
-        "reach": 1108,
+        "views": 1242,
+        "reach": 1110,
         "likes": 49,
         "comments": 1,
         "shares": 5,
         "saved": 13,
         "total_interactions": 68,
-        "ig_reels_avg_watch_time": 11214,
-        "ig_reels_video_view_total_time": 12526364
+        "ig_reels_avg_watch_time": 11208,
+        "ig_reels_video_view_total_time": 12530637
       },
       {
         "id": "18115425956156516",
@@ -3505,15 +3510,15 @@
         "permalink": "https://www.instagram.com/reel/DgANO-IjrOD/",
         "posted": "2026-11-21T12:15:56+0000",
         "caption": "DEIN GELD — TEIL 1 VON 8\n\nDu hast ein Sparbuch. Dann richtet",
-        "views": 258,
+        "views": 259,
         "reach": 203,
         "likes": 5,
         "comments": 1,
         "shares": 0,
         "saved": 2,
         "total_interactions": 8,
-        "ig_reels_avg_watch_time": 5187,
-        "ig_reels_video_view_total_time": 1089364
+        "ig_reels_avg_watch_time": 5165,
+        "ig_reels_video_view_total_time": 1089834
       },
       {
         "id": "18010194677828804",
@@ -3655,15 +3660,15 @@
         "permalink": "https://www.instagram.com/reel/DfxYBX5pQlR/",
         "posted": "2026-11-15T18:01:29+0000",
         "caption": "Ein Mann fragt den Propheten (saw): Wer verdient es am meist",
-        "views": 2254,
+        "views": 2255,
         "reach": 1995,
         "likes": 69,
         "comments": 1,
         "shares": 33,
         "saved": 17,
         "total_interactions": 123,
-        "ig_reels_avg_watch_time": 17193,
-        "ig_reels_video_view_total_time": 34249585
+        "ig_reels_avg_watch_time": 17186,
+        "ig_reels_video_view_total_time": 34251851
       },
       {
         "id": "17915237094482339",
@@ -3760,8 +3765,8 @@
   "health": {
     "min_runway": 3,
     "last_post": "2026-12-05T19:04:16.231Z",
-    "last_post_hours": 16,
-    "last_engage": "2026-12-06T10:49:48.577Z",
+    "last_post_hours": 24,
+    "last_engage": "2026-12-06T19:14:07.335Z",
     "last_engage_hours": 0,
     "scripts_total": 52,
     "videos_ready": 0,
