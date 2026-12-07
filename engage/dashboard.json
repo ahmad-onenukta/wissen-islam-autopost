@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T01:28:53.329Z",
+  "generated_at": "2026-12-07T10:29:48.301Z",
   "brands": [
     {
       "slug": "nurwissen",
@@ -20,7 +20,7 @@
         "facebook": ""
       },
       "voice": "robert",
-      "followers": 1439,
+      "followers": 1437,
       "counts": {
         "script": 1,
         "checked": 0,
@@ -33,7 +33,7 @@
       },
       "runway_days": 0,
       "next": null,
-      "views_total": 43842,
+      "views_total": 43861,
       "avg_views": 1754,
       "engagement_rate": 7.3
     }
@@ -2344,12 +2344,12 @@
       "media_id": "18136578505749655",
       "permalink": "https://www.instagram.com/reel/DgZGjXfBawm/",
       "metrics": {
-        "views": 8276,
-        "reach": 6852,
+        "views": 8291,
+        "reach": 6858,
         "likes": 274,
         "comments": 3,
         "shares": 139,
-        "saved": 105
+        "saved": 106
       },
       "order_rank": 999
     },
@@ -2450,7 +2450,7 @@
       "media_id": "18098451578680177",
       "permalink": "https://www.instagram.com/reel/DgieBr-Rcsc/",
       "metrics": {
-        "views": 1667,
+        "views": 1669,
         "reach": 1420,
         "likes": 84,
         "comments": 2,
@@ -2503,8 +2503,8 @@
       "media_id": "18140282311637740",
       "permalink": "https://www.instagram.com/reel/Dgk_UQ_zluk/",
       "metrics": {
-        "views": 192,
-        "reach": 151,
+        "views": 194,
+        "reach": 153,
         "likes": 1,
         "comments": 1,
         "shares": 0,
@@ -2516,11 +2516,11 @@
   "stats": {
     "account": {
       "username": "nurwissen_official",
-      "followers_count": 1439,
+      "followers_count": 1437,
       "follows_count": 0,
       "media_count": 49,
       "id": "28768435396155579",
-      "at": "2026-12-07T01:28:20.685Z"
+      "at": "2026-12-07T10:29:32.941Z"
     },
     "history": [
       {
@@ -3327,6 +3327,11 @@
         "at": "2026-12-07T01:28:20.685Z",
         "followers": 1439,
         "views_total": 43842
+      },
+      {
+        "at": "2026-12-07T10:29:32.941Z",
+        "followers": 1437,
+        "views_total": 43861
       }
     ],
     "reels": [
@@ -3335,30 +3340,30 @@
         "permalink": "https://www.instagram.com/reel/Dgk_UQ_zluk/",
         "posted": "2026-12-05T19:06:00+0000",
         "caption": "Du gibst Geld — und keiner sieht es. Genau das nennt der Kor",
-        "views": 192,
-        "reach": 151,
+        "views": 194,
+        "reach": 153,
         "likes": 1,
         "comments": 1,
         "shares": 0,
         "saved": 0,
         "total_interactions": 2,
-        "ig_reels_avg_watch_time": 6532,
-        "ig_reels_video_view_total_time": 999527
+        "ig_reels_avg_watch_time": 6663,
+        "ig_reels_video_view_total_time": 1039483
       },
       {
         "id": "18098451578680177",
         "permalink": "https://www.instagram.com/reel/DgieBr-Rcsc/",
         "posted": "2026-12-04T19:36:22+0000",
         "caption": "Jemand macht dich wütend. Und du schluckst es runter.\n\nDer K",
-        "views": 1667,
+        "views": 1669,
         "reach": 1420,
         "likes": 84,
         "comments": 2,
         "shares": 19,
         "saved": 27,
         "total_interactions": 134,
-        "ig_reels_avg_watch_time": 10854,
-        "ig_reels_video_view_total_time": 15706586
+        "ig_reels_avg_watch_time": 10846,
+        "ig_reels_video_view_total_time": 15717004
       },
       {
         "id": "17991153725881277",
@@ -3380,15 +3385,15 @@
         "permalink": "https://www.instagram.com/reel/DgZGjXfBawm/",
         "posted": "2026-12-01T04:18:21+0000",
         "caption": "Du hast jemandem Geld geliehen. Und er zahlt nicht zurück.\n\n",
-        "views": 8276,
-        "reach": 6852,
+        "views": 8291,
+        "reach": 6858,
         "likes": 274,
         "comments": 3,
         "shares": 139,
-        "saved": 105,
-        "total_interactions": 535,
-        "ig_reels_avg_watch_time": 17420,
-        "ig_reels_video_view_total_time": 119207449
+        "saved": 106,
+        "total_interactions": 536,
+        "ig_reels_avg_watch_time": 17421,
+        "ig_reels_video_view_total_time": 119462188
       },
       {
         "id": "18187161787437857",
@@ -3770,8 +3775,8 @@
   "health": {
     "min_runway": 3,
     "last_post": "2026-12-05T19:04:16.231Z",
-    "last_post_hours": 30,
-    "last_engage": "2026-12-07T01:28:20.685Z",
+    "last_post_hours": 39,
+    "last_engage": "2026-12-07T10:29:32.941Z",
     "last_engage_hours": 0,
     "scripts_total": 52,
     "videos_ready": 0,
@@ -3781,6 +3786,11 @@
         "brand": "nurwissen",
         "text": "Vorrat nur 0 Tag(e) in der Queue (Soll 3). 0 gepruefte Scripts warten auf Produktion.",
         "action": "produce"
+      },
+      {
+        "level": "error",
+        "text": "Letzter Post vor 39 h – Posting-Workflow pruefen.",
+        "action": "actions"
       }
     ],
     "status": "error"

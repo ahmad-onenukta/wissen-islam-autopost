@@ -804,15 +804,20 @@
       "at": "2026-12-07T01:28:20.685Z",
       "followers": 1439,
       "views_total": 43842
+    },
+    {
+      "at": "2026-12-07T10:29:32.941Z",
+      "followers": 1437,
+      "views_total": 43861
     }
   ],
   "account": {
     "username": "nurwissen_official",
-    "followers_count": 1439,
+    "followers_count": 1437,
     "follows_count": 0,
     "media_count": 49,
     "id": "28768435396155579",
-    "at": "2026-12-07T01:28:20.685Z"
+    "at": "2026-12-07T10:29:32.941Z"
   },
   "reels": [
     {
@@ -820,30 +825,30 @@
       "permalink": "https://www.instagram.com/reel/Dgk_UQ_zluk/",
       "posted": "2026-12-05T19:06:00+0000",
       "caption": "Du gibst Geld — und keiner sieht es. Genau das nennt der Kor",
-      "views": 192,
-      "reach": 151,
+      "views": 194,
+      "reach": 153,
       "likes": 1,
       "comments": 1,
       "shares": 0,
       "saved": 0,
       "total_interactions": 2,
-      "ig_reels_avg_watch_time": 6532,
-      "ig_reels_video_view_total_time": 999527
+      "ig_reels_avg_watch_time": 6663,
+      "ig_reels_video_view_total_time": 1039483
     },
     {
       "id": "18098451578680177",
       "permalink": "https://www.instagram.com/reel/DgieBr-Rcsc/",
       "posted": "2026-12-04T19:36:22+0000",
       "caption": "Jemand macht dich wütend. Und du schluckst es runter.\n\nDer K",
-      "views": 1667,
+      "views": 1669,
       "reach": 1420,
       "likes": 84,
       "comments": 2,
       "shares": 19,
       "saved": 27,
       "total_interactions": 134,
-      "ig_reels_avg_watch_time": 10854,
-      "ig_reels_video_view_total_time": 15706586
+      "ig_reels_avg_watch_time": 10846,
+      "ig_reels_video_view_total_time": 15717004
     },
     {
       "id": "17991153725881277",
@@ -865,15 +870,15 @@
       "permalink": "https://www.instagram.com/reel/DgZGjXfBawm/",
       "posted": "2026-12-01T04:18:21+0000",
       "caption": "Du hast jemandem Geld geliehen. Und er zahlt nicht zurück.\n\n",
-      "views": 8276,
-      "reach": 6852,
+      "views": 8291,
+      "reach": 6858,
       "likes": 274,
       "comments": 3,
       "shares": 139,
-      "saved": 105,
-      "total_interactions": 535,
-      "ig_reels_avg_watch_time": 17420,
-      "ig_reels_video_view_total_time": 119207449
+      "saved": 106,
+      "total_interactions": 536,
+      "ig_reels_avg_watch_time": 17421,
+      "ig_reels_video_view_total_time": 119462188
     },
     {
       "id": "18187161787437857",
@@ -1192,11 +1197,11 @@
     }
   ],
   "konto_tag": {
-    "reach": 1420,
-    "profile_views": 12,
-    "accounts_engaged": 94,
-    "total_interactions": 130,
-    "at": "2026-12-07T01:28:20.685Z"
+    "reach": 782,
+    "profile_views": 6,
+    "accounts_engaged": 53,
+    "total_interactions": 73,
+    "at": "2026-12-07T10:29:32.941Z"
   },
   "trichter": [
     {
@@ -1310,6 +1315,14 @@
       "profile_views": 12,
       "accounts_engaged": 94,
       "total_interactions": 130
+    },
+    {
+      "at": "2026-12-07T10:29:32.941Z",
+      "followers": 1437,
+      "reach": 782,
+      "profile_views": 6,
+      "accounts_engaged": 53,
+      "total_interactions": 73
     }
   ]
 }
