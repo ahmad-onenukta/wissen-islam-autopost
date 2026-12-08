@@ -1,0 +1,83 @@
+{
+  "id": "062",
+  "thema": "Geld",
+  "title": "Mehr verdienen und trotzdem nicht auskommen — der Vers nennt eine Bedingung",
+  "hook": "Du verdienst mehr als früher. Und es reicht trotzdem nicht.",
+  "appeal": "Wofür hast du zuletzt gedankt?",
+  "caption": "Du verdienst mehr als früher. Und es reicht trotzdem nicht.\n\nDer Koran nennt dafür keinen Rechenfehler, sondern eine Bedingung.\n\n„Wenn ihr dankbar seid, werde Ich euch gewiss mehr geben.\" (14:7, andere Zählung 14:8)\n\nDer Satz hört dort nicht auf. Der zweite Halbsatz nennt die Gegenseite: Undank und eine strenge Strafe. Dasselbe Verb, die andere Richtung.\n\nUnd „mehr\" heißt nicht zwingend mehr Geld. Es kann auch heißen, dass dasselbe Geld weiter reicht.\n\nWofür hast du zuletzt gedankt?\n\nHier gibt es jeden Abend einen Vers mit Quelle und Zählung — @nurwissen_official\n\nQuellen: Koran 14:7 (andere Zählung 14:8)\n\n#islam #koran #muslim #wissen #deutsch",
+  "first_comment": "„Mehr\" heißt nicht zwingend mehr Geld — es kann auch heißen, dass dasselbe weiter reicht. Wofür hast du zuletzt gedankt?",
+  "thumb_offset": 4500,
+  "vo_full": "Du verdienst mehr als früher. Und es reicht trotzdem nicht. [pause] Der Koran nennt dafür keinen Rechenfehler. Er nennt etwas anderes. [pause] Vier Worte stehen da, als Zusage. Sure vierzehn, Vers sieben. [pause] Dankbarkeit steht hier nicht als Gefühl. Sie steht als Bedingung. [pause] Der Satz steht als Zusage Gottes selbst. In der Ich-Form. [pause] Und die Anrede geht nicht an einen Einzelnen. Sie steht im Plural. [pause] Und der Vers hört da nicht auf. Der nächste Halbsatz ist der unbequeme. [pause] Wenn ihr undankbar seid, ist Meine Strafe streng. Dasselbe Verb, die andere Richtung. [pause] Mehr heißt dabei nicht zwingend mehr Geld. Es kann auch heißen: dasselbe Geld reicht weiter. [pause] Du verdienst mehr als früher. Wofür hast du zuletzt gedankt?",
+  "sources": [
+    "Koran 14:7 (andere Zählung 14:8)"
+  ],
+  "blocks": [
+    {
+      "top": "Du verdienst mehr als früher.",
+      "big": "Und es reicht trotzdem *nicht*.",
+      "visual": "none"
+    },
+    {
+      "top": "Der Koran nennt dafür keinen Rechenfehler.",
+      "big": "Er nennt etwas *anderes*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Vier Worte stehen da, als *Zusage*.",
+      "big": "Sure vierzehn, Vers *sieben*.",
+      "visual": "ayah",
+      "ar": "*لَئِن شَكَرْتُمْ لَأَزِيدَنَّكُمْ*",
+      "de": "Wenn ihr dankbar seid, werde Ich euch gewiss mehr geben.",
+      "ref": "SURE 14 · VERS 7"
+    },
+    {
+      "top": "Dankbarkeit steht hier nicht als Gefühl.",
+      "big": "Sie steht als *Bedingung*.",
+      "visual": "slider"
+    },
+    {
+      "top": "Der Satz steht als Zusage Gottes selbst.",
+      "big": "In der *Ich-Form*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Und die Anrede geht nicht an einen Einzelnen.",
+      "big": "Sie steht im *Plural*.",
+      "visual": "slider"
+    },
+    {
+      "top": "Und der Vers hört da nicht auf.",
+      "big": "Der nächste Halbsatz ist der *unbequeme*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Wenn ihr undankbar seid, ist Meine Strafe *streng*.",
+      "big": "Dasselbe Verb, die andere *Richtung*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Mehr heißt dabei nicht zwingend mehr *Geld*.",
+      "big": "Es kann auch heißen: dasselbe Geld reicht *weiter*.",
+      "visual": "slider"
+    },
+    {
+      "top": "Du verdienst mehr als früher.",
+      "big": "Wofür hast du zuletzt *gedankt*?",
+      "visual": "question"
+    },
+    {
+      "top": "",
+      "big": "",
+      "visual": "sources",
+      "sources": [
+        "Koran 14:7 (andere Zählung 14:8)"
+      ]
+    }
+  ],
+  "handle": "@nurwissen_official",
+  "theme": "dark",
+  "captions": false,
+  "variant": "A-essay-wordsync",
+  "align": "left",
+  "voice": "robert"
+}
