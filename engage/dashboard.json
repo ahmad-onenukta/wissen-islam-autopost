@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T10:50:43.176Z",
+  "generated_at": "2026-12-08T22:20:23.577Z",
   "brands": [
     {
       "slug": "nurwissen",
@@ -20,21 +20,21 @@
         "facebook": ""
       },
       "voice": "robert",
-      "followers": 1435,
+      "followers": 1438,
       "counts": {
         "script": 1,
         "checked": 0,
         "voice": 0,
         "video": 0,
-        "queued": 0,
+        "queued": 3,
         "paused": 0,
-        "live": 51,
+        "live": 52,
         "archive": 0
       },
-      "runway_days": 0,
-      "next": null,
-      "views_total": 44071,
-      "avg_views": 1763,
+      "runway_days": 3,
+      "next": "2026-12-09T18:00:00.000Z",
+      "views_total": 42402,
+      "avg_views": 1696,
       "engagement_rate": 7.3
     }
   ],
@@ -620,7 +620,7 @@
       "media_id": "18428033140152991",
       "permalink": "https://www.instagram.com/reel/Df0P9tlAtyY/",
       "metrics": {
-        "views": 2385,
+        "views": 2386,
         "reach": 2014,
         "likes": 94,
         "comments": 1,
@@ -676,15 +676,8 @@
         }
       },
       "media_id": "18201330337387100",
-      "permalink": "https://www.instagram.com/reel/DfuzPLWGduA/",
-      "metrics": {
-        "views": 1887,
-        "reach": 1641,
-        "likes": 74,
-        "comments": 3,
-        "shares": 17,
-        "saved": 13
-      },
+      "permalink": null,
+      "metrics": null,
       "order_rank": 999
     },
     {
@@ -935,12 +928,12 @@
       "media_id": "18106103903528793",
       "permalink": "https://www.instagram.com/reel/Df5O2AmDwdF/",
       "metrics": {
-        "views": 3660,
+        "views": 3661,
         "reach": 3159,
         "likes": 161,
         "comments": 2,
         "shares": 58,
-        "saved": 48
+        "saved": 49
       },
       "order_rank": 999
     },
@@ -1050,7 +1043,7 @@
       "media_id": "18048249335823792",
       "permalink": "https://www.instagram.com/reel/DfxYBX5pQlR/",
       "metrics": {
-        "views": 2255,
+        "views": 2256,
         "reach": 1995,
         "likes": 69,
         "comments": 1,
@@ -1325,8 +1318,8 @@
       "media_id": "18030154736696806",
       "permalink": "https://www.instagram.com/reel/Df1-RDGk9BN/",
       "metrics": {
-        "views": 4072,
-        "reach": 3324,
+        "views": 4073,
+        "reach": 3329,
         "likes": 183,
         "comments": 1,
         "shares": 79,
@@ -2186,8 +2179,8 @@
       "media_id": "18009979823789606",
       "permalink": "https://www.instagram.com/reel/DgKsTyrsPjA/",
       "metrics": {
-        "views": 1793,
-        "reach": 1483,
+        "views": 1794,
+        "reach": 1485,
         "likes": 56,
         "comments": 1,
         "shares": 18,
@@ -2344,12 +2337,12 @@
       "media_id": "18136578505749655",
       "permalink": "https://www.instagram.com/reel/DgZGjXfBawm/",
       "metrics": {
-        "views": 8386,
-        "reach": 6921,
-        "likes": 276,
+        "views": 8427,
+        "reach": 6949,
+        "likes": 280,
         "comments": 3,
         "shares": 139,
-        "saved": 107
+        "saved": 108
       },
       "order_rank": 999
     },
@@ -2397,8 +2390,8 @@
       "media_id": "17991153725881277",
       "permalink": "https://www.instagram.com/reel/DgcIIbTTlAn/",
       "metrics": {
-        "views": 1514,
-        "reach": 1216,
+        "views": 1515,
+        "reach": 1218,
         "likes": 36,
         "comments": 1,
         "shares": 2,
@@ -2450,8 +2443,8 @@
       "media_id": "18098451578680177",
       "permalink": "https://www.instagram.com/reel/DgieBr-Rcsc/",
       "metrics": {
-        "views": 1689,
-        "reach": 1428,
+        "views": 1695,
+        "reach": 1434,
         "likes": 84,
         "comments": 2,
         "shares": 19,
@@ -2503,24 +2496,192 @@
       "media_id": "18140282311637740",
       "permalink": "https://www.instagram.com/reel/Dgk_UQ_zluk/",
       "metrics": {
-        "views": 216,
-        "reach": 167,
+        "views": 222,
+        "reach": 171,
         "likes": 1,
         "comments": 1,
         "shares": 0,
         "saved": 0
       },
       "order_rank": 999
+    },
+    {
+      "brand": "nurwissen",
+      "id": "059",
+      "title": "Das Gebet ist an die Zeit gebunden, nicht an den Dienstplan",
+      "thema": "Alltag",
+      "hook": "Du arbeitest im Schichtdienst. Und das Gebet fällt immer in deine Schicht.",
+      "voice": "robert",
+      "stage": "live",
+      "fact_check": "offen",
+      "sources": {
+        "total": 1,
+        "verified": 0
+      },
+      "source_list": [
+        {
+          "claim": "",
+          "ref": "",
+          "url": "",
+          "verified": false
+        }
+      ],
+      "file": "scripts/059-gebetszeiten.json",
+      "script_url": "https://raw.githubusercontent.com/ahmad-onenukta/wissen-islam-autopost/main/scripts/059-gebetszeiten.json",
+      "vo_at": "2026-12-08T12:33:43.620Z",
+      "archived": false,
+      "blocks": 10,
+      "dauer": null,
+      "publish_at": "2026-12-08T18:00:00.000Z",
+      "targets": [
+        "instagram",
+        "youtube"
+      ],
+      "results": {
+        "instagram": {
+          "media_id": "18118885969844128",
+          "trial": false,
+          "cover": false
+        },
+        "youtube": {
+          "video_id": "48tWGB1mxPY"
+        }
+      },
+      "media_id": "18118885969844128",
+      "permalink": "https://www.instagram.com/reel/DgswNZWh-va/",
+      "metrics": {
+        "views": 159,
+        "reach": 132,
+        "likes": 2,
+        "comments": 1,
+        "shares": 0,
+        "saved": 1
+      },
+      "order_rank": 999
+    },
+    {
+      "brand": "nurwissen",
+      "id": "060",
+      "title": "Anvertrautes zurückgeben — der Vers macht keine Ausnahme für Kleinigkeiten",
+      "thema": "Alltag",
+      "hook": "Du hast dir mal etwas geliehen. Und es nie zurückgegeben.",
+      "voice": "robert",
+      "stage": "queued",
+      "fact_check": "offen",
+      "sources": {
+        "total": 1,
+        "verified": 0
+      },
+      "source_list": [
+        {
+          "claim": "",
+          "ref": "",
+          "url": "",
+          "verified": false
+        }
+      ],
+      "file": "scripts/060-anvertrautes.json",
+      "script_url": "https://raw.githubusercontent.com/ahmad-onenukta/wissen-islam-autopost/main/scripts/060-anvertrautes.json",
+      "vo_at": "2026-12-08T15:09:30.139Z",
+      "archived": false,
+      "blocks": 10,
+      "dauer": null,
+      "publish_at": "2026-12-09T18:00:00.000Z",
+      "targets": [
+        "instagram",
+        "youtube"
+      ],
+      "results": null,
+      "media_id": null,
+      "permalink": null,
+      "metrics": null,
+      "order_rank": 999
+    },
+    {
+      "brand": "nurwissen",
+      "id": "061",
+      "title": "Der längste Vers des Korans handelt von Schriftform bei Schulden",
+      "thema": "Geld",
+      "hook": "Du hast einen Vertrag mit Handschlag geschlossen. Der längste Vers des Korans sagt dazu etwas.",
+      "voice": "robert",
+      "stage": "queued",
+      "fact_check": "offen",
+      "sources": {
+        "total": 1,
+        "verified": 0
+      },
+      "source_list": [
+        {
+          "claim": "",
+          "ref": "",
+          "url": "",
+          "verified": false
+        }
+      ],
+      "file": "scripts/061-schriftform.json",
+      "script_url": "https://raw.githubusercontent.com/ahmad-onenukta/wissen-islam-autopost/main/scripts/061-schriftform.json",
+      "vo_at": "2026-12-08T15:14:44.235Z",
+      "archived": false,
+      "blocks": 10,
+      "dauer": null,
+      "publish_at": "2026-12-10T18:00:00.000Z",
+      "targets": [
+        "instagram",
+        "youtube"
+      ],
+      "results": null,
+      "media_id": null,
+      "permalink": null,
+      "metrics": null,
+      "order_rank": 999
+    },
+    {
+      "brand": "nurwissen",
+      "id": "062",
+      "title": "Mehr verdienen und trotzdem nicht auskommen — der Vers nennt eine Bedingung",
+      "thema": "Geld",
+      "hook": "Du verdienst mehr als früher. Und es reicht trotzdem nicht.",
+      "voice": "robert",
+      "stage": "queued",
+      "fact_check": "offen",
+      "sources": {
+        "total": 1,
+        "verified": 0
+      },
+      "source_list": [
+        {
+          "claim": "",
+          "ref": "",
+          "url": "",
+          "verified": false
+        }
+      ],
+      "file": "scripts/062-dankbarkeit.json",
+      "script_url": "https://raw.githubusercontent.com/ahmad-onenukta/wissen-islam-autopost/main/scripts/062-dankbarkeit.json",
+      "vo_at": "2026-12-08T16:17:12.648Z",
+      "archived": false,
+      "blocks": 11,
+      "dauer": null,
+      "publish_at": "2026-12-11T18:00:00.000Z",
+      "targets": [
+        "instagram",
+        "youtube"
+      ],
+      "results": null,
+      "media_id": null,
+      "permalink": null,
+      "metrics": null,
+      "order_rank": 999
     }
   ],
   "stats": {
     "account": {
       "username": "nurwissen_official",
-      "followers_count": 1435,
+      "followers_count": 1438,
       "follows_count": 0,
-      "media_count": 49,
+      "media_count": 50,
       "id": "28768435396155579",
-      "at": "2026-12-08T10:50:23.456Z"
+      "at": "2026-12-08T22:20:06.905Z"
     },
     "history": [
       {
@@ -3342,68 +3503,88 @@
         "at": "2026-12-08T10:50:23.456Z",
         "followers": 1435,
         "views_total": 44071
+      },
+      {
+        "at": "2026-12-08T22:20:06.905Z",
+        "followers": 1438,
+        "views_total": 42402
       }
     ],
     "reels": [
+      {
+        "id": "18118885969844128",
+        "permalink": "https://www.instagram.com/reel/DgswNZWh-va/",
+        "posted": "2026-12-08T19:27:54+0000",
+        "caption": "Du arbeitest im Schichtdienst. Und das Gebet fällt immer in ",
+        "views": 159,
+        "reach": 132,
+        "likes": 2,
+        "comments": 1,
+        "shares": 0,
+        "saved": 1,
+        "total_interactions": 5,
+        "ig_reels_avg_watch_time": 6275,
+        "ig_reels_video_view_total_time": 834601
+      },
       {
         "id": "18140282311637740",
         "permalink": "https://www.instagram.com/reel/Dgk_UQ_zluk/",
         "posted": "2026-12-05T19:06:00+0000",
         "caption": "Du gibst Geld — und keiner sieht es. Genau das nennt der Kor",
-        "views": 216,
-        "reach": 167,
+        "views": 222,
+        "reach": 171,
         "likes": 1,
         "comments": 1,
         "shares": 0,
         "saved": 0,
         "total_interactions": 2,
-        "ig_reels_avg_watch_time": 6692,
-        "ig_reels_video_view_total_time": 1137755
+        "ig_reels_avg_watch_time": 6552,
+        "ig_reels_video_view_total_time": 1166274
       },
       {
         "id": "18098451578680177",
         "permalink": "https://www.instagram.com/reel/DgieBr-Rcsc/",
         "posted": "2026-12-04T19:36:22+0000",
         "caption": "Jemand macht dich wütend. Und du schluckst es runter.\n\nDer K",
-        "views": 1689,
-        "reach": 1428,
+        "views": 1695,
+        "reach": 1434,
         "likes": 84,
         "comments": 2,
         "shares": 19,
         "saved": 27,
         "total_interactions": 134,
-        "ig_reels_avg_watch_time": 10784,
-        "ig_reels_video_view_total_time": 15756370
+        "ig_reels_avg_watch_time": 10798,
+        "ig_reels_video_view_total_time": 15819138
       },
       {
         "id": "17991153725881277",
         "permalink": "https://www.instagram.com/reel/DgcIIbTTlAn/",
         "posted": "2026-12-02T08:29:45+0000",
         "caption": "Dein Nachbar grüßt seit Jahren nicht zurück. Der Koran nennt",
-        "views": 1514,
-        "reach": 1216,
+        "views": 1515,
+        "reach": 1218,
         "likes": 36,
         "comments": 1,
         "shares": 2,
         "saved": 16,
         "total_interactions": 57,
-        "ig_reels_avg_watch_time": 16878,
-        "ig_reels_video_view_total_time": 20642043
+        "ig_reels_avg_watch_time": 16866,
+        "ig_reels_video_view_total_time": 20644989
       },
       {
         "id": "18136578505749655",
         "permalink": "https://www.instagram.com/reel/DgZGjXfBawm/",
         "posted": "2026-12-01T04:18:21+0000",
         "caption": "Du hast jemandem Geld geliehen. Und er zahlt nicht zurück.\n\n",
-        "views": 8386,
-        "reach": 6921,
-        "likes": 276,
+        "views": 8427,
+        "reach": 6949,
+        "likes": 280,
         "comments": 3,
         "shares": 139,
-        "saved": 107,
-        "total_interactions": 539,
-        "ig_reels_avg_watch_time": 17390,
-        "ig_reels_video_view_total_time": 120689555
+        "saved": 108,
+        "total_interactions": 544,
+        "ig_reels_avg_watch_time": 17398,
+        "ig_reels_video_view_total_time": 121322851
       },
       {
         "id": "18187161787437857",
@@ -3455,15 +3636,15 @@
         "permalink": "https://www.instagram.com/reel/DgKsTyrsPjA/",
         "posted": "2026-11-25T13:59:37+0000",
         "caption": "Es gibt eine Sünde, die selbst der Märtyrer nicht loswird.\n\n",
-        "views": 1793,
-        "reach": 1483,
+        "views": 1794,
+        "reach": 1485,
         "likes": 56,
         "comments": 1,
         "shares": 18,
         "saved": 25,
         "total_interactions": 106,
-        "ig_reels_avg_watch_time": 15226,
-        "ig_reels_video_view_total_time": 22931610
+        "ig_reels_avg_watch_time": 15228,
+        "ig_reels_video_view_total_time": 22948599
       },
       {
         "id": "18083275460377601",
@@ -3590,15 +3771,15 @@
         "permalink": "https://www.instagram.com/reel/Df5O2AmDwdF/",
         "posted": "2026-11-18T19:15:10+0000",
         "caption": "Der Prophet (saw) hat eine Regel gegeben, die aus genau zwei",
-        "views": 3660,
+        "views": 3661,
         "reach": 3159,
         "likes": 161,
         "comments": 2,
         "shares": 58,
-        "saved": 48,
-        "total_interactions": 280,
-        "ig_reels_avg_watch_time": 16236,
-        "ig_reels_video_view_total_time": 51632480
+        "saved": 49,
+        "total_interactions": 281,
+        "ig_reels_avg_watch_time": 16244,
+        "ig_reels_video_view_total_time": 51674011
       },
       {
         "id": "18158649061503405",
@@ -3635,30 +3816,30 @@
         "permalink": "https://www.instagram.com/reel/Df1-RDGk9BN/",
         "posted": "2026-11-17T12:52:35+0000",
         "caption": "Es gibt einen Satz, den Muslime sagen, wenn jemand stirbt. A",
-        "views": 4072,
-        "reach": 3324,
+        "views": 4073,
+        "reach": 3329,
         "likes": 183,
         "comments": 1,
         "shares": 79,
         "saved": 54,
         "total_interactions": 330,
-        "ig_reels_avg_watch_time": 26224,
-        "ig_reels_video_view_total_time": 88350933
+        "ig_reels_avg_watch_time": 26218,
+        "ig_reels_video_view_total_time": 88356860
       },
       {
         "id": "18428033140152991",
         "permalink": "https://www.instagram.com/reel/Df0P9tlAtyY/",
         "posted": "2026-11-16T20:48:53+0000",
         "caption": "Er verliert sein Vermögen, seine Kinder, seine Gesundheit. U",
-        "views": 2385,
+        "views": 2386,
         "reach": 2014,
         "likes": 94,
         "comments": 1,
         "shares": 17,
         "saved": 28,
         "total_interactions": 145,
-        "ig_reels_avg_watch_time": 25450,
-        "ig_reels_video_view_total_time": 51842835
+        "ig_reels_avg_watch_time": 25451,
+        "ig_reels_video_view_total_time": 51869703
       },
       {
         "id": "18005572367809798",
@@ -3680,15 +3861,15 @@
         "permalink": "https://www.instagram.com/reel/DfxYBX5pQlR/",
         "posted": "2026-11-15T18:01:29+0000",
         "caption": "Ein Mann fragt den Propheten (saw): Wer verdient es am meist",
-        "views": 2255,
+        "views": 2256,
         "reach": 1995,
         "likes": 69,
         "comments": 1,
         "shares": 33,
         "saved": 17,
         "total_interactions": 123,
-        "ig_reels_avg_watch_time": 17186,
-        "ig_reels_video_view_total_time": 34251851
+        "ig_reels_avg_watch_time": 17178,
+        "ig_reels_video_view_total_time": 34252997
       },
       {
         "id": "17915237094482339",
@@ -3704,21 +3885,6 @@
         "total_interactions": 111,
         "ig_reels_avg_watch_time": 17849,
         "ig_reels_video_view_total_time": 27881363
-      },
-      {
-        "id": "18201330337387100",
-        "permalink": "https://www.instagram.com/reel/DfuzPLWGduA/",
-        "posted": "2026-11-14T18:01:30+0000",
-        "caption": "Vor ihm das Meer, hinter ihm eine Armee. Sein Volk sagt: „Wi",
-        "views": 1887,
-        "reach": 1641,
-        "likes": 74,
-        "comments": 3,
-        "shares": 17,
-        "saved": 13,
-        "total_interactions": 110,
-        "ig_reels_avg_watch_time": 15453,
-        "ig_reels_video_view_total_time": 25436471
       }
     ]
   },
@@ -3727,7 +3893,7 @@
     "done": 0,
     "skip": 0
   },
-  "posted_total": 52,
+  "posted_total": 53,
   "channels": [
     {
       "platform": "instagram",
@@ -3735,9 +3901,9 @@
       "handle": "nurwissen_official",
       "geplant": true,
       "status": "laeuft",
-      "posts": 44,
+      "posts": 45,
       "fehler": 0,
-      "last_ok": "2026-12-05T19:04:16.231Z",
+      "last_ok": "2026-12-08T19:26:40.530Z",
       "last_error": null
     },
     {
@@ -3746,9 +3912,9 @@
       "handle": "NurWissen",
       "geplant": true,
       "status": "laeuft",
-      "posts": 39,
+      "posts": 40,
       "fehler": 5,
-      "last_ok": "2026-12-05T19:04:16.231Z",
+      "last_ok": "2026-12-08T19:26:40.530Z",
       "last_error": "YouTube-Token: {\"error\":\"invalid_grant\",\"error_description\":\"Token has been expired or revoked.\"}"
     },
     {
@@ -3775,35 +3941,23 @@
     }
   ],
   "credits": {
-    "at": "2026-12-04T07:34:25.220Z",
-    "rest": 46997,
-    "limit": 121065,
+    "at": "2026-12-08T16:17:00.281Z",
+    "rest": 165442,
+    "limit": 166597,
     "tier": "creator",
-    "reicht_fuer": 23,
-    "erneuert_am": "2026-12-04T14:09:11.000Z"
+    "reicht_fuer": 82,
+    "erneuert_am": "2027-01-04T14:09:11.000Z"
   },
   "health": {
     "min_runway": 3,
-    "last_post": "2026-12-05T19:04:16.231Z",
-    "last_post_hours": 64,
-    "last_engage": "2026-12-08T10:50:23.456Z",
+    "last_post": "2026-12-08T19:26:40.530Z",
+    "last_post_hours": 3,
+    "last_engage": "2026-12-08T22:20:06.905Z",
     "last_engage_hours": 0,
-    "scripts_total": 52,
-    "videos_ready": 0,
-    "alerts": [
-      {
-        "level": "error",
-        "brand": "nurwissen",
-        "text": "Vorrat nur 0 Tag(e) in der Queue (Soll 3). 0 gepruefte Scripts warten auf Produktion.",
-        "action": "produce"
-      },
-      {
-        "level": "error",
-        "text": "Letzter Post vor 64 h – Posting-Workflow pruefen.",
-        "action": "actions"
-      }
-    ],
-    "status": "error"
+    "scripts_total": 56,
+    "videos_ready": 3,
+    "alerts": [],
+    "status": "ok"
   },
   "jobs": [
     {
