@@ -1164,14 +1164,28 @@
     "brand": "nurwissen",
     "file": "nurwissen-059-alltag.mp4",
     "publish_at": "2026-12-08T18:00:00.000Z",
-    "status": "ready",
+    "status": "posted",
     "targets": [
       "instagram",
       "youtube"
     ],
     "caption": "Du arbeitest im Schichtdienst. Und das Gebet fällt immer in deine Schicht.\n\nDer Koran benutzt für die Gebetszeiten ein eigenes Wort: kitaban mauquta — vorgeschrieben zu bestimmten Zeiten.\n\n„Das Gebet ist den Gläubigen zu bestimmten Zeiten vorgeschrieben.\" (4:103, andere Zählung 4:104)\n\nDer Satz steht am Ende einer Regel für den Kriegsfall. Dort wird das Gebet verkürzt — gestrichen wird es nicht. Die Zeiten richten sich nach dem Sonnenstand, verschieben sich also täglich, und jede hat ein Fenster, kein Nadelöhr.\n\nDu arbeitest im Schichtdienst. Welches Gebet ist bei dir das schwerste?\n\nHier gibt es jeden Abend einen Vers mit Quelle und Zählung — @nurwissen_official\n\nQuellen: Koran 4:103 (andere Zählung 4:104)\n\n#islam #koran #muslim #wissen #deutsch",
     "first_comment": "Welches Gebet ist in deinem Arbeitsalltag am schwersten unterzubringen?",
-    "thumb_offset": 2000
+    "thumb_offset": 2000,
+    "results": {
+      "instagram": {
+        "media_id": "18118885969844128",
+        "trial": false,
+        "cover": false
+      },
+      "youtube": {
+        "video_id": "48tWGB1mxPY"
+      }
+    },
+    "media_id": "18118885969844128",
+    "first_comment_id": "18132500770867381",
+    "youtube_id": "48tWGB1mxPY",
+    "posted_at": "2026-12-08T19:26:40.530Z"
   },
   {
     "id": "060",
