@@ -43,6 +43,14 @@ console.log("video_url ->", videoUrl);
 const head = await fetch(videoUrl, { method: "HEAD" });
 if (!head.ok) throw new Error(`video_url nicht erreichbar (${head.status}). Repo public oder VIDEO_BASE_URL setzen.`);
 
+// Cover aus der Cover-Komposition. Erst pruefen, ob es wirklich erreichbar ist:
+// ein cover_url, das Instagram nicht laden kann, laesst den ganzen Container
+// scheitern - und dafuer ist ein Cover zu wenig wert.
+const coverUrl = `${base.replace(/\/$/, "")}/${encodeURIComponent(next.id)}-cover.jpg`;
+let coverOk = false;
+try { coverOk = (await fetch(coverUrl, { method: "HEAD" })).ok; } catch (e) { coverOk = false; }
+console.log(coverOk ? `cover_url -> ${coverUrl}` : "kein Cover gefunden, Standbild aus dem Video wird genommen.");
+
 if (DRY) { console.log("DRY_RUN – nichts veroeffentlicht."); process.exit(0); }
 
 next.results = next.results || {};
@@ -79,6 +87,7 @@ if (targets.includes("instagram")) {
   //   graduation_strategy SS_PERFORMANCE -> Instagram gibt es bei guter
   //                                         Leistung selbst an die Follower frei
   const p = { media_type: "REELS", video_url: videoUrl, caption: next.caption, share_to_feed: "true" };
+  if (coverOk) p.cover_url = coverUrl;
   // enqueue schreibt trial: false in jeden Eintrag, ohne dass jemand das so
   // entschieden haette. Darum zaehlt false hier als "nicht gesetzt" und die
   // Brand entscheidet: ein Schalter in brand.json statt 23 Queue-Eintraege.
@@ -89,11 +98,13 @@ if (targets.includes("instagram")) {
     p.trial_params = JSON.stringify({ graduation_strategy: trial });
     console.log(`Trial Reel (${trial}) — wird nur Nicht-Followern gezeigt.`);
   }
+  // thumb_offset nur ohne eigenes Cover: beides zusammen ist widerspruechlich.
   const thumb = Number.isFinite(+next.thumb_offset) ? String(+next.thumb_offset) : "3000";
+  const ersterVersuch = coverOk ? p : { ...p, thumb_offset: thumb };
   let container;
-  try { container = await api(`${USER}/media`, { ...p, thumb_offset: thumb }, "POST"); }
+  try { container = await api(`${USER}/media`, ersterVersuch, "POST"); }
   catch (e) {
-    console.log("Container mit thumb_offset abgelehnt:", e.message.slice(0, 160));
+    console.log("Container abgelehnt:", e.message.slice(0, 160));
     // Ein als Trial geplantes Reel wird NICHT ersatzweise regulaer gepostet:
     // es ginge an alle Follower, waere nicht zurueckzunehmen und der Test
     // waere verdorben. Lieber heute nichts posten und es melden.
@@ -101,7 +112,10 @@ if (targets.includes("instagram")) {
       throw new Error("Trial Reel abgelehnt (" + String(e.message).slice(0, 200)
         + "). Nicht regulaer gepostet - sonst saehe es jeder Follower.");
     }
-    container = await api(`${USER}/media`, p, "POST");
+    // Zweiter Versuch ohne Cover und ohne thumb_offset: lieber ein Reel mit
+    // Standardbild als gar keines.
+    const ohne = { ...p }; delete ohne.cover_url;
+    container = await api(`${USER}/media`, ohne, "POST");
   }
   console.log("Container:", container.id);
 
@@ -115,8 +129,10 @@ if (targets.includes("instagram")) {
   if (status !== "FINISHED") throw new Error("Timeout beim Video-Upload");
 
   const published = await api(`${USER}/media_publish`, { creation_id: container.id }, "POST");
-  console.log("INSTAGRAM LIVE. Media-ID:", published.id, trial ? "(Trial Reel)" : "");
-  next.media_id = published.id; next.results.instagram = { media_id: published.id, trial: trial || false }; igOk = true; save();
+  console.log("INSTAGRAM LIVE. Media-ID:", published.id, trial ? "(Trial Reel)" : "", coverOk ? "(eigenes Cover)" : "");
+  next.media_id = published.id;
+  next.results.instagram = { media_id: published.id, trial: trial || false, cover: coverOk };
+  igOk = true; save();
 
   if (next.first_comment) {
     try {
@@ -153,7 +169,7 @@ next.status = "posted";
 next.posted_at = now.toISOString();
 save();
 const log = postedLog;
-log.push({ id: next.id, brand: brand.slug, file: next.file, media_id: next.media_id, posted_at: next.posted_at, trial: next.results?.instagram?.trial || false, results: next.results });
+log.push({ id: next.id, brand: brand.slug, file: next.file, media_id: next.media_id, posted_at: next.posted_at, trial: next.results?.instagram?.trial || false, cover: coverOk, results: next.results });
 fs.writeFileSync("posted.json", JSON.stringify(log, null, 2) + "\n");
 
 // Video bleibt liegen, solange die Story es noch zieht. Aufgeraeumt wird alles,
