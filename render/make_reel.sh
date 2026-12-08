@@ -113,5 +113,33 @@ rm -f out/$ID-p*.mp4 out/$ID-concat.txt
 echo "--- Transcode ($(date -u +%T)) ---"
 ffmpeg -v error -y -i "out/$ID.mp4" -c:v libx264 -preset veryfast -crf 26 -maxrate 1400k -bufsize 2800k -pix_fmt yuv420p -movflags +faststart -c:a aac -b:a 128k "out/$ID-ig.mp4"
 ffmpeg -v error -y -i "out/$ID-ig.mp4" -vf "fps=1/5,scale=216:-1,tile=6x6" -frames:v 1 "out/$ID-strip.jpg"
+
+# --- Cover fuers Profilraster -------------------------------------------------
+# Instagram schneidet das Reel-Cover im Raster quadratisch aus der Mitte. Ein
+# Standbild aus dem laufenden Reel zeigt dort einen halb geschriebenen Satz -
+# und das Raster ist die Seite, auf der sich entscheidet, ob jemand folgt.
+# Die Cover-Komposition gab es laengst, sie wurde nur nie gerendert.
+echo "--- Cover ($(date -u +%T)) ---"
+COVERPROPS=$(python3 - "$ROOT/$SCRIPT" <<'PYCOVER'
+import json, sys
+s = json.load(open(sys.argv[1], encoding="utf8"))
+b = (s.get("blocks") or [{}])[0]
+# Die zweite Haelfte des Hooks traegt die Ueberraschung und die Hervorhebung.
+line = (b.get("big") or "").strip() or (s.get("hook") or s.get("title") or "").strip()
+print(json.dumps({
+    "line": line,
+    "kicker": (s.get("thema") or "").strip(),
+    "handle": s.get("handle") or "@nurwissen_official",
+}, ensure_ascii=False))
+PYCOVER
+)
+mkdir -p "$ROOT/videos"
+if npx remotion still Cover "$ROOT/videos/$ID-cover.jpg" --props="$COVERPROPS" \
+     --image-format=jpeg --quality=92 --log=error; then
+  ls -la "$ROOT/videos/$ID-cover.jpg"
+else
+  echo "::warning::Cover fuer $ID nicht gerendert - Instagram nimmt dann das Standbild aus dem Video."
+fi
+
 ls -la "out/$ID-ig.mp4"
 rm -f "$ROOT/dashboard/produce-error.log"
