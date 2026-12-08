@@ -1,0 +1,78 @@
+{
+  "id": "059",
+  "thema": "Alltag",
+  "title": "Das Gebet ist an die Zeit gebunden, nicht an den Dienstplan",
+  "hook": "Du arbeitest im Schichtdienst. Und das Gebet fällt immer in deine Schicht.",
+  "appeal": "Du arbeitest im Schichtdienst. Welches Gebet ist bei dir das schwerste?",
+  "caption": "Du arbeitest im Schichtdienst. Und das Gebet fällt immer in deine Schicht.\n\nDer Koran benutzt für die Gebetszeiten ein eigenes Wort: kitaban mauquta — vorgeschrieben zu bestimmten Zeiten.\n\n„Das Gebet ist den Gläubigen zu bestimmten Zeiten vorgeschrieben.\" (4:103, andere Zählung 4:104)\n\nDer Satz steht am Ende einer Regel für den Kriegsfall. Dort wird das Gebet verkürzt — gestrichen wird es nicht. Die Zeiten richten sich nach dem Sonnenstand, verschieben sich also täglich, und jede hat ein Fenster, kein Nadelöhr.\n\nDu arbeitest im Schichtdienst. Welches Gebet ist bei dir das schwerste?\n\nHier gibt es jeden Abend einen Vers mit Quelle und Zählung — @nurwissen_official\n\nQuellen: Koran 4:103 (andere Zählung 4:104)\n\n#islam #koran #muslim #wissen #deutsch",
+  "first_comment": "Welches Gebet ist in deinem Arbeitsalltag am schwersten unterzubringen?",
+  "thumb_offset": 2000,
+  "vo_full": "Du arbeitest im Schichtdienst. Und das Gebet fällt immer in deine Schicht. [pause] Der Koran nennt dafür ein eigenes Wort. Vorgeschrieben zu bestimmten Zeiten. [pause] Der Vers steht am Ende einer Kriegsregel. Sure vier, Vers hundertdrei. [pause] Mitten im Krieg wird das Gebet verkürzt. Aber es wird nicht gestrichen. [pause] Gebunden ist es an die Sonne, nicht an die Uhr. Und schon gar nicht an den Dienstplan. [pause] Und die Zeiten stehen dort nicht als Uhrzeit. Sie stehen am Himmel. [pause] Deshalb verschiebt sich die Zeit jeden Tag ein wenig. Und jede hat ihr eigenes Fenster. [pause] Fünf Fenster, über den Tag verteilt. Keines davon ist nur eine Minute breit. [pause] Du arbeitest im Schichtdienst. Welches Gebet ist bei dir das schwerste?",
+  "sources": [
+    "Koran 4:103 (andere Zählung 4:104)"
+  ],
+  "blocks": [
+    {
+      "top": "Du arbeitest im Schichtdienst.",
+      "big": "Und das Gebet fällt immer in deine *Schicht*.",
+      "visual": "none"
+    },
+    {
+      "top": "Der Koran nennt dafür ein eigenes *Wort*.",
+      "big": "Vorgeschrieben zu bestimmten *Zeiten*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Der Vers steht am Ende einer Kriegsregel.",
+      "big": "Sure vier, Vers *hundertdrei*.",
+      "visual": "ayah",
+      "ar": "إِنَّ ٱلصَّلَوٰةَ كَانَتْ عَلَى ٱلْمُؤْمِنِينَ *كِتَـٰبًا مَّوْقُوتًا*",
+      "de": "Das Gebet ist den Gläubigen zu bestimmten Zeiten vorgeschrieben.",
+      "ref": "SURE 4 · VERS 103"
+    },
+    {
+      "top": "Mitten im Krieg wird das Gebet verkürzt.",
+      "big": "Aber es wird nicht *gestrichen*.",
+      "visual": "slider"
+    },
+    {
+      "top": "Gebunden ist es an die Sonne, nicht an die *Uhr*.",
+      "big": "Und schon gar nicht an den *Dienstplan*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Und die Zeiten stehen dort nicht als Uhrzeit.",
+      "big": "Sie stehen am *Himmel*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Deshalb verschiebt sich die Zeit jeden Tag ein wenig.",
+      "big": "Und jede hat ihr eigenes *Fenster*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Fünf Fenster, über den Tag verteilt.",
+      "big": "Keines davon ist nur eine *Minute* breit.",
+      "visual": "slider"
+    },
+    {
+      "top": "Du arbeitest im Schichtdienst.",
+      "big": "Welches Gebet ist bei dir das *schwerste*?",
+      "visual": "question"
+    },
+    {
+      "top": "",
+      "big": "",
+      "visual": "sources",
+      "sources": [
+        "Koran 4:103 (andere Zählung 4:104)"
+      ]
+    }
+  ],
+  "handle": "@nurwissen_official",
+  "theme": "dark",
+  "captions": false,
+  "variant": "A-essay-wordsync",
+  "align": "left",
+  "voice": "robert"
+}

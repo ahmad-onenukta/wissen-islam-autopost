@@ -1,0 +1,78 @@
+{
+  "id": "061",
+  "thema": "Geld",
+  "title": "Der längste Vers des Korans handelt von Schriftform bei Schulden",
+  "hook": "Du hast einen Vertrag mit Handschlag geschlossen. Der längste Vers des Korans sagt dazu etwas.",
+  "appeal": "Du hast einen Vertrag mit Handschlag geschlossen. Würdest du ihn heute aufschreiben?",
+  "caption": "Du hast einen Vertrag mit Handschlag geschlossen. Der längste Vers des Korans sagt dazu etwas.\n\nDer längste Vers des Korans handelt nicht vom Gebet, sondern von Schulden — und verlangt Schriftform.\n\n„Ihr Gläubigen, wenn ihr eine Schuld auf eine bestimmte Frist eingeht, dann schreibt sie auf.\" (2:282, andere Zählung 2:283)\n\nDazu: eine genannte Frist, Zeugen, und eine Regel dafür, wer schreibt — der Schreiber darf keine Seite benachteiligen.\n\nMisstrauen ist damit nicht gemeint. Geschrieben wird, damit später niemand streiten muss.\n\nDu hast einen Vertrag mit Handschlag geschlossen. Würdest du ihn heute aufschreiben?\n\nHier gibt es jeden Abend einen Vers mit Quelle und Zählung — @nurwissen_official\n\nQuellen: Koran 2:282 (andere Zählung 2:283)\n\n#islam #koran #muslim #wissen #deutsch",
+  "first_comment": "Der Vers regelt sogar, wer schreibt und dass er niemanden benachteiligen darf. Würdest du heute aufschreiben?",
+  "thumb_offset": 2000,
+  "vo_full": "Du hast einen Vertrag mit Handschlag geschlossen. Der längste Vers des Korans sagt dazu etwas. [pause] Er ist länger als manche ganze Sure. Und er handelt nicht vom Gebet, sondern von Schulden. [pause] Er beginnt mit einer klaren Anweisung. Sure zwei, Vers zweihundertzweiundachtzig. [pause] Aufschreiben. Mit Frist. Und mit Zeugen. [pause] Der Vers regelt sogar, wer schreibt. Und dass der Schreiber nicht benachteiligen darf. [pause] Und er steht mitten in einer Reihe über Geld. Direkt nach den Versen über Zins. [pause] Misstrauen ist damit nicht gemeint. Geschrieben wird, damit später niemand streiten muss. [pause] Wer nicht schreiben kann, dem wird diktiert. Der Vers denkt auch an ihn. [pause] Du hast einen Vertrag mit Handschlag geschlossen. Würdest du ihn heute aufschreiben?",
+  "sources": [
+    "Koran 2:282 (andere Zählung 2:283)"
+  ],
+  "blocks": [
+    {
+      "top": "Du hast einen Vertrag mit Handschlag geschlossen.",
+      "big": "Der längste Vers des Korans sagt dazu *etwas*.",
+      "visual": "none"
+    },
+    {
+      "top": "Er ist länger als manche ganze *Sure*.",
+      "big": "Und er handelt nicht vom Gebet, sondern von *Schulden*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Er beginnt mit einer klaren *Anweisung*.",
+      "big": "Sure zwei, Vers *zweihundertzweiundachtzig*.",
+      "visual": "ayah",
+      "ar": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ إِذَا تَدَايَنتُم بِدَيْنٍ إِلَىٰٓ أَجَلٍ مُّسَمًّى *فَٱكْتُبُوهُ*",
+      "de": "Ihr Gläubigen, wenn ihr eine Schuld auf eine bestimmte Frist eingeht, dann schreibt sie auf.",
+      "ref": "SURE 2 · VERS 282"
+    },
+    {
+      "top": "Aufschreiben. Mit *Frist*.",
+      "big": "Und mit *Zeugen*.",
+      "visual": "slider"
+    },
+    {
+      "top": "Der Vers regelt sogar, wer *schreibt*.",
+      "big": "Und dass der Schreiber nicht benachteiligen *darf*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Und er steht mitten in einer Reihe über Geld.",
+      "big": "Direkt nach den Versen über *Zins*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Misstrauen ist damit nicht *gemeint*.",
+      "big": "Geschrieben wird, damit später niemand streiten *muss*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Wer nicht schreiben kann, dem wird diktiert.",
+      "big": "Der Vers denkt auch an *ihn*.",
+      "visual": "slider"
+    },
+    {
+      "top": "Du hast einen Vertrag mit Handschlag geschlossen.",
+      "big": "Würdest du ihn heute *aufschreiben*?",
+      "visual": "question"
+    },
+    {
+      "top": "",
+      "big": "",
+      "visual": "sources",
+      "sources": [
+        "Koran 2:282 (andere Zählung 2:283)"
+      ]
+    }
+  ],
+  "handle": "@nurwissen_official",
+  "theme": "dark",
+  "captions": false,
+  "variant": "A-essay-wordsync",
+  "align": "left",
+  "voice": "robert"
+}

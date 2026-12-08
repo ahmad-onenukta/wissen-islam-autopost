@@ -1,0 +1,78 @@
+{
+  "id": "060",
+  "thema": "Alltag",
+  "title": "Anvertrautes zurückgeben — der Vers macht keine Ausnahme für Kleinigkeiten",
+  "hook": "Du hast dir mal etwas geliehen. Und es nie zurückgegeben.",
+  "appeal": "Du hast dir mal etwas geliehen. Fällt dir gerade etwas ein?",
+  "caption": "Du hast dir mal etwas geliehen. Und es nie zurückgegeben.\n\nAmana ist alles, was dir jemand überlassen hat: eine Sache, ein Geheimnis, ein Amt.\n\n„Allah gebietet euch, das Anvertraute seinen Eigentümern zurückzugeben.\" (4:58, andere Zählung 4:59)\n\nDas steht als Befehl, nicht als Empfehlung. Eine Untergrenze nennt der Vers nicht — das geliehene Werkzeug steht da neben dem Amt. Und er macht die Pflicht nicht davon abhängig, ob der andere sich noch erinnert.\n\nDu hast dir mal etwas geliehen. Fällt dir gerade etwas ein?\n\nHier gibt es jeden Abend einen Vers mit Quelle und Zählung — @nurwissen_official\n\nQuellen: Koran 4:58 (andere Zählung 4:59)\n\n#islam #koran #muslim #wissen #deutsch",
+  "first_comment": "Der Vers nennt keine Untergrenze — klein und groß stehen gleich da. Fällt dir gerade etwas ein?",
+  "thumb_offset": 2000,
+  "vo_full": "Du hast dir mal etwas geliehen. Und es nie zurückgegeben. [pause] Vielleicht ein Werkzeug. Vielleicht ein Buch. Der Koran hat dafür ein eigenes Wort. [pause] Und er stellt es als Befehl, nicht als Bitte. Sure vier, Vers achtundfünfzig. [pause] Amana heißt alles, was dir jemand überlassen hat. Eine Sache, ein Geheimnis, ein Amt. [pause] Der Vers nennt keine Untergrenze. Klein und groß stehen gleich da. [pause] Im selben Vers steht, wie zu urteilen ist. Gerecht — auch gegen die eigenen Leute. [pause] Und er fragt nicht, ob der andere noch daran denkt. Die Pflicht hängt nicht an seiner Erinnerung. [pause] Beides steht dort in einem Atemzug. Rückgabe und Gerechtigkeit. [pause] Du hast dir mal etwas geliehen. Fällt dir gerade etwas ein?",
+  "sources": [
+    "Koran 4:58 (andere Zählung 4:59)"
+  ],
+  "blocks": [
+    {
+      "top": "Du hast dir mal etwas geliehen.",
+      "big": "Und es nie *zurückgegeben*.",
+      "visual": "none"
+    },
+    {
+      "top": "Vielleicht ein Werkzeug. Vielleicht ein *Buch*.",
+      "big": "Der Koran hat dafür ein eigenes *Wort*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Und er stellt es als Befehl, nicht als *Bitte*.",
+      "big": "Sure vier, Vers *achtundfünfzig*.",
+      "visual": "ayah",
+      "ar": "إِنَّ ٱللَّهَ يَأْمُرُكُمْ أَن تُؤَدُّوا۟ *ٱلْأَمَـٰنَـٰتِ إِلَىٰٓ أَهْلِهَا*",
+      "de": "Allah gebietet euch, das Anvertraute seinen Eigentümern zurückzugeben.",
+      "ref": "SURE 4 · VERS 58"
+    },
+    {
+      "top": "Amana heißt alles, was dir jemand *überlassen* hat.",
+      "big": "Eine Sache, ein Geheimnis, ein *Amt*.",
+      "visual": "slider"
+    },
+    {
+      "top": "Der Vers nennt keine Untergrenze.",
+      "big": "Klein und groß stehen *gleich* da.",
+      "visual": "compare"
+    },
+    {
+      "top": "Im selben Vers steht, wie zu urteilen ist.",
+      "big": "Gerecht — auch gegen die eigenen *Leute*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Und er fragt nicht, ob der andere noch daran *denkt*.",
+      "big": "Die Pflicht hängt nicht an seiner *Erinnerung*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Beides steht dort in einem Atemzug.",
+      "big": "Rückgabe und *Gerechtigkeit*.",
+      "visual": "slider"
+    },
+    {
+      "top": "Du hast dir mal etwas geliehen.",
+      "big": "Fällt dir gerade etwas *ein*?",
+      "visual": "question"
+    },
+    {
+      "top": "",
+      "big": "",
+      "visual": "sources",
+      "sources": [
+        "Koran 4:58 (andere Zählung 4:59)"
+      ]
+    }
+  ],
+  "handle": "@nurwissen_official",
+  "theme": "dark",
+  "captions": false,
+  "variant": "A-essay-wordsync",
+  "align": "left",
+  "voice": "robert"
+}
