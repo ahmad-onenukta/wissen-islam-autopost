@@ -741,5 +741,24 @@
         "video_id": "48tWGB1mxPY"
       }
     }
+  },
+  {
+    "id": "060",
+    "brand": "nurwissen",
+    "file": "nurwissen-060-alltag.mp4",
+    "media_id": "18133043725870063",
+    "posted_at": "2026-12-09T22:16:17.657Z",
+    "trial": false,
+    "cover": false,
+    "results": {
+      "instagram": {
+        "media_id": "18133043725870063",
+        "trial": false,
+        "cover": false
+      },
+      "youtube": {
+        "video_id": "QaXlKiRNTCM"
+      }
+    }
   }
 ]

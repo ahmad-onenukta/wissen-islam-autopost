@@ -1192,14 +1192,28 @@
     "brand": "nurwissen",
     "file": "nurwissen-060-alltag.mp4",
     "publish_at": "2026-12-09T18:00:00.000Z",
-    "status": "ready",
+    "status": "posted",
     "targets": [
       "instagram",
       "youtube"
     ],
     "caption": "Du hast dir mal etwas geliehen. Und es nie zurückgegeben.\n\nAmana ist alles, was dir jemand überlassen hat: eine Sache, ein Geheimnis, ein Amt.\n\n„Allah gebietet euch, das Anvertraute seinen Eigentümern zurückzugeben.\" (4:58, andere Zählung 4:59)\n\nDas steht als Befehl, nicht als Empfehlung. Eine Untergrenze nennt der Vers nicht — das geliehene Werkzeug steht da neben dem Amt. Und er macht die Pflicht nicht davon abhängig, ob der andere sich noch erinnert.\n\nDu hast dir mal etwas geliehen. Fällt dir gerade etwas ein?\n\nHier gibt es jeden Abend einen Vers mit Quelle und Zählung — @nurwissen_official\n\nQuellen: Koran 4:58 (andere Zählung 4:59)\n\n#islam #koran #muslim #wissen #deutsch",
     "first_comment": "Der Vers nennt keine Untergrenze — klein und groß stehen gleich da. Fällt dir gerade etwas ein?",
-    "thumb_offset": 2000
+    "thumb_offset": 2000,
+    "results": {
+      "instagram": {
+        "media_id": "18133043725870063",
+        "trial": false,
+        "cover": false
+      },
+      "youtube": {
+        "video_id": "QaXlKiRNTCM"
+      }
+    },
+    "media_id": "18133043725870063",
+    "first_comment_id": "18381678013208351",
+    "youtube_id": "QaXlKiRNTCM",
+    "posted_at": "2026-12-09T22:16:17.657Z"
   },
   {
     "id": "061",
