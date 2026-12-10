@@ -1220,14 +1220,28 @@
     "brand": "nurwissen",
     "file": "nurwissen-061-geld.mp4",
     "publish_at": "2026-12-10T18:00:00.000Z",
-    "status": "ready",
+    "status": "posted",
     "targets": [
       "instagram",
       "youtube"
     ],
     "caption": "Du hast einen Vertrag mit Handschlag geschlossen. Der längste Vers des Korans sagt dazu etwas.\n\nDer längste Vers des Korans handelt nicht vom Gebet, sondern von Schulden — und verlangt Schriftform.\n\n„Ihr Gläubigen, wenn ihr eine Schuld auf eine bestimmte Frist eingeht, dann schreibt sie auf.\" (2:282, andere Zählung 2:283)\n\nDazu: eine genannte Frist, Zeugen, und eine Regel dafür, wer schreibt — der Schreiber darf keine Seite benachteiligen.\n\nMisstrauen ist damit nicht gemeint. Geschrieben wird, damit später niemand streiten muss.\n\nDu hast einen Vertrag mit Handschlag geschlossen. Würdest du ihn heute aufschreiben?\n\nHier gibt es jeden Abend einen Vers mit Quelle und Zählung — @nurwissen_official\n\nQuellen: Koran 2:282 (andere Zählung 2:283)\n\n#islam #koran #muslim #wissen #deutsch",
     "first_comment": "Der Vers regelt sogar, wer schreibt und dass er niemanden benachteiligen darf. Würdest du heute aufschreiben?",
-    "thumb_offset": 2000
+    "thumb_offset": 2000,
+    "results": {
+      "instagram": {
+        "media_id": "18114011177349548",
+        "trial": false,
+        "cover": false
+      },
+      "youtube": {
+        "video_id": "ea0GNMnD_iw"
+      }
+    },
+    "media_id": "18114011177349548",
+    "first_comment_id": "18120364022014543",
+    "youtube_id": "ea0GNMnD_iw",
+    "posted_at": "2026-12-10T19:19:56.641Z"
   },
   {
     "id": "062",
