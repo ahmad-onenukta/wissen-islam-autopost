@@ -834,6 +834,11 @@
       "at": "2026-12-09T22:22:48.117Z",
       "followers": 1435,
       "views_total": 40719
+    },
+    {
+      "at": "2026-12-10T10:46:21.038Z",
+      "followers": 1435,
+      "views_total": 40923
     }
   ],
   "account": {
@@ -842,7 +847,7 @@
     "follows_count": 0,
     "media_count": 51,
     "id": "28768435396155579",
-    "at": "2026-12-09T22:22:48.117Z"
+    "at": "2026-12-10T10:46:21.038Z"
   },
   "reels": [
     {
@@ -850,45 +855,45 @@
       "permalink": "https://www.instagram.com/reel/DgvoXzaC-1W/",
       "posted": "2026-12-09T22:16:51+0000",
       "caption": "Du hast dir mal etwas geliehen. Und es nie zurückgegeben.\n\nA",
-      "views": 3,
-      "reach": 0,
-      "likes": 0,
+      "views": 174,
+      "reach": 144,
+      "likes": 2,
       "comments": 1,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 1,
-      "ig_reels_avg_watch_time": 0,
-      "ig_reels_video_view_total_time": 0
+      "total_interactions": 3,
+      "ig_reels_avg_watch_time": 6627,
+      "ig_reels_video_view_total_time": 954330
     },
     {
       "id": "18118885969844128",
       "permalink": "https://www.instagram.com/reel/DgswNZWh-va/",
       "posted": "2026-12-08T19:27:54+0000",
       "caption": "Du arbeitest im Schichtdienst. Und das Gebet fällt immer in ",
-      "views": 195,
-      "reach": 154,
+      "views": 201,
+      "reach": 156,
       "likes": 4,
       "comments": 1,
       "shares": 0,
       "saved": 1,
       "total_interactions": 7,
-      "ig_reels_avg_watch_time": 6588,
-      "ig_reels_video_view_total_time": 1034316
+      "ig_reels_avg_watch_time": 6559,
+      "ig_reels_video_view_total_time": 1049451
     },
     {
       "id": "18140282311637740",
       "permalink": "https://www.instagram.com/reel/Dgk_UQ_zluk/",
       "posted": "2026-12-05T19:06:00+0000",
       "caption": "Du gibst Geld — und keiner sieht es. Genau das nennt der Kor",
-      "views": 232,
-      "reach": 176,
+      "views": 233,
+      "reach": 177,
       "likes": 1,
       "comments": 1,
       "shares": 0,
       "saved": 0,
       "total_interactions": 2,
-      "ig_reels_avg_watch_time": 6771,
-      "ig_reels_video_view_total_time": 1252755
+      "ig_reels_avg_watch_time": 6762,
+      "ig_reels_video_view_total_time": 1257733
     },
     {
       "id": "18098451578680177",
@@ -910,30 +915,30 @@
       "permalink": "https://www.instagram.com/reel/DgcIIbTTlAn/",
       "posted": "2026-12-02T08:29:45+0000",
       "caption": "Dein Nachbar grüßt seit Jahren nicht zurück. Der Koran nennt",
-      "views": 1517,
+      "views": 1521,
       "reach": 1220,
       "likes": 36,
       "comments": 1,
       "shares": 2,
       "saved": 16,
       "total_interactions": 57,
-      "ig_reels_avg_watch_time": 16842,
-      "ig_reels_video_view_total_time": 20649481
+      "ig_reels_avg_watch_time": 16835,
+      "ig_reels_video_view_total_time": 20673627
     },
     {
       "id": "18136578505749655",
       "permalink": "https://www.instagram.com/reel/DgZGjXfBawm/",
       "posted": "2026-12-01T04:18:21+0000",
       "caption": "Du hast jemandem Geld geliehen. Und er zahlt nicht zurück.\n\n",
-      "views": 8467,
-      "reach": 6992,
+      "views": 8486,
+      "reach": 7010,
       "likes": 280,
       "comments": 3,
       "shares": 139,
       "saved": 108,
       "total_interactions": 544,
-      "ig_reels_avg_watch_time": 17415,
-      "ig_reels_video_view_total_time": 122010615
+      "ig_reels_avg_watch_time": 17400,
+      "ig_reels_video_view_total_time": 122201602
     },
     {
       "id": "18187161787437857",
@@ -1105,15 +1110,15 @@
       "permalink": "https://www.instagram.com/reel/Df70aU_jcVH/",
       "posted": "2026-11-19T19:22:07+0000",
       "caption": "Ob Musik erlaubt ist, entscheidet sich an einem einzigen Had",
-      "views": 2439,
+      "views": 2440,
       "reach": 1890,
       "likes": 59,
       "comments": 1,
       "shares": 15,
       "saved": 43,
       "total_interactions": 118,
-      "ig_reels_avg_watch_time": 40760,
-      "ig_reels_video_view_total_time": 80908727
+      "ig_reels_avg_watch_time": 40740,
+      "ig_reels_video_view_total_time": 80910630
     },
     {
       "id": "18106103903528793",
@@ -1150,15 +1155,15 @@
       "permalink": "https://www.instagram.com/reel/Df2stM2F4jw/",
       "posted": "2026-11-17T19:38:30+0000",
       "caption": "„Der Mensch ist auf der Religion seines engen Freundes — so ",
-      "views": 344,
-      "reach": 254,
+      "views": 345,
+      "reach": 255,
       "likes": 9,
       "comments": 1,
       "shares": 4,
       "saved": 1,
       "total_interactions": 15,
-      "ig_reels_avg_watch_time": 10224,
-      "ig_reels_video_view_total_time": 2678794
+      "ig_reels_avg_watch_time": 10374,
+      "ig_reels_video_view_total_time": 2728575
     },
     {
       "id": "18030154736696806",
@@ -1210,23 +1215,23 @@
       "permalink": "https://www.instagram.com/reel/DfxYBX5pQlR/",
       "posted": "2026-11-15T18:01:29+0000",
       "caption": "Ein Mann fragt den Propheten (saw): Wer verdient es am meist",
-      "views": 2257,
+      "views": 2258,
       "reach": 1998,
       "likes": 69,
       "comments": 1,
       "shares": 33,
       "saved": 17,
       "total_interactions": 123,
-      "ig_reels_avg_watch_time": 17185,
-      "ig_reels_video_view_total_time": 34284304
+      "ig_reels_avg_watch_time": 17177,
+      "ig_reels_video_view_total_time": 34285926
     }
   ],
   "konto_tag": {
-    "reach": 1227,
-    "profile_views": 17,
-    "accounts_engaged": 78,
-    "total_interactions": 167,
-    "at": "2026-12-09T22:22:48.117Z"
+    "reach": 661,
+    "profile_views": 8,
+    "accounts_engaged": 40,
+    "total_interactions": 70,
+    "at": "2026-12-10T10:46:21.038Z"
   },
   "trichter": [
     {
@@ -1388,6 +1393,14 @@
       "profile_views": 17,
       "accounts_engaged": 78,
       "total_interactions": 167
+    },
+    {
+      "at": "2026-12-10T10:46:21.038Z",
+      "followers": 1435,
+      "reach": 661,
+      "profile_views": 8,
+      "accounts_engaged": 40,
+      "total_interactions": 70
     }
   ]
 }
