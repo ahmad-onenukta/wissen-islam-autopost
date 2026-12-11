@@ -1248,13 +1248,27 @@
     "brand": "nurwissen",
     "file": "nurwissen-062-geld.mp4",
     "publish_at": "2026-12-11T18:00:00.000Z",
-    "status": "ready",
+    "status": "posted",
     "targets": [
       "instagram",
       "youtube"
     ],
     "caption": "Du verdienst mehr als früher. Und es reicht trotzdem nicht.\n\nDer Koran nennt dafür keinen Rechenfehler, sondern eine Bedingung.\n\n„Wenn ihr dankbar seid, werde Ich euch gewiss mehr geben.\" (14:7, andere Zählung 14:8)\n\nDer Satz hört dort nicht auf. Der zweite Halbsatz nennt die Gegenseite: Undank und eine strenge Strafe. Dasselbe Verb, die andere Richtung.\n\nUnd „mehr\" heißt nicht zwingend mehr Geld. Es kann auch heißen, dass dasselbe Geld weiter reicht.\n\nWofür hast du zuletzt gedankt?\n\nHier gibt es jeden Abend einen Vers mit Quelle und Zählung — @nurwissen_official\n\nQuellen: Koran 14:7 (andere Zählung 14:8)\n\n#islam #koran #muslim #wissen #deutsch",
     "first_comment": "„Mehr\" heißt nicht zwingend mehr Geld — es kann auch heißen, dass dasselbe weiter reicht. Wofür hast du zuletzt gedankt?",
-    "thumb_offset": 4500
+    "thumb_offset": 4500,
+    "results": {
+      "instagram": {
+        "media_id": "18132129269477845",
+        "trial": false,
+        "cover": true
+      },
+      "youtube": {
+        "video_id": "95rKmVFxqCQ"
+      }
+    },
+    "media_id": "18132129269477845",
+    "first_comment_id": "18137102747505891",
+    "youtube_id": "95rKmVFxqCQ",
+    "posted_at": "2026-12-11T20:33:20.873Z"
   }
 ]
