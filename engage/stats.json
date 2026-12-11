@@ -839,46 +839,66 @@
       "at": "2026-12-10T10:46:21.038Z",
       "followers": 1435,
       "views_total": 40923
+    },
+    {
+      "at": "2026-12-11T04:20:17.972Z",
+      "followers": 1439,
+      "views_total": 38894
     }
   ],
   "account": {
     "username": "nurwissen_official",
-    "followers_count": 1435,
+    "followers_count": 1439,
     "follows_count": 0,
-    "media_count": 51,
+    "media_count": 52,
     "id": "28768435396155579",
-    "at": "2026-12-10T10:46:21.038Z"
+    "at": "2026-12-11T04:20:17.972Z"
   },
   "reels": [
     {
-      "id": "18133043725870063",
-      "permalink": "https://www.instagram.com/reel/DgvoXzaC-1W/",
-      "posted": "2026-12-09T22:16:51+0000",
-      "caption": "Du hast dir mal etwas geliehen. Und es nie zurückgegeben.\n\nA",
-      "views": 174,
-      "reach": 144,
+      "id": "18114011177349548",
+      "permalink": "https://www.instagram.com/reel/Dgx5Fp1R3TU/",
+      "posted": "2026-12-10T19:21:20+0000",
+      "caption": "Du hast einen Vertrag mit Handschlag geschlossen. Der längst",
+      "views": 173,
+      "reach": 143,
       "likes": 2,
       "comments": 1,
       "shares": 0,
       "saved": 0,
       "total_interactions": 3,
-      "ig_reels_avg_watch_time": 6627,
-      "ig_reels_video_view_total_time": 954330
+      "ig_reels_avg_watch_time": 7179,
+      "ig_reels_video_view_total_time": 1041000
+    },
+    {
+      "id": "18133043725870063",
+      "permalink": "https://www.instagram.com/reel/DgvoXzaC-1W/",
+      "posted": "2026-12-09T22:16:51+0000",
+      "caption": "Du hast dir mal etwas geliehen. Und es nie zurückgegeben.\n\nA",
+      "views": 185,
+      "reach": 155,
+      "likes": 2,
+      "comments": 1,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 3,
+      "ig_reels_avg_watch_time": 6263,
+      "ig_reels_video_view_total_time": 970918
     },
     {
       "id": "18118885969844128",
       "permalink": "https://www.instagram.com/reel/DgswNZWh-va/",
       "posted": "2026-12-08T19:27:54+0000",
       "caption": "Du arbeitest im Schichtdienst. Und das Gebet fällt immer in ",
-      "views": 201,
-      "reach": 156,
-      "likes": 4,
+      "views": 205,
+      "reach": 159,
+      "likes": 5,
       "comments": 1,
       "shares": 0,
       "saved": 1,
-      "total_interactions": 7,
-      "ig_reels_avg_watch_time": 6559,
-      "ig_reels_video_view_total_time": 1049451
+      "total_interactions": 8,
+      "ig_reels_avg_watch_time": 6831,
+      "ig_reels_video_view_total_time": 1113574
     },
     {
       "id": "18140282311637740",
@@ -900,45 +920,45 @@
       "permalink": "https://www.instagram.com/reel/DgieBr-Rcsc/",
       "posted": "2026-12-04T19:36:22+0000",
       "caption": "Jemand macht dich wütend. Und du schluckst es runter.\n\nDer K",
-      "views": 1702,
-      "reach": 1436,
+      "views": 1704,
+      "reach": 1438,
       "likes": 83,
       "comments": 2,
       "shares": 19,
       "saved": 27,
       "total_interactions": 133,
-      "ig_reels_avg_watch_time": 10793,
-      "ig_reels_video_view_total_time": 15888543
+      "ig_reels_avg_watch_time": 10783,
+      "ig_reels_video_view_total_time": 15894779
     },
     {
       "id": "17991153725881277",
       "permalink": "https://www.instagram.com/reel/DgcIIbTTlAn/",
       "posted": "2026-12-02T08:29:45+0000",
       "caption": "Dein Nachbar grüßt seit Jahren nicht zurück. Der Koran nennt",
-      "views": 1521,
+      "views": 1523,
       "reach": 1220,
       "likes": 36,
       "comments": 1,
       "shares": 2,
       "saved": 16,
       "total_interactions": 57,
-      "ig_reels_avg_watch_time": 16835,
-      "ig_reels_video_view_total_time": 20673627
+      "ig_reels_avg_watch_time": 16823,
+      "ig_reels_video_view_total_time": 20675693
     },
     {
       "id": "18136578505749655",
       "permalink": "https://www.instagram.com/reel/DgZGjXfBawm/",
       "posted": "2026-12-01T04:18:21+0000",
       "caption": "Du hast jemandem Geld geliehen. Und er zahlt nicht zurück.\n\n",
-      "views": 8486,
-      "reach": 7010,
-      "likes": 280,
+      "views": 8517,
+      "reach": 7026,
+      "likes": 281,
       "comments": 3,
       "shares": 139,
       "saved": 108,
-      "total_interactions": 544,
-      "ig_reels_avg_watch_time": 17400,
-      "ig_reels_video_view_total_time": 122201602
+      "total_interactions": 545,
+      "ig_reels_avg_watch_time": 17402,
+      "ig_reels_video_view_total_time": 122719964
     },
     {
       "id": "18187161787437857",
@@ -1020,15 +1040,15 @@
       "permalink": "https://www.instagram.com/reel/DgDquEegsy5/",
       "posted": "2026-11-22T20:30:58+0000",
       "caption": "Der letzte Vorwurf lautet Ablenkung von den Pflichten. Beleg",
-      "views": 1167,
-      "reach": 1016,
+      "views": 1168,
+      "reach": 1018,
       "likes": 38,
       "comments": 1,
       "shares": 2,
       "saved": 17,
       "total_interactions": 60,
-      "ig_reels_avg_watch_time": 10474,
-      "ig_reels_video_view_total_time": 10883155
+      "ig_reels_avg_watch_time": 10468,
+      "ig_reels_video_view_total_time": 10887659
     },
     {
       "id": "18211653349371162",
@@ -1110,15 +1130,15 @@
       "permalink": "https://www.instagram.com/reel/Df70aU_jcVH/",
       "posted": "2026-11-19T19:22:07+0000",
       "caption": "Ob Musik erlaubt ist, entscheidet sich an einem einzigen Had",
-      "views": 2440,
+      "views": 2442,
       "reach": 1890,
       "likes": 59,
       "comments": 1,
       "shares": 15,
       "saved": 43,
       "total_interactions": 118,
-      "ig_reels_avg_watch_time": 40740,
-      "ig_reels_video_view_total_time": 80910630
+      "ig_reels_avg_watch_time": 40700,
+      "ig_reels_video_view_total_time": 80911796
     },
     {
       "id": "18106103903528793",
@@ -1140,15 +1160,15 @@
       "permalink": "https://www.instagram.com/reel/Df4iQhsiN9p/",
       "posted": "2026-11-18T12:45:33+0000",
       "caption": "Jede Nacht geht ein Fenster auf — immer zur gleichen Zeit. U",
-      "views": 2097,
+      "views": 2098,
       "reach": 1686,
       "likes": 96,
       "comments": 1,
       "shares": 45,
       "saved": 36,
       "total_interactions": 186,
-      "ig_reels_avg_watch_time": 19753,
-      "ig_reels_video_view_total_time": 34291427
+      "ig_reels_avg_watch_time": 19744,
+      "ig_reels_video_view_total_time": 34295552
     },
     {
       "id": "17969988672230050",
@@ -1170,15 +1190,15 @@
       "permalink": "https://www.instagram.com/reel/Df1-RDGk9BN/",
       "posted": "2026-11-17T12:52:35+0000",
       "caption": "Es gibt einen Satz, den Muslime sagen, wenn jemand stirbt. A",
-      "views": 4076,
+      "views": 4078,
       "reach": 3334,
-      "likes": 183,
+      "likes": 182,
       "comments": 1,
       "shares": 80,
       "saved": 54,
-      "total_interactions": 331,
-      "ig_reels_avg_watch_time": 26220,
-      "ig_reels_video_view_total_time": 88441241
+      "total_interactions": 329,
+      "ig_reels_avg_watch_time": 26206,
+      "ig_reels_video_view_total_time": 88446384
     },
     {
       "id": "18428033140152991",
@@ -1209,29 +1229,14 @@
       "total_interactions": 189,
       "ig_reels_avg_watch_time": 15349,
       "ig_reels_video_view_total_time": 31313654
-    },
-    {
-      "id": "18048249335823792",
-      "permalink": "https://www.instagram.com/reel/DfxYBX5pQlR/",
-      "posted": "2026-11-15T18:01:29+0000",
-      "caption": "Ein Mann fragt den Propheten (saw): Wer verdient es am meist",
-      "views": 2258,
-      "reach": 1998,
-      "likes": 69,
-      "comments": 1,
-      "shares": 33,
-      "saved": 17,
-      "total_interactions": 123,
-      "ig_reels_avg_watch_time": 17177,
-      "ig_reels_video_view_total_time": 34285926
     }
   ],
   "konto_tag": {
-    "reach": 661,
-    "profile_views": 8,
-    "accounts_engaged": 40,
-    "total_interactions": 70,
-    "at": "2026-12-10T10:46:21.038Z"
+    "reach": 1103,
+    "profile_views": 11,
+    "accounts_engaged": 74,
+    "total_interactions": 109,
+    "at": "2026-12-11T04:20:17.972Z"
   },
   "trichter": [
     {
@@ -1401,6 +1406,14 @@
       "profile_views": 8,
       "accounts_engaged": 40,
       "total_interactions": 70
+    },
+    {
+      "at": "2026-12-11T04:20:17.972Z",
+      "followers": 1439,
+      "reach": 1103,
+      "profile_views": 11,
+      "accounts_engaged": 74,
+      "total_interactions": 109
     }
   ]
 }
