@@ -42,17 +42,19 @@ export const WordSync: React.FC<{ b: Block; p: EssayPalette; align: "left" | "ce
   const karte = hasVisual ?? (!!b.visual && b.visual !== "none");
 
   const bigLen = (b.big ?? "").length;
-  // Mit Karte steht weniger Hoehe zur Verfuegung, also kleinere Grade. Ohne
-  // Karte darf der Text den ganzen mittleren Bildraum nehmen.
+  // Mit Karte etwas kleiner, aber nur etwas. Der Versuch vom 4.12., hier auf
+  // 88 und einen 360-Pixel-Streifen zu gehen, hat die Haltezeit von elf auf
+  // fuenf Sekunden halbiert: das Bild war zu zwei Dritteln leer.
   const bigSize = karte
-    ? (bigLen > 90 ? 58 : bigLen > 70 ? 66 : bigLen > 44 ? 76 : 88)
+    ? (bigLen > 90 ? 68 : bigLen > 70 ? 78 : bigLen > 44 ? 92 : 104)
     : (bigLen > 90 ? 76 : bigLen > 70 ? 86 : bigLen > 44 ? 100 : 116);
   const topLen = (b.top ?? "").length;
-  const topSize = karte ? (topLen > 64 ? 38 : 44) : (topLen > 64 ? 46 : 54);
-  // Die Karte steht ab 700. Darum endet der Text bei Karten-Bloecken auf 660
-  // und schliesst nach unten ab, statt mittig durch die Karte zu laufen.
+  const topSize = karte ? (topLen > 64 ? 44 : 50) : (topLen > 64 ? 46 : 54);
+  // Das Karten-Band geht von 700 bis 1700 und die Karte steht darin mittig,
+  // belegt also rund 1010 bis 1390. Der Text darf deshalb bis 920 reichen -
+  // nicht nur bis 660, wie ich zuerst angenommen hatte.
   const rahmen: React.CSSProperties = karte
-    ? { top: 300, height: 360, justifyContent: "flex-end" }
+    ? { top: 300, height: 620, justifyContent: "flex-end" }
     : { top: 340, bottom: 300, justifyContent: "center" };
   return (
     <div
@@ -70,7 +72,7 @@ export const WordSync: React.FC<{ b: Block; p: EssayPalette; align: "left" | "ce
       }}
     >
       {top.length ? (
-        <div style={{ fontSize: topSize, fontWeight: 600, lineHeight: 1.28, letterSpacing: "-0.005em", marginBottom: karte ? 12 : 18, display: "flex", flexWrap: "wrap", justifyContent: align === "center" ? "center" : "flex-start" }}>
+        <div style={{ fontSize: topSize, fontWeight: 600, lineHeight: 1.28, letterSpacing: "-0.005em", marginBottom: karte ? 16 : 18, display: "flex", flexWrap: "wrap", justifyContent: align === "center" ? "center" : "flex-start" }}>
           {top.map((w, i) => <WordSpan key={i} w={w} t={t} p={p} big={false} />)}
         </div>
       ) : null}
