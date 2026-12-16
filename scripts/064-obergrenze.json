@@ -1,0 +1,83 @@
+{
+  "id": "064",
+  "thema": "Alltag",
+  "title": "Der Koran setzt eine Obergrenze für das, was dir zugemutet wird",
+  "hook": "Du schaffst dein Pensum nicht mehr. Der Koran kennt dafür eine Obergrenze.",
+  "appeal": "Du schaffst dein Pensum nicht mehr. Was davon hast du dir selbst aufgeladen?",
+  "caption": "Du schaffst dein Pensum nicht mehr. Der Koran kennt dafür eine Obergrenze.\n\nDer letzte Vers der längsten Sure beginnt mit einer Obergrenze.\n\n„Gott erlegt keiner Seele mehr auf, als sie zu tragen vermag.\" (2:286, andere Zählung 2:287)\n\nDas arabische Wort wusa meint, was einer wirklich fassen kann — nicht, was er sich vornimmt.\n\nUnd der Vers hört dort nicht auf: danach stehen drei Bitten, darunter „bürde uns nicht auf, wozu wir keine Kraft haben\". Die Bitte steht da, obwohl die Zusage schon gefallen ist.\n\nDu schaffst dein Pensum nicht mehr. Was davon hast du dir selbst aufgeladen?\n\nHier gibt es jeden Abend einen Vers mit Quelle und Zählung — @nurwissen_official\n\nQuellen: Koran 2:286 (andere Zählung 2:287)\n\n#islam #koran #muslim #wissen #deutsch",
+  "first_comment": "Zugemutet wird, was geht — erbeten wird trotzdem Erleichterung. Was hast du dir selbst aufgeladen?",
+  "thumb_offset": 4500,
+  "vo_full": "Du schaffst dein Pensum nicht mehr. Der Koran kennt dafür eine Obergrenze. [pause] Nicht als Trost. Als Aussage. [pause] Der letzte Vers der längsten Sure beginnt damit. Sure zwei, Vers zweihundertsechsundachtzig. [pause] Wusa heißt das, was einer wirklich fassen kann. Nicht das, was er sich vornimmt. [pause] Die Grenze ist also nicht dein Kalender. Sie ist deine Kraft. [pause] Und der Vers hört da nicht auf. Danach kommen drei Bitten. [pause] Bürde uns nicht auf, wozu wir keine Kraft haben. Die Bitte steht da, obwohl die Zusage schon gefallen ist. [pause] Beides steht in einem Vers nebeneinander. Zumutung und Nachlass. [pause] Zugemutet wird also, was geht. Erbeten wird trotzdem Erleichterung. [pause] Du schaffst dein Pensum nicht mehr. Was davon hast du dir selbst aufgeladen?",
+  "sources": [
+    "Koran 2:286 (andere Zählung 2:287)"
+  ],
+  "blocks": [
+    {
+      "top": "Du schaffst dein Pensum nicht mehr.",
+      "big": "Der Koran kennt dafür eine *Obergrenze*.",
+      "visual": "none"
+    },
+    {
+      "top": "Nicht als Trost.",
+      "big": "Als *Aussage*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Der letzte Vers der längsten Sure beginnt damit.",
+      "big": "Sure zwei, Vers *zweihundertsechsundachtzig*.",
+      "visual": "ayah",
+      "ar": "*لَا يُكَلِّفُ ٱللَّهُ نَفْسًا إِلَّا وُسْعَهَا*",
+      "de": "Gott erlegt keiner Seele mehr auf, als sie zu tragen vermag.",
+      "ref": "SURE 2 · VERS 286"
+    },
+    {
+      "top": "Wusa heißt das, was einer wirklich fassen kann.",
+      "big": "Nicht das, was er sich *vornimmt*.",
+      "visual": "slider"
+    },
+    {
+      "top": "Die Grenze ist also nicht dein Kalender.",
+      "big": "Sie ist deine *Kraft*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Und der Vers hört da nicht auf.",
+      "big": "Danach kommen drei *Bitten*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Bürde uns nicht auf, wozu wir keine Kraft *haben*.",
+      "big": "Die Bitte steht da, obwohl die Zusage schon *gefallen* ist.",
+      "visual": "compare"
+    },
+    {
+      "top": "Beides steht in einem Vers nebeneinander.",
+      "big": "Zumutung und *Nachlass*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Zugemutet wird also, was geht.",
+      "big": "Erbeten wird trotzdem *Erleichterung*.",
+      "visual": "slider"
+    },
+    {
+      "top": "Du schaffst dein Pensum nicht mehr.",
+      "big": "Was davon hast du dir selbst *aufgeladen*?",
+      "visual": "question"
+    },
+    {
+      "top": "",
+      "big": "",
+      "visual": "sources",
+      "sources": [
+        "Koran 2:286 (andere Zählung 2:287)"
+      ]
+    }
+  ],
+  "handle": "@nurwissen_official",
+  "theme": "dark",
+  "captions": false,
+  "variant": "A-essay-wordsync",
+  "align": "left",
+  "voice": "robert"
+}

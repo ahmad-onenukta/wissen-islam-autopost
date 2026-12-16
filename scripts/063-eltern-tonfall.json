@@ -1,0 +1,83 @@
+{
+  "id": "063",
+  "thema": "Alltag",
+  "title": "Der Koran verbietet schon den Tonfall gegenüber den Eltern",
+  "hook": "Dein Vater ruft an, wenn du keine Zeit hast. Der Koran verbietet schon den Tonfall.",
+  "appeal": "Dein Vater ruft an, wenn du keine Zeit hast. Wie klingt dein Hallo?",
+  "caption": "Dein Vater ruft an, wenn du keine Zeit hast. Der Koran verbietet schon den Tonfall.\n\nDer Vers verbietet nicht das Anschreien, sondern setzt die Grenze viel früher.\n\n„Sag nicht einmal ‚uff' zu ihnen und fahre sie nicht an.\" (17:23, andere Zählung 17:24)\n\n„Uff\" ist kein Fluch und keine Beleidigung. Es ist das genervte Geräusch, das einem rausrutscht.\n\nUnd der Vers nennt den Zeitpunkt: wenn sie alt werden, bei dir. Also genau dann, wenn es anstrengend wird — nicht, solange es leicht fällt. Direkt danach steht, was stattdessen kommen soll: ein ehrerbietiges Wort.\n\nDein Vater ruft an, wenn du keine Zeit hast. Wie klingt dein Hallo?\n\nHier gibt es jeden Abend einen Vers mit Quelle und Zählung — @nurwissen_official\n\nQuellen: Koran 17:23 (andere Zählung 17:24)\n\n#islam #koran #muslim #wissen #deutsch",
+  "first_comment": "Uff ist kein Fluch — es ist das Seufzen, das rausrutscht. Wie klingt dein Hallo?",
+  "thumb_offset": 4500,
+  "vo_full": "Dein Vater ruft an, wenn du keine Zeit hast. Der Koran verbietet schon den Tonfall. [pause] Nicht erst das Anschreien. Schon das genervte Geräusch. [pause] Ein einziges Wort steht dort stellvertretend dafür. Sure siebzehn, Vers dreiundzwanzig. [pause] Uff ist kein Fluch und keine Beleidigung. Es ist das Seufzen, das dir rausrutscht. [pause] Und der Vers nennt den Zeitpunkt dazu. Wenn sie alt werden, bei dir. [pause] Der Satz steht direkt neben dem Gebot, nur Gott zu dienen. In einem Atemzug. [pause] Dann also, wenn sie anstrengend werden. Nicht, solange es leicht fällt. [pause] Und er richtet sich an den erwachsenen Sohn. Nicht an das Kind. [pause] Direkt danach steht, was stattdessen kommen soll. Ein ehrerbietiges Wort. [pause] Dein Vater ruft an, wenn du keine Zeit hast. Wie klingt dein Hallo?",
+  "sources": [
+    "Koran 17:23 (andere Zählung 17:24)"
+  ],
+  "blocks": [
+    {
+      "top": "Dein Vater ruft an, wenn du keine Zeit hast.",
+      "big": "Der Koran verbietet schon den *Tonfall*.",
+      "visual": "none"
+    },
+    {
+      "top": "Nicht erst das Anschreien.",
+      "big": "Schon das genervte *Geräusch*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Ein einziges Wort steht dort stellvertretend dafür.",
+      "big": "Sure siebzehn, Vers *dreiundzwanzig*.",
+      "visual": "ayah",
+      "ar": "فَلَا تَقُل لَّهُمَآ *أُفٍّ* وَلَا تَنْهَرْهُمَا",
+      "de": "Sag nicht einmal „uff\" zu ihnen und fahre sie nicht an.",
+      "ref": "SURE 17 · VERS 23"
+    },
+    {
+      "top": "Uff ist kein Fluch und keine Beleidigung.",
+      "big": "Es ist das Seufzen, das dir *rausrutscht*.",
+      "visual": "slider"
+    },
+    {
+      "top": "Und der Vers nennt den Zeitpunkt dazu.",
+      "big": "Wenn sie alt werden, bei *dir*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Der Satz steht direkt neben dem Gebot, nur Gott zu dienen.",
+      "big": "In einem *Atemzug*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Dann also, wenn sie anstrengend *werden*.",
+      "big": "Nicht, solange es leicht *fällt*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Und er richtet sich an den erwachsenen Sohn.",
+      "big": "Nicht an das *Kind*.",
+      "visual": "slider"
+    },
+    {
+      "top": "Direkt danach steht, was stattdessen kommen soll.",
+      "big": "Ein ehrerbietiges *Wort*.",
+      "visual": "slider"
+    },
+    {
+      "top": "Dein Vater ruft an, wenn du keine Zeit hast.",
+      "big": "Wie klingt dein *Hallo*?",
+      "visual": "question"
+    },
+    {
+      "top": "",
+      "big": "",
+      "visual": "sources",
+      "sources": [
+        "Koran 17:23 (andere Zählung 17:24)"
+      ]
+    }
+  ],
+  "handle": "@nurwissen_official",
+  "theme": "dark",
+  "captions": false,
+  "variant": "A-essay-wordsync",
+  "align": "left",
+  "voice": "robert"
+}
