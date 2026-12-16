@@ -1,0 +1,83 @@
+{
+  "id": "065",
+  "thema": "Geld",
+  "title": "Die Erbanteile stehen im Koran, nicht im Familienrat",
+  "hook": "Dein Bruder will das Erbe aufteilen, wie er es für gerecht hält. Der Koran hat die Anteile längst festgelegt.",
+  "appeal": "Dein Bruder will das Erbe aufteilen. Habt ihr je nachgerechnet?",
+  "caption": "Dein Bruder will das Erbe aufteilen, wie er es für gerecht hält. Der Koran hat die Anteile längst festgelegt.\n\nDie Anteile stehen nicht im Ermessen der Familie, sondern als Brüche im Vers.\n\n„Gott verfügt über eure Kinder …\" (4:11, andere Zählung 4:12)\n\nDanach folgen feste Anteile für Söhne, Töchter, Eltern und Ehepartner — und die Reihenfolge dazu: erst Schulden und Vermächtnis, dann wird verteilt, was übrig bleibt.\n\nWichtig: Welcher Anteil im Einzelfall auf wen entfällt, hängt davon ab, wer überhaupt erbt. Dafür sind Rechtsgelehrte zuständig, nicht ein Reel.\n\nDein Bruder will das Erbe aufteilen. Habt ihr je nachgerechnet?\n\nHier gibt es jeden Abend einen Vers mit Quelle und Zählung — @nurwissen_official\n\nQuellen: Koran 4:11 (andere Zählung 4:12)\n\n#islam #koran #muslim #wissen #deutsch",
+  "first_comment": "Erst Schulden und Vermächtnis, dann der Rest. Habt ihr in eurer Familie je nachgerechnet?",
+  "thumb_offset": 4500,
+  "vo_full": "Dein Bruder will das Erbe aufteilen, wie er es für gerecht hält. Der Koran hat die Anteile längst festgelegt. [pause] Nicht als Empfehlung für den Familienrat. Als Zahlen. [pause] Der Vers beginnt wie eine Verfügung. Sure vier, Vers elf. [pause] Dann folgen Brüche, kein Ermessen. Für Söhne, Töchter, Eltern, Ehepartner. [pause] Die Zahlen stehen mitten in einer Sure über Familie. Direkt neben den Rechten der Waisen. [pause] Und der Vers nennt die Reihenfolge dazu. Erst Schulden und Vermächtnis, dann der Rest. [pause] Der Verstorbene schuldet also zuerst. Geerbt wird, was danach übrig ist. [pause] Und sie gelten unabhängig davon, wer lauter redet. Auch gegen den ältesten Sohn. [pause] Welcher Fall wie ausfällt, sagt der Vers nicht für jede Familie. Dafür gibt es Rechtsgelehrte. [pause] Dein Bruder will das Erbe aufteilen. Habt ihr je nachgerechnet?",
+  "sources": [
+    "Koran 4:11 (andere Zählung 4:12)"
+  ],
+  "blocks": [
+    {
+      "top": "Dein Bruder will das Erbe aufteilen, wie er es für gerecht hält.",
+      "big": "Der Koran hat die Anteile längst *festgelegt*.",
+      "visual": "none"
+    },
+    {
+      "top": "Nicht als Empfehlung für den Familienrat.",
+      "big": "Als *Zahlen*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Der Vers beginnt wie eine *Verfügung*.",
+      "big": "Sure vier, Vers *elf*.",
+      "visual": "ayah",
+      "ar": "*يُوصِيكُمُ ٱللَّهُ فِىٓ أَوْلَـٰدِكُمْ*",
+      "de": "Gott verfügt über eure Kinder.",
+      "ref": "SURE 4 · VERS 11"
+    },
+    {
+      "top": "Dann folgen Brüche, kein *Ermessen*.",
+      "big": "Für Söhne, Töchter, Eltern, *Ehepartner*.",
+      "visual": "slider"
+    },
+    {
+      "top": "Die Zahlen stehen mitten in einer Sure über Familie.",
+      "big": "Direkt neben den Rechten der *Waisen*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Und der Vers nennt die Reihenfolge *dazu*.",
+      "big": "Erst Schulden und Vermächtnis, dann der *Rest*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Der Verstorbene schuldet also *zuerst*.",
+      "big": "Geerbt wird, was danach übrig *ist*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Und sie gelten unabhängig davon, wer lauter *redet*.",
+      "big": "Auch gegen den ältesten *Sohn*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Welcher Fall wie ausfällt, sagt der Vers nicht für jede *Familie*.",
+      "big": "Dafür gibt es *Rechtsgelehrte*.",
+      "visual": "slider"
+    },
+    {
+      "top": "Dein Bruder will das Erbe aufteilen.",
+      "big": "Habt ihr je *nachgerechnet*?",
+      "visual": "question"
+    },
+    {
+      "top": "",
+      "big": "",
+      "visual": "sources",
+      "sources": [
+        "Koran 4:11 (andere Zählung 4:12)"
+      ]
+    }
+  ],
+  "handle": "@nurwissen_official",
+  "theme": "dark",
+  "captions": false,
+  "variant": "A-essay-wordsync",
+  "align": "left",
+  "voice": "robert"
+}

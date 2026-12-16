@@ -1,0 +1,88 @@
+{
+  "id": "066",
+  "thema": "Alltag",
+  "title": "Wenn zwei sich streiten, gibt der Koran dir eine Aufgabe",
+  "hook": "Zwei aus deiner Familie reden seit Monaten nicht miteinander. Der Koran gibt dabei dir eine Aufgabe.",
+  "appeal": "Zwei aus deiner Familie reden nicht miteinander. Wer könnte dazwischen gehen?",
+  "caption": "Zwei aus deiner Familie reden seit Monaten nicht miteinander. Der Koran gibt dabei dir eine Aufgabe.\n\nDer Vers richtet sich nicht an die Streitenden, sondern an alle anderen.\n\n„Die Gläubigen sind Brüder, so stiftet Frieden zwischen euren beiden Brüdern.\" (49:10, andere Zählung 49:11)\n\n„Stiftet Frieden\" steht im Plural — gemeint sind die Umstehenden. Zuschauen ist damit keine neutrale Haltung, sondern eine ausgelassene Aufgabe.\n\nWie der Frieden aussieht, sagt der Vers nicht. Dass einer anfangen muss, schon.\n\nZwei aus deiner Familie reden nicht miteinander. Wer könnte dazwischen gehen?\n\nHier gibt es jeden Abend einen Vers mit Quelle und Zählung — @nurwissen_official\n\nQuellen: Koran 49:10 (andere Zählung 49:11)\n\n#islam #koran #muslim #wissen #deutsch",
+  "first_comment": "Der Auftrag steht im Plural — gemeint sind die, die danebenstehen. Wer könnte bei euch dazwischengehen?",
+  "thumb_offset": 4500,
+  "vo_full": "Zwei aus deiner Familie reden seit Monaten nicht miteinander. Der Koran gibt dabei dir eine Aufgabe. [pause] Nicht den beiden. Dir, der danebensteht. [pause] Der Satz steht im Befehlston. Sure neunundvierzig, Vers zehn. [pause] Stiftet Frieden steht im Plural. Gemeint sind also die Umstehenden. [pause] Der Vers steht in einer Reihe über den Umgang miteinander. Zwischen Streit und Nachrede. [pause] Und der Vers nennt den Grund davor. Weil sie Geschwister sind. [pause] Und davor steht der Fall, dass zwei Gruppen sich bekämpfen. Auch dort heißt es: vermittelt. [pause] Zuschauen ist damit keine Haltung. Es ist eine ausgelassene Pflicht. [pause] Dazu kommt ein Wort, das oft übersehen wird. Seid gerecht beim Vermitteln. [pause] Wie der Frieden aussieht, sagt der Vers nicht. Dass einer anfängt, schon. [pause] Zwei aus deiner Familie reden nicht miteinander. Wer könnte dazwischen gehen?",
+  "sources": [
+    "Koran 49:10 (andere Zählung 49:11)"
+  ],
+  "blocks": [
+    {
+      "top": "Zwei aus deiner Familie reden seit Monaten nicht miteinander.",
+      "big": "Der Koran gibt dabei *dir* eine Aufgabe.",
+      "visual": "none"
+    },
+    {
+      "top": "Nicht den beiden.",
+      "big": "*Dir*, der danebensteht.",
+      "visual": "compare"
+    },
+    {
+      "top": "Der Satz steht im *Befehlston*.",
+      "big": "Sure neunundvierzig, Vers *zehn*.",
+      "visual": "ayah",
+      "ar": "إِنَّمَا ٱلْمُؤْمِنُونَ إِخْوَةٌ *فَأَصْلِحُوا۟ بَيْنَ أَخَوَيْكُمْ*",
+      "de": "Die Gläubigen sind Brüder, so stiftet Frieden zwischen euren beiden Brüdern.",
+      "ref": "SURE 49 · VERS 10"
+    },
+    {
+      "top": "Stiftet Frieden steht im *Plural*.",
+      "big": "Gemeint sind also die *Umstehenden*.",
+      "visual": "slider"
+    },
+    {
+      "top": "Der Vers steht in einer Reihe über den Umgang miteinander.",
+      "big": "Zwischen Streit und *Nachrede*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Und der Vers nennt den Grund davor.",
+      "big": "Weil sie *Geschwister* sind.",
+      "visual": "compare"
+    },
+    {
+      "top": "Und davor steht der Fall, dass zwei Gruppen sich *bekämpfen*.",
+      "big": "Auch dort heißt es: *vermittelt*.",
+      "visual": "slider"
+    },
+    {
+      "top": "Zuschauen ist damit keine *Haltung*.",
+      "big": "Es ist eine ausgelassene *Pflicht*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Dazu kommt ein Wort, das oft übersehen wird.",
+      "big": "Seid gerecht beim *Vermitteln*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Wie der Frieden aussieht, sagt der Vers nicht.",
+      "big": "Dass einer anfängt, schon.",
+      "visual": "slider"
+    },
+    {
+      "top": "Zwei aus deiner Familie reden nicht miteinander.",
+      "big": "Wer könnte dazwischen *gehen*?",
+      "visual": "question"
+    },
+    {
+      "top": "",
+      "big": "",
+      "visual": "sources",
+      "sources": [
+        "Koran 49:10 (andere Zählung 49:11)"
+      ]
+    }
+  ],
+  "handle": "@nurwissen_official",
+  "theme": "dark",
+  "captions": false,
+  "variant": "A-essay-wordsync",
+  "align": "left",
+  "voice": "robert"
+}

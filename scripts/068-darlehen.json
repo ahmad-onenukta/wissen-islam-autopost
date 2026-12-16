@@ -1,0 +1,83 @@
+{
+  "id": "068",
+  "thema": "Geld",
+  "title": "Wer verleiht, verleiht laut diesem Vers nicht dem Freund",
+  "hook": "Jemand fragt dich, ob du ihm Geld leihst. Der Koran nennt das ein Darlehen an Gott.",
+  "appeal": "Jemand fragt dich, ob du ihm Geld leihst. Was entscheidet bei dir das Ja?",
+  "caption": "Jemand fragt dich, ob du ihm Geld leihst. Der Koran nennt das ein Darlehen an Gott.\n\nDer Vers dreht die Richtung um: verliehen wird nicht an den, der fragt.\n\n„Wer ist es, der Gott ein schönes Darlehen gibt?\" (2:245, andere Zählung 2:246)\n\n„Darlehen\" heißt, dass es zurückkommt — eine Spende ist es nicht. Und „schön\" heißt zweierlei: ohne Aufschlag und ohne Vorwurf.\n\nDer Schuldner bleibt dabei in der Pflicht. Der Vers nimmt ihm nichts ab; er ändert nur, wen der Verleiher vor sich sieht.\n\nJemand fragt dich, ob du ihm Geld leihst. Was entscheidet bei dir das Ja?\n\nHier gibt es jeden Abend einen Vers mit Quelle und Zählung — @nurwissen_official\n\nQuellen: Koran 2:245 (andere Zählung 2:246)\n\n#islam #koran #muslim #wissen #deutsch",
+  "first_comment": "Darlehen heißt, es kommt zurück — eine Spende ist es nicht. Was entscheidet bei dir das Ja?",
+  "thumb_offset": 4500,
+  "vo_full": "Jemand fragt dich, ob du ihm Geld leihst. Der Koran nennt das ein Darlehen an Gott. [pause] Nicht an den, der fragt. An den, der es zurückzahlt. [pause] Der Vers steht selbst als Frage. Sure zwei, Vers zweihundertfünfundvierzig. [pause] Darlehen heißt: es kommt zurück. Es ist keine Spende. [pause] Dasselbe Wort steht auch an anderen Stellen. Immer mit derselben Zusage. [pause] Und schön heißt hier zweierlei. Ohne Aufschlag und ohne Vorwurf. [pause] Der Schuldner bleibt trotzdem in der Pflicht. Der Vers nimmt ihm nichts ab. [pause] Und direkt danach steht, wer wirklich mehrt. Nicht der Verleiher, sondern Gott. [pause] Er ändert nur, wen der Verleiher vor sich sieht. Nicht den Bittsteller, sondern die Zusage. [pause] Jemand fragt dich, ob du ihm Geld leihst. Was entscheidet bei dir das Ja?",
+  "sources": [
+    "Koran 2:245 (andere Zählung 2:246)"
+  ],
+  "blocks": [
+    {
+      "top": "Jemand fragt dich, ob du ihm Geld leihst.",
+      "big": "Der Koran nennt das ein Darlehen an *Gott*.",
+      "visual": "none"
+    },
+    {
+      "top": "Nicht an den, der *fragt*.",
+      "big": "An den, der es *zurückzahlt*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Der Vers steht selbst als *Frage*.",
+      "big": "Sure zwei, Vers *zweihundertfünfundvierzig*.",
+      "visual": "ayah",
+      "ar": "*مَّن ذَا ٱلَّذِى يُقْرِضُ ٱللَّهَ قَرْضًا حَسَنًا*",
+      "de": "Wer ist es, der Gott ein schönes Darlehen gibt?",
+      "ref": "SURE 2 · VERS 245"
+    },
+    {
+      "top": "Darlehen heißt: es kommt *zurück*.",
+      "big": "Es ist keine *Spende*.",
+      "visual": "slider"
+    },
+    {
+      "top": "Dasselbe Wort steht auch an anderen *Stellen*.",
+      "big": "Immer mit derselben *Zusage*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Und schön heißt hier *zweierlei*.",
+      "big": "Ohne Aufschlag und ohne *Vorwurf*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Der Schuldner bleibt trotzdem in der *Pflicht*.",
+      "big": "Der Vers nimmt ihm nichts *ab*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Und direkt danach steht, wer wirklich *mehrt*.",
+      "big": "Nicht der Verleiher, sondern *Gott*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Er ändert nur, wen der Verleiher vor sich *sieht*.",
+      "big": "Nicht den Bittsteller, sondern die *Zusage*.",
+      "visual": "slider"
+    },
+    {
+      "top": "Jemand fragt dich, ob du ihm Geld leihst.",
+      "big": "Was entscheidet bei dir das *Ja*?",
+      "visual": "question"
+    },
+    {
+      "top": "",
+      "big": "",
+      "visual": "sources",
+      "sources": [
+        "Koran 2:245 (andere Zählung 2:246)"
+      ]
+    }
+  ],
+  "handle": "@nurwissen_official",
+  "theme": "dark",
+  "captions": false,
+  "variant": "A-essay-wordsync",
+  "align": "left",
+  "voice": "robert"
+}

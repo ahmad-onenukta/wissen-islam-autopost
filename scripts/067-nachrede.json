@@ -1,0 +1,83 @@
+{
+  "id": "067",
+  "thema": "Alltag",
+  "title": "Der Koran hat für Nachrede ein Bild, das hängen bleibt",
+  "hook": "Über dich wird geredet, wenn du nicht dabei bist. Der Koran hat dafür ein Bild.",
+  "appeal": "Über dich wird geredet, wenn du nicht dabei bist. In welcher Gruppe passiert das gerade dir?",
+  "caption": "Über dich wird geredet, wenn du nicht dabei bist. Der Koran hat dafür ein Bild.\n\nDer Koran verbietet Nachrede nicht als Paragraf, sondern mit einem Bild.\n\n„Möchte einer von euch das Fleisch seines toten Bruders essen? Ihr verabscheut es doch.\" (49:12, andere Zählung 49:13)\n\n„Tot\" steht dort mit Absicht: der Betroffene kann sich nicht wehren. Und der Vers wartet die Antwort nicht ab — er gibt sie gleich mit.\n\nDirekt davor steht: meidet den Argwohn, denn mancher Argwohn ist Sünde. Gemeint ist dabei das Wahre über jemanden; das Unwahre hat einen anderen Namen.\n\nÜber dich wird geredet, wenn du nicht dabei bist. In welcher Gruppe passiert das gerade dir?\n\nHier gibt es jeden Abend einen Vers mit Quelle und Zählung — @nurwissen_official\n\nQuellen: Koran 49:12 (andere Zählung 49:13)\n\n#islam #koran #muslim #wissen #deutsch",
+  "first_comment": "Der Vers meint das Wahre über jemanden — das Unwahre hat einen anderen Namen. In welcher Gruppe passiert das gerade dir?",
+  "thumb_offset": 4500,
+  "vo_full": "Über dich wird geredet, wenn du nicht dabei bist. Der Koran hat dafür ein Bild. [pause] Kein Verbot in Paragrafen. Ein Bild, das hängen bleibt. [pause] Es steht als Frage. Sure neunundvierzig, Vers zwölf. [pause] Tot steht da mit Absicht. Der Betroffene kann sich nicht wehren. [pause] Das Wort dafür heißt im Arabischen Ghiba. Wörtlich: in Abwesenheit. [pause] Und der Vers wartet die Antwort gar nicht ab. Er sagt sie gleich mit. [pause] Davor steht noch etwas. Meidet den Argwohn, denn mancher Argwohn ist Sünde. [pause] Und der Vers endet nicht mit dem Verbot. Er endet mit einem Hinweis auf Vergebung. [pause] Gemeint ist das Wahre über jemanden. Was unwahr ist, hat einen anderen Namen. [pause] Über dich wird geredet, wenn du nicht dabei bist. In welcher Gruppe passiert das gerade dir?",
+  "sources": [
+    "Koran 49:12 (andere Zählung 49:13)"
+  ],
+  "blocks": [
+    {
+      "top": "Über dich wird geredet, wenn du nicht dabei bist.",
+      "big": "Der Koran hat dafür ein *Bild*.",
+      "visual": "none"
+    },
+    {
+      "top": "Kein Verbot in *Paragrafen*.",
+      "big": "Ein Bild, das hängen *bleibt*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Es steht als *Frage*.",
+      "big": "Sure neunundvierzig, Vers *zwölf*.",
+      "visual": "ayah",
+      "ar": "*أَيُحِبُّ أَحَدُكُمْ أَن يَأْكُلَ لَحْمَ أَخِيهِ مَيْتًا* فَكَرِهْتُمُوهُ",
+      "de": "Möchte einer von euch das Fleisch seines toten Bruders essen? Ihr verabscheut es doch.",
+      "ref": "SURE 49 · VERS 12"
+    },
+    {
+      "top": "Tot steht da mit *Absicht*.",
+      "big": "Der Betroffene kann sich nicht *wehren*.",
+      "visual": "slider"
+    },
+    {
+      "top": "Das Wort dafür heißt im Arabischen *Ghiba*.",
+      "big": "Wörtlich: in *Abwesenheit*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Und der Vers wartet die Antwort gar nicht *ab*.",
+      "big": "Er sagt sie gleich *mit*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Davor steht noch *etwas*.",
+      "big": "Meidet den Argwohn, denn mancher Argwohn ist *Sünde*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Und der Vers endet nicht mit dem *Verbot*.",
+      "big": "Er endet mit einem Hinweis auf *Vergebung*.",
+      "visual": "slider"
+    },
+    {
+      "top": "Gemeint ist das Wahre über *jemanden*.",
+      "big": "Was unwahr ist, hat einen anderen *Namen*.",
+      "visual": "slider"
+    },
+    {
+      "top": "Über dich wird geredet, wenn du nicht dabei bist.",
+      "big": "In welcher Gruppe passiert das gerade *dir*?",
+      "visual": "question"
+    },
+    {
+      "top": "",
+      "big": "",
+      "visual": "sources",
+      "sources": [
+        "Koran 49:12 (andere Zählung 49:13)"
+      ]
+    }
+  ],
+  "handle": "@nurwissen_official",
+  "theme": "dark",
+  "captions": false,
+  "variant": "A-essay-wordsync",
+  "align": "left",
+  "voice": "robert"
+}
