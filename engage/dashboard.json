@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T09:38:56.780Z",
+  "generated_at": "2026-12-17T16:29:09.951Z",
   "brands": [
     {
       "slug": "nurwissen",
@@ -20,22 +20,22 @@
         "facebook": ""
       },
       "voice": "robert",
-      "followers": 1447,
+      "followers": 1448,
       "counts": {
-        "script": 5,
+        "script": 3,
         "checked": 0,
         "voice": 0,
         "video": 0,
-        "queued": 2,
+        "queued": 3,
         "paused": 0,
-        "live": 55,
+        "live": 56,
         "archive": 0
       },
-      "runway_days": 2,
-      "next": "2026-12-17T12:00:00.000Z",
-      "views_total": 37126,
-      "avg_views": 1485,
-      "engagement_rate": 7.2
+      "runway_days": 3,
+      "next": "2026-12-17T18:00:00.000Z",
+      "views_total": 35604,
+      "avg_views": 1424,
+      "engagement_rate": 7.1
     }
   ],
   "pipeline": [
@@ -618,15 +618,8 @@
         }
       },
       "media_id": "18428033140152991",
-      "permalink": "https://www.instagram.com/reel/Df0P9tlAtyY/",
-      "metrics": {
-        "views": 2386,
-        "reach": 2014,
-        "likes": 94,
-        "comments": 1,
-        "shares": 17,
-        "saved": 28
-      },
+      "permalink": null,
+      "metrics": null,
       "order_rank": 999
     },
     {
@@ -1297,7 +1290,7 @@
       "media_id": "18030154736696806",
       "permalink": "https://www.instagram.com/reel/Df1-RDGk9BN/",
       "metrics": {
-        "views": 4086,
+        "views": 4088,
         "reach": 3334,
         "likes": 182,
         "comments": 1,
@@ -2530,7 +2523,7 @@
       "permalink": "https://www.instagram.com/reel/DgswNZWh-va/",
       "metrics": {
         "views": 227,
-        "reach": 176,
+        "reach": 177,
         "likes": 5,
         "comments": 1,
         "shares": 0,
@@ -2583,8 +2576,8 @@
       "media_id": "18133043725870063",
       "permalink": "https://www.instagram.com/reel/DgvoXzaC-1W/",
       "metrics": {
-        "views": 207,
-        "reach": 174,
+        "views": 210,
+        "reach": 176,
         "likes": 2,
         "comments": 1,
         "shares": 0,
@@ -2745,7 +2738,7 @@
       "thema": "Alltag",
       "hook": "Du schaffst dein Pensum nicht mehr. Der Koran kennt dafür eine Obergrenze.",
       "voice": "robert",
-      "stage": "script",
+      "stage": "queued",
       "fact_check": "offen",
       "sources": {
         "total": 1,
@@ -2761,11 +2754,11 @@
       ],
       "file": "scripts/064-obergrenze.json",
       "script_url": "https://raw.githubusercontent.com/ahmad-onenukta/wissen-islam-autopost/main/scripts/064-obergrenze.json",
-      "vo_at": null,
+      "vo_at": "2026-12-17T10:45:41.860Z",
       "archived": false,
       "blocks": 11,
       "dauer": null,
-      "publish_at": null,
+      "publish_at": "2026-12-18T12:00:00.000Z",
       "targets": [
         "instagram",
         "youtube"
@@ -2783,7 +2776,7 @@
       "thema": "Geld",
       "hook": "Dein Bruder will das Erbe aufteilen, wie er es für gerecht hält. Der Koran hat die Anteile längst festgelegt.",
       "voice": "robert",
-      "stage": "queued",
+      "stage": "live",
       "fact_check": "offen",
       "sources": {
         "total": 1,
@@ -2808,10 +2801,26 @@
         "instagram",
         "youtube"
       ],
-      "results": null,
-      "media_id": null,
-      "permalink": null,
-      "metrics": null,
+      "results": {
+        "instagram": {
+          "media_id": "18118807328273595",
+          "trial": false,
+          "cover": true
+        },
+        "youtube": {
+          "video_id": "vTlSlTuWMLk"
+        }
+      },
+      "media_id": "18118807328273595",
+      "permalink": "https://www.instagram.com/reel/DhDW1lptf0X/",
+      "metrics": {
+        "views": 859,
+        "reach": 675,
+        "likes": 6,
+        "comments": 1,
+        "shares": 1,
+        "saved": 9
+      },
       "order_rank": 999
     },
     {
@@ -2821,7 +2830,7 @@
       "thema": "Alltag",
       "hook": "Zwei aus deiner Familie reden seit Monaten nicht miteinander. Der Koran gibt dabei dir eine Aufgabe.",
       "voice": "robert",
-      "stage": "script",
+      "stage": "queued",
       "fact_check": "offen",
       "sources": {
         "total": 1,
@@ -2837,11 +2846,11 @@
       ],
       "file": "scripts/066-frieden-stiften.json",
       "script_url": "https://raw.githubusercontent.com/ahmad-onenukta/wissen-islam-autopost/main/scripts/066-frieden-stiften.json",
-      "vo_at": null,
+      "vo_at": "2026-12-17T10:51:00.813Z",
       "archived": false,
       "blocks": 12,
       "dauer": null,
-      "publish_at": null,
+      "publish_at": "2026-12-18T18:00:00.000Z",
       "targets": [
         "instagram",
         "youtube"
@@ -2932,11 +2941,11 @@
   "stats": {
     "account": {
       "username": "nurwissen_official",
-      "followers_count": 1447,
+      "followers_count": 1448,
       "follows_count": 0,
-      "media_count": 53,
+      "media_count": 54,
       "id": "28768435396155579",
-      "at": "2026-12-17T09:38:44.676Z"
+      "at": "2026-12-17T16:28:52.505Z"
     },
     "history": [
       {
@@ -3838,9 +3847,29 @@
         "at": "2026-12-17T09:38:44.676Z",
         "followers": 1447,
         "views_total": 37126
+      },
+      {
+        "at": "2026-12-17T16:28:52.505Z",
+        "followers": 1448,
+        "views_total": 35604
       }
     ],
     "reels": [
+      {
+        "id": "18118807328273595",
+        "permalink": "https://www.instagram.com/reel/DhDW1lptf0X/",
+        "posted": "2026-12-17T14:08:58+0000",
+        "caption": "Dein Bruder will das Erbe aufteilen, wie er es für gerecht h",
+        "views": 859,
+        "reach": 675,
+        "likes": 6,
+        "comments": 1,
+        "shares": 1,
+        "saved": 9,
+        "total_interactions": 17,
+        "ig_reels_avg_watch_time": 15143,
+        "ig_reels_video_view_total_time": 10221555
+      },
       {
         "id": "18132129269477845",
         "permalink": "https://www.instagram.com/reel/Dg0mLX8gP2w/",
@@ -3876,15 +3905,15 @@
         "permalink": "https://www.instagram.com/reel/DgvoXzaC-1W/",
         "posted": "2026-12-09T22:16:51+0000",
         "caption": "Du hast dir mal etwas geliehen. Und es nie zurückgegeben.\n\nA",
-        "views": 207,
-        "reach": 174,
+        "views": 210,
+        "reach": 176,
         "likes": 2,
         "comments": 1,
         "shares": 0,
         "saved": 0,
         "total_interactions": 3,
-        "ig_reels_avg_watch_time": 6250,
-        "ig_reels_video_view_total_time": 1081365
+        "ig_reels_avg_watch_time": 6191,
+        "ig_reels_video_view_total_time": 1083432
       },
       {
         "id": "18118885969844128",
@@ -3892,7 +3921,7 @@
         "posted": "2026-12-08T19:27:54+0000",
         "caption": "Du arbeitest im Schichtdienst. Und das Gebet fällt immer in ",
         "views": 227,
-        "reach": 176,
+        "reach": 177,
         "likes": 5,
         "comments": 1,
         "shares": 0,
@@ -4191,30 +4220,15 @@
         "permalink": "https://www.instagram.com/reel/Df1-RDGk9BN/",
         "posted": "2026-11-17T12:52:35+0000",
         "caption": "Es gibt einen Satz, den Muslime sagen, wenn jemand stirbt. A",
-        "views": 4086,
+        "views": 4088,
         "reach": 3334,
         "likes": 182,
         "comments": 1,
         "shares": 80,
         "saved": 54,
         "total_interactions": 329,
-        "ig_reels_avg_watch_time": 26154,
-        "ig_reels_video_view_total_time": 88480666
-      },
-      {
-        "id": "18428033140152991",
-        "permalink": "https://www.instagram.com/reel/Df0P9tlAtyY/",
-        "posted": "2026-11-16T20:48:53+0000",
-        "caption": "Er verliert sein Vermögen, seine Kinder, seine Gesundheit. U",
-        "views": 2386,
-        "reach": 2014,
-        "likes": 94,
-        "comments": 1,
-        "shares": 17,
-        "saved": 28,
-        "total_interactions": 145,
-        "ig_reels_avg_watch_time": 25451,
-        "ig_reels_video_view_total_time": 51869703
+        "ig_reels_avg_watch_time": 26143,
+        "ig_reels_video_view_total_time": 88495446
       }
     ]
   },
@@ -4223,7 +4237,7 @@
     "done": 0,
     "skip": 0
   },
-  "posted_total": 56,
+  "posted_total": 57,
   "channels": [
     {
       "platform": "instagram",
@@ -4231,9 +4245,9 @@
       "handle": "nurwissen_official",
       "geplant": true,
       "status": "laeuft",
-      "posts": 48,
+      "posts": 49,
       "fehler": 0,
-      "last_ok": "2026-12-11T20:33:20.873Z",
+      "last_ok": "2026-12-17T14:07:54.600Z",
       "last_error": null
     },
     {
@@ -4242,9 +4256,9 @@
       "handle": "NurWissen",
       "geplant": true,
       "status": "laeuft",
-      "posts": 43,
+      "posts": 44,
       "fehler": 5,
-      "last_ok": "2026-12-11T20:33:20.873Z",
+      "last_ok": "2026-12-17T14:07:54.600Z",
       "last_error": "YouTube-Token: {\"error\":\"invalid_grant\",\"error_description\":\"Token has been expired or revoked.\"}"
     },
     {
@@ -4271,8 +4285,8 @@
     }
   ],
   "credits": {
-    "at": "2026-12-16T23:29:29.842Z",
-    "rest": 164777,
+    "at": "2026-12-17T10:50:45.713Z",
+    "rest": 164076,
     "limit": 166597,
     "tier": "creator",
     "reicht_fuer": 82,
@@ -4280,26 +4294,14 @@
   },
   "health": {
     "min_runway": 3,
-    "last_post": "2026-12-11T20:33:20.873Z",
-    "last_post_hours": 133,
-    "last_engage": "2026-12-17T09:38:44.676Z",
+    "last_post": "2026-12-17T14:07:54.600Z",
+    "last_post_hours": 2,
+    "last_engage": "2026-12-17T16:28:52.505Z",
     "last_engage_hours": 0,
     "scripts_total": 62,
-    "videos_ready": 2,
-    "alerts": [
-      {
-        "level": "warn",
-        "brand": "nurwissen",
-        "text": "Vorrat nur 2 Tag(e) in der Queue (Soll 3). 0 gepruefte Scripts warten auf Produktion.",
-        "action": "produce"
-      },
-      {
-        "level": "error",
-        "text": "Letzter Post vor 133 h – Posting-Workflow pruefen.",
-        "action": "actions"
-      }
-    ],
-    "status": "error"
+    "videos_ready": 3,
+    "alerts": [],
+    "status": "ok"
   },
   "jobs": [
     {
