@@ -1304,14 +1304,28 @@
     "brand": "nurwissen",
     "file": "nurwissen-063-alltag.mp4",
     "publish_at": "2026-12-17T18:00:00.000Z",
-    "status": "ready",
+    "status": "posted",
     "targets": [
       "instagram",
       "youtube"
     ],
     "caption": "Dein Vater ruft an, wenn du keine Zeit hast. Der Koran verbietet schon den Tonfall.\n\nDer Vers verbietet nicht das Anschreien, sondern setzt die Grenze viel früher.\n\n„Sag nicht einmal ‚uff' zu ihnen und fahre sie nicht an.\" (17:23, andere Zählung 17:24)\n\n„Uff\" ist kein Fluch und keine Beleidigung. Es ist das genervte Geräusch, das einem rausrutscht.\n\nUnd der Vers nennt den Zeitpunkt: wenn sie alt werden, bei dir. Also genau dann, wenn es anstrengend wird — nicht, solange es leicht fällt. Direkt danach steht, was stattdessen kommen soll: ein ehrerbietiges Wort.\n\nDein Vater ruft an, wenn du keine Zeit hast. Wie klingt dein Hallo?\n\nHier gibt es jeden Abend einen Vers mit Quelle und Zählung — @nurwissen_official\n\nQuellen: Koran 17:23 (andere Zählung 17:24)\n\n#islam #koran #muslim #wissen #deutsch",
     "first_comment": "Uff ist kein Fluch — es ist das Seufzen, das rausrutscht. Wie klingt dein Hallo?",
-    "thumb_offset": 4500
+    "thumb_offset": 4500,
+    "results": {
+      "instagram": {
+        "media_id": "18104364158435751",
+        "trial": false,
+        "cover": true
+      },
+      "youtube": {
+        "video_id": "jNeGhENMddA"
+      }
+    },
+    "media_id": "18104364158435751",
+    "first_comment_id": "17994636807089880",
+    "youtube_id": "jNeGhENMddA",
+    "posted_at": "2026-12-17T18:00:10.556Z"
   },
   {
     "id": "064",
