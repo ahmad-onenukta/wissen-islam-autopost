@@ -904,46 +904,66 @@
       "at": "2026-12-17T16:28:52.505Z",
       "followers": 1448,
       "views_total": 35604
+    },
+    {
+      "at": "2026-12-17T20:44:38.620Z",
+      "followers": 1449,
+      "views_total": 32106
     }
   ],
   "account": {
     "username": "nurwissen_official",
-    "followers_count": 1448,
+    "followers_count": 1449,
     "follows_count": 0,
-    "media_count": 54,
+    "media_count": 55,
     "id": "28768435396155579",
-    "at": "2026-12-17T16:28:52.505Z"
+    "at": "2026-12-17T20:44:38.620Z"
   },
   "reels": [
+    {
+      "id": "18104364158435751",
+      "permalink": "https://www.instagram.com/reel/DhDxaldxXZm/",
+      "posted": "2026-12-17T18:01:03+0000",
+      "caption": "Dein Vater ruft an, wenn du keine Zeit hast. Der Koran verbi",
+      "views": 156,
+      "reach": 130,
+      "likes": 4,
+      "comments": 1,
+      "shares": 1,
+      "saved": 0,
+      "total_interactions": 6,
+      "ig_reels_avg_watch_time": 8245,
+      "ig_reels_video_view_total_time": 1055427
+    },
     {
       "id": "18118807328273595",
       "permalink": "https://www.instagram.com/reel/DhDW1lptf0X/",
       "posted": "2026-12-17T14:08:58+0000",
       "caption": "Dein Bruder will das Erbe aufteilen, wie er es für gerecht h",
-      "views": 859,
-      "reach": 675,
-      "likes": 6,
-      "comments": 1,
-      "shares": 1,
-      "saved": 9,
-      "total_interactions": 17,
-      "ig_reels_avg_watch_time": 15143,
-      "ig_reels_video_view_total_time": 10221555
+      "views": 1291,
+      "reach": 1044,
+      "likes": 9,
+      "comments": 2,
+      "shares": 4,
+      "saved": 13,
+      "total_interactions": 29,
+      "ig_reels_avg_watch_time": 15441,
+      "ig_reels_video_view_total_time": 16460490
     },
     {
       "id": "18132129269477845",
       "permalink": "https://www.instagram.com/reel/Dg0mLX8gP2w/",
       "posted": "2026-12-11T20:33:53+0000",
       "caption": "Du verdienst mehr als früher. Und es reicht trotzdem nicht.\n",
-      "views": 208,
-      "reach": 164,
+      "views": 209,
+      "reach": 165,
       "likes": 2,
       "comments": 1,
       "shares": 2,
       "saved": 0,
       "total_interactions": 5,
-      "ig_reels_avg_watch_time": 5292,
-      "ig_reels_video_view_total_time": 857425
+      "ig_reels_avg_watch_time": 5271,
+      "ig_reels_video_view_total_time": 859308
     },
     {
       "id": "18114011177349548",
@@ -1235,15 +1255,15 @@
       "permalink": "https://www.instagram.com/reel/Df5O2AmDwdF/",
       "posted": "2026-11-18T19:15:10+0000",
       "caption": "Der Prophet (saw) hat eine Regel gegeben, die aus genau zwei",
-      "views": 3668,
+      "views": 3669,
       "reach": 3173,
       "likes": 161,
       "comments": 2,
       "shares": 59,
       "saved": 49,
       "total_interactions": 282,
-      "ig_reels_avg_watch_time": 16253,
-      "ig_reels_video_view_total_time": 51798670
+      "ig_reels_avg_watch_time": 16248,
+      "ig_reels_video_view_total_time": 51801059
     },
     {
       "id": "18158649061503405",
@@ -1274,29 +1294,14 @@
       "total_interactions": 15,
       "ig_reels_avg_watch_time": 10374,
       "ig_reels_video_view_total_time": 2728575
-    },
-    {
-      "id": "18030154736696806",
-      "permalink": "https://www.instagram.com/reel/Df1-RDGk9BN/",
-      "posted": "2026-11-17T12:52:35+0000",
-      "caption": "Es gibt einen Satz, den Muslime sagen, wenn jemand stirbt. A",
-      "views": 4088,
-      "reach": 3334,
-      "likes": 182,
-      "comments": 1,
-      "shares": 80,
-      "saved": 54,
-      "total_interactions": 329,
-      "ig_reels_avg_watch_time": 26143,
-      "ig_reels_video_view_total_time": 88495446
     }
   ],
   "konto_tag": {
-    "reach": 972,
-    "profile_views": 6,
-    "accounts_engaged": 30,
-    "total_interactions": 35,
-    "at": "2026-12-17T16:28:52.505Z"
+    "reach": 1510,
+    "profile_views": 9,
+    "accounts_engaged": 49,
+    "total_interactions": 57,
+    "at": "2026-12-17T20:44:38.620Z"
   },
   "trichter": [
     {
@@ -1570,6 +1575,14 @@
       "profile_views": 6,
       "accounts_engaged": 30,
       "total_interactions": 35
+    },
+    {
+      "at": "2026-12-17T20:44:38.620Z",
+      "followers": 1449,
+      "reach": 1510,
+      "profile_views": 9,
+      "accounts_engaged": 49,
+      "total_interactions": 57
     }
   ]
 }
