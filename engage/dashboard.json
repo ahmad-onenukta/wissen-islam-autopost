@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T22:10:04.403Z",
+  "generated_at": "2026-12-17T02:46:17.417Z",
   "brands": [
     {
       "slug": "nurwissen",
@@ -22,18 +22,18 @@
       "voice": "robert",
       "followers": 1447,
       "counts": {
-        "script": 1,
+        "script": 5,
         "checked": 0,
         "voice": 0,
         "video": 0,
-        "queued": 0,
+        "queued": 2,
         "paused": 0,
         "live": 55,
         "archive": 0
       },
-      "runway_days": 0,
-      "next": null,
-      "views_total": 37113,
+      "runway_days": 2,
+      "next": "2026-12-17T12:00:00.000Z",
+      "views_total": 37122,
       "avg_views": 1485,
       "engagement_rate": 7.2
     }
@@ -1736,7 +1736,7 @@
       "media_id": "17908314675355394",
       "permalink": "https://www.instagram.com/reel/Df70aU_jcVH/",
       "metrics": {
-        "views": 2445,
+        "views": 2446,
         "reach": 1892,
         "likes": 59,
         "comments": 1,
@@ -2316,7 +2316,7 @@
       "media_id": "18136578505749655",
       "permalink": "https://www.instagram.com/reel/DgZGjXfBawm/",
       "metrics": {
-        "views": 8667,
+        "views": 8669,
         "reach": 7210,
         "likes": 285,
         "comments": 3,
@@ -2422,7 +2422,7 @@
       "media_id": "18098451578680177",
       "permalink": "https://www.instagram.com/reel/DgieBr-Rcsc/",
       "metrics": {
-        "views": 1727,
+        "views": 1731,
         "reach": 1448,
         "likes": 84,
         "comments": 2,
@@ -2475,8 +2475,8 @@
       "media_id": "18140282311637740",
       "permalink": "https://www.instagram.com/reel/Dgk_UQ_zluk/",
       "metrics": {
-        "views": 268,
-        "reach": 194,
+        "views": 269,
+        "reach": 195,
         "likes": 1,
         "comments": 1,
         "shares": 0,
@@ -2529,8 +2529,8 @@
       "media_id": "18118885969844128",
       "permalink": "https://www.instagram.com/reel/DgswNZWh-va/",
       "metrics": {
-        "views": 225,
-        "reach": 174,
+        "views": 226,
+        "reach": 175,
         "likes": 5,
         "comments": 1,
         "shares": 0,
@@ -2699,6 +2699,234 @@
         "saved": 0
       },
       "order_rank": 999
+    },
+    {
+      "brand": "nurwissen",
+      "id": "063",
+      "title": "Der Koran verbietet schon den Tonfall gegenüber den Eltern",
+      "thema": "Alltag",
+      "hook": "Dein Vater ruft an, wenn du keine Zeit hast. Der Koran verbietet schon den Tonfall.",
+      "voice": "robert",
+      "stage": "queued",
+      "fact_check": "offen",
+      "sources": {
+        "total": 1,
+        "verified": 0
+      },
+      "source_list": [
+        {
+          "claim": "",
+          "ref": "",
+          "url": "",
+          "verified": false
+        }
+      ],
+      "file": "scripts/063-eltern-tonfall.json",
+      "script_url": "https://raw.githubusercontent.com/ahmad-onenukta/wissen-islam-autopost/main/scripts/063-eltern-tonfall.json",
+      "vo_at": "2026-12-16T22:41:00.460Z",
+      "archived": false,
+      "blocks": 11,
+      "dauer": null,
+      "publish_at": "2026-12-17T18:00:00.000Z",
+      "targets": [
+        "instagram",
+        "youtube"
+      ],
+      "results": null,
+      "media_id": null,
+      "permalink": null,
+      "metrics": null,
+      "order_rank": 999
+    },
+    {
+      "brand": "nurwissen",
+      "id": "064",
+      "title": "Der Koran setzt eine Obergrenze für das, was dir zugemutet wird",
+      "thema": "Alltag",
+      "hook": "Du schaffst dein Pensum nicht mehr. Der Koran kennt dafür eine Obergrenze.",
+      "voice": "robert",
+      "stage": "script",
+      "fact_check": "offen",
+      "sources": {
+        "total": 1,
+        "verified": 0
+      },
+      "source_list": [
+        {
+          "claim": "",
+          "ref": "",
+          "url": "",
+          "verified": false
+        }
+      ],
+      "file": "scripts/064-obergrenze.json",
+      "script_url": "https://raw.githubusercontent.com/ahmad-onenukta/wissen-islam-autopost/main/scripts/064-obergrenze.json",
+      "vo_at": null,
+      "archived": false,
+      "blocks": 11,
+      "dauer": null,
+      "publish_at": null,
+      "targets": [
+        "instagram",
+        "youtube"
+      ],
+      "results": null,
+      "media_id": null,
+      "permalink": null,
+      "metrics": null,
+      "order_rank": 999
+    },
+    {
+      "brand": "nurwissen",
+      "id": "065",
+      "title": "Die Erbanteile stehen im Koran, nicht im Familienrat",
+      "thema": "Geld",
+      "hook": "Dein Bruder will das Erbe aufteilen, wie er es für gerecht hält. Der Koran hat die Anteile längst festgelegt.",
+      "voice": "robert",
+      "stage": "queued",
+      "fact_check": "offen",
+      "sources": {
+        "total": 1,
+        "verified": 0
+      },
+      "source_list": [
+        {
+          "claim": "",
+          "ref": "",
+          "url": "",
+          "verified": false
+        }
+      ],
+      "file": "scripts/065-erbe-anteile.json",
+      "script_url": "https://raw.githubusercontent.com/ahmad-onenukta/wissen-islam-autopost/main/scripts/065-erbe-anteile.json",
+      "vo_at": "2026-12-16T23:29:43.706Z",
+      "archived": false,
+      "blocks": 11,
+      "dauer": null,
+      "publish_at": "2026-12-17T12:00:00.000Z",
+      "targets": [
+        "instagram",
+        "youtube"
+      ],
+      "results": null,
+      "media_id": null,
+      "permalink": null,
+      "metrics": null,
+      "order_rank": 999
+    },
+    {
+      "brand": "nurwissen",
+      "id": "066",
+      "title": "Wenn zwei sich streiten, gibt der Koran dir eine Aufgabe",
+      "thema": "Alltag",
+      "hook": "Zwei aus deiner Familie reden seit Monaten nicht miteinander. Der Koran gibt dabei dir eine Aufgabe.",
+      "voice": "robert",
+      "stage": "script",
+      "fact_check": "offen",
+      "sources": {
+        "total": 1,
+        "verified": 0
+      },
+      "source_list": [
+        {
+          "claim": "",
+          "ref": "",
+          "url": "",
+          "verified": false
+        }
+      ],
+      "file": "scripts/066-frieden-stiften.json",
+      "script_url": "https://raw.githubusercontent.com/ahmad-onenukta/wissen-islam-autopost/main/scripts/066-frieden-stiften.json",
+      "vo_at": null,
+      "archived": false,
+      "blocks": 12,
+      "dauer": null,
+      "publish_at": null,
+      "targets": [
+        "instagram",
+        "youtube"
+      ],
+      "results": null,
+      "media_id": null,
+      "permalink": null,
+      "metrics": null,
+      "order_rank": 999
+    },
+    {
+      "brand": "nurwissen",
+      "id": "067",
+      "title": "Der Koran hat für Nachrede ein Bild, das hängen bleibt",
+      "thema": "Alltag",
+      "hook": "Über dich wird geredet, wenn du nicht dabei bist. Der Koran hat dafür ein Bild.",
+      "voice": "robert",
+      "stage": "script",
+      "fact_check": "offen",
+      "sources": {
+        "total": 1,
+        "verified": 0
+      },
+      "source_list": [
+        {
+          "claim": "",
+          "ref": "",
+          "url": "",
+          "verified": false
+        }
+      ],
+      "file": "scripts/067-nachrede.json",
+      "script_url": "https://raw.githubusercontent.com/ahmad-onenukta/wissen-islam-autopost/main/scripts/067-nachrede.json",
+      "vo_at": null,
+      "archived": false,
+      "blocks": 11,
+      "dauer": null,
+      "publish_at": null,
+      "targets": [
+        "instagram",
+        "youtube"
+      ],
+      "results": null,
+      "media_id": null,
+      "permalink": null,
+      "metrics": null,
+      "order_rank": 999
+    },
+    {
+      "brand": "nurwissen",
+      "id": "068",
+      "title": "Wer verleiht, verleiht laut diesem Vers nicht dem Freund",
+      "thema": "Geld",
+      "hook": "Jemand fragt dich, ob du ihm Geld leihst. Der Koran nennt das ein Darlehen an Gott.",
+      "voice": "robert",
+      "stage": "script",
+      "fact_check": "offen",
+      "sources": {
+        "total": 1,
+        "verified": 0
+      },
+      "source_list": [
+        {
+          "claim": "",
+          "ref": "",
+          "url": "",
+          "verified": false
+        }
+      ],
+      "file": "scripts/068-darlehen.json",
+      "script_url": "https://raw.githubusercontent.com/ahmad-onenukta/wissen-islam-autopost/main/scripts/068-darlehen.json",
+      "vo_at": null,
+      "archived": false,
+      "blocks": 11,
+      "dauer": null,
+      "publish_at": null,
+      "targets": [
+        "instagram",
+        "youtube"
+      ],
+      "results": null,
+      "media_id": null,
+      "permalink": null,
+      "metrics": null,
+      "order_rank": 999
     }
   ],
   "stats": {
@@ -2708,7 +2936,7 @@
       "follows_count": 0,
       "media_count": 53,
       "id": "28768435396155579",
-      "at": "2026-12-16T22:09:45.392Z"
+      "at": "2026-12-17T02:46:01.458Z"
     },
     "history": [
       {
@@ -3600,6 +3828,11 @@
         "at": "2026-12-16T22:09:45.392Z",
         "followers": 1447,
         "views_total": 37113
+      },
+      {
+        "at": "2026-12-17T02:46:01.458Z",
+        "followers": 1447,
+        "views_total": 37122
       }
     ],
     "reels": [
@@ -3653,45 +3886,45 @@
         "permalink": "https://www.instagram.com/reel/DgswNZWh-va/",
         "posted": "2026-12-08T19:27:54+0000",
         "caption": "Du arbeitest im Schichtdienst. Und das Gebet fällt immer in ",
-        "views": 225,
-        "reach": 174,
+        "views": 226,
+        "reach": 175,
         "likes": 5,
         "comments": 1,
         "shares": 0,
         "saved": 1,
         "total_interactions": 8,
-        "ig_reels_avg_watch_time": 7131,
-        "ig_reels_video_view_total_time": 1269476
+        "ig_reels_avg_watch_time": 7092,
+        "ig_reels_video_view_total_time": 1269512
       },
       {
         "id": "18140282311637740",
         "permalink": "https://www.instagram.com/reel/Dgk_UQ_zluk/",
         "posted": "2026-12-05T19:06:00+0000",
         "caption": "Du gibst Geld — und keiner sieht es. Genau das nennt der Kor",
-        "views": 268,
-        "reach": 194,
+        "views": 269,
+        "reach": 195,
         "likes": 1,
         "comments": 1,
         "shares": 0,
         "saved": 0,
         "total_interactions": 2,
-        "ig_reels_avg_watch_time": 6747,
-        "ig_reels_video_view_total_time": 1376557
+        "ig_reels_avg_watch_time": 6718,
+        "ig_reels_video_view_total_time": 1377304
       },
       {
         "id": "18098451578680177",
         "permalink": "https://www.instagram.com/reel/DgieBr-Rcsc/",
         "posted": "2026-12-04T19:36:22+0000",
         "caption": "Jemand macht dich wütend. Und du schluckst es runter.\n\nDer K",
-        "views": 1727,
+        "views": 1731,
         "reach": 1448,
         "likes": 84,
         "comments": 2,
         "shares": 19,
         "saved": 28,
         "total_interactions": 135,
-        "ig_reels_avg_watch_time": 10839,
-        "ig_reels_video_view_total_time": 16161434
+        "ig_reels_avg_watch_time": 10826,
+        "ig_reels_video_view_total_time": 16163955
       },
       {
         "id": "17991153725881277",
@@ -3713,15 +3946,15 @@
         "permalink": "https://www.instagram.com/reel/DgZGjXfBawm/",
         "posted": "2026-12-01T04:18:21+0000",
         "caption": "Du hast jemandem Geld geliehen. Und er zahlt nicht zurück.\n\n",
-        "views": 8667,
+        "views": 8669,
         "reach": 7210,
         "likes": 285,
         "comments": 3,
         "shares": 139,
         "saved": 108,
         "total_interactions": 549,
-        "ig_reels_avg_watch_time": 17319,
-        "ig_reels_video_view_total_time": 124302194
+        "ig_reels_avg_watch_time": 17315,
+        "ig_reels_video_view_total_time": 124304627
       },
       {
         "id": "18187161787437857",
@@ -3893,15 +4126,15 @@
         "permalink": "https://www.instagram.com/reel/Df70aU_jcVH/",
         "posted": "2026-11-19T19:22:07+0000",
         "caption": "Ob Musik erlaubt ist, entscheidet sich an einem einzigen Had",
-        "views": 2445,
+        "views": 2446,
         "reach": 1892,
         "likes": 59,
         "comments": 1,
         "shares": 15,
         "saved": 43,
         "total_interactions": 118,
-        "ig_reels_avg_watch_time": 40640,
-        "ig_reels_video_view_total_time": 80915021
+        "ig_reels_avg_watch_time": 40620,
+        "ig_reels_video_view_total_time": 80916612
       },
       {
         "id": "18106103903528793",
@@ -4033,8 +4266,8 @@
     }
   ],
   "credits": {
-    "at": "2026-12-08T16:17:00.281Z",
-    "rest": 165442,
+    "at": "2026-12-16T23:29:29.842Z",
+    "rest": 164777,
     "limit": 166597,
     "tier": "creator",
     "reicht_fuer": 82,
@@ -4043,21 +4276,21 @@
   "health": {
     "min_runway": 3,
     "last_post": "2026-12-11T20:33:20.873Z",
-    "last_post_hours": 122,
-    "last_engage": "2026-12-16T22:09:45.392Z",
+    "last_post_hours": 126,
+    "last_engage": "2026-12-17T02:46:01.458Z",
     "last_engage_hours": 0,
-    "scripts_total": 56,
-    "videos_ready": 0,
+    "scripts_total": 62,
+    "videos_ready": 2,
     "alerts": [
       {
-        "level": "error",
+        "level": "warn",
         "brand": "nurwissen",
-        "text": "Vorrat nur 0 Tag(e) in der Queue (Soll 3). 0 gepruefte Scripts warten auf Produktion.",
+        "text": "Vorrat nur 2 Tag(e) in der Queue (Soll 3). 0 gepruefte Scripts warten auf Produktion.",
         "action": "produce"
       },
       {
         "level": "error",
-        "text": "Letzter Post vor 122 h – Posting-Workflow pruefen.",
+        "text": "Letzter Post vor 126 h – Posting-Workflow pruefen.",
         "action": "actions"
       }
     ],

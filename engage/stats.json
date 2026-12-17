@@ -889,6 +889,11 @@
       "at": "2026-12-16T22:09:45.392Z",
       "followers": 1447,
       "views_total": 37113
+    },
+    {
+      "at": "2026-12-17T02:46:01.458Z",
+      "followers": 1447,
+      "views_total": 37122
     }
   ],
   "account": {
@@ -897,7 +902,7 @@
     "follows_count": 0,
     "media_count": 53,
     "id": "28768435396155579",
-    "at": "2026-12-16T22:09:45.392Z"
+    "at": "2026-12-17T02:46:01.458Z"
   },
   "reels": [
     {
@@ -950,45 +955,45 @@
       "permalink": "https://www.instagram.com/reel/DgswNZWh-va/",
       "posted": "2026-12-08T19:27:54+0000",
       "caption": "Du arbeitest im Schichtdienst. Und das Gebet fällt immer in ",
-      "views": 225,
-      "reach": 174,
+      "views": 226,
+      "reach": 175,
       "likes": 5,
       "comments": 1,
       "shares": 0,
       "saved": 1,
       "total_interactions": 8,
-      "ig_reels_avg_watch_time": 7131,
-      "ig_reels_video_view_total_time": 1269476
+      "ig_reels_avg_watch_time": 7092,
+      "ig_reels_video_view_total_time": 1269512
     },
     {
       "id": "18140282311637740",
       "permalink": "https://www.instagram.com/reel/Dgk_UQ_zluk/",
       "posted": "2026-12-05T19:06:00+0000",
       "caption": "Du gibst Geld — und keiner sieht es. Genau das nennt der Kor",
-      "views": 268,
-      "reach": 194,
+      "views": 269,
+      "reach": 195,
       "likes": 1,
       "comments": 1,
       "shares": 0,
       "saved": 0,
       "total_interactions": 2,
-      "ig_reels_avg_watch_time": 6747,
-      "ig_reels_video_view_total_time": 1376557
+      "ig_reels_avg_watch_time": 6718,
+      "ig_reels_video_view_total_time": 1377304
     },
     {
       "id": "18098451578680177",
       "permalink": "https://www.instagram.com/reel/DgieBr-Rcsc/",
       "posted": "2026-12-04T19:36:22+0000",
       "caption": "Jemand macht dich wütend. Und du schluckst es runter.\n\nDer K",
-      "views": 1727,
+      "views": 1731,
       "reach": 1448,
       "likes": 84,
       "comments": 2,
       "shares": 19,
       "saved": 28,
       "total_interactions": 135,
-      "ig_reels_avg_watch_time": 10839,
-      "ig_reels_video_view_total_time": 16161434
+      "ig_reels_avg_watch_time": 10826,
+      "ig_reels_video_view_total_time": 16163955
     },
     {
       "id": "17991153725881277",
@@ -1010,15 +1015,15 @@
       "permalink": "https://www.instagram.com/reel/DgZGjXfBawm/",
       "posted": "2026-12-01T04:18:21+0000",
       "caption": "Du hast jemandem Geld geliehen. Und er zahlt nicht zurück.\n\n",
-      "views": 8667,
+      "views": 8669,
       "reach": 7210,
       "likes": 285,
       "comments": 3,
       "shares": 139,
       "saved": 108,
       "total_interactions": 549,
-      "ig_reels_avg_watch_time": 17319,
-      "ig_reels_video_view_total_time": 124302194
+      "ig_reels_avg_watch_time": 17315,
+      "ig_reels_video_view_total_time": 124304627
     },
     {
       "id": "18187161787437857",
@@ -1190,15 +1195,15 @@
       "permalink": "https://www.instagram.com/reel/Df70aU_jcVH/",
       "posted": "2026-11-19T19:22:07+0000",
       "caption": "Ob Musik erlaubt ist, entscheidet sich an einem einzigen Had",
-      "views": 2445,
+      "views": 2446,
       "reach": 1892,
       "likes": 59,
       "comments": 1,
       "shares": 15,
       "saved": 43,
       "total_interactions": 118,
-      "ig_reels_avg_watch_time": 40640,
-      "ig_reels_video_view_total_time": 80915021
+      "ig_reels_avg_watch_time": 40620,
+      "ig_reels_video_view_total_time": 80916612
     },
     {
       "id": "18106103903528793",
@@ -1277,11 +1282,11 @@
     }
   ],
   "konto_tag": {
-    "reach": 498,
-    "profile_views": 8,
-    "accounts_engaged": 27,
-    "total_interactions": 33,
-    "at": "2026-12-16T22:09:45.392Z"
+    "reach": 561,
+    "profile_views": 9,
+    "accounts_engaged": 29,
+    "total_interactions": 36,
+    "at": "2026-12-17T02:46:01.458Z"
   },
   "trichter": [
     {
@@ -1531,6 +1536,14 @@
       "profile_views": 8,
       "accounts_engaged": 27,
       "total_interactions": 33
+    },
+    {
+      "at": "2026-12-17T02:46:01.458Z",
+      "followers": 1447,
+      "reach": 561,
+      "profile_views": 9,
+      "accounts_engaged": 29,
+      "total_interactions": 36
     }
   ]
 }
