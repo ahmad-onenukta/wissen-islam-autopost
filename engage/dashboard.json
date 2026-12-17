@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T02:46:17.417Z",
+  "generated_at": "2026-12-17T09:38:56.780Z",
   "brands": [
     {
       "slug": "nurwissen",
@@ -33,7 +33,7 @@
       },
       "runway_days": 2,
       "next": "2026-12-17T12:00:00.000Z",
-      "views_total": 37122,
+      "views_total": 37126,
       "avg_views": 1485,
       "engagement_rate": 7.2
     }
@@ -921,7 +921,7 @@
       "media_id": "18106103903528793",
       "permalink": "https://www.instagram.com/reel/Df5O2AmDwdF/",
       "metrics": {
-        "views": 3667,
+        "views": 3668,
         "reach": 3173,
         "likes": 161,
         "comments": 2,
@@ -1297,7 +1297,7 @@
       "media_id": "18030154736696806",
       "permalink": "https://www.instagram.com/reel/Df1-RDGk9BN/",
       "metrics": {
-        "views": 4085,
+        "views": 4086,
         "reach": 3334,
         "likes": 182,
         "comments": 1,
@@ -1736,7 +1736,7 @@
       "media_id": "17908314675355394",
       "permalink": "https://www.instagram.com/reel/Df70aU_jcVH/",
       "metrics": {
-        "views": 2446,
+        "views": 2447,
         "reach": 1892,
         "likes": 59,
         "comments": 1,
@@ -2529,8 +2529,8 @@
       "media_id": "18118885969844128",
       "permalink": "https://www.instagram.com/reel/DgswNZWh-va/",
       "metrics": {
-        "views": 226,
-        "reach": 175,
+        "views": 227,
+        "reach": 176,
         "likes": 5,
         "comments": 1,
         "shares": 0,
@@ -2936,7 +2936,7 @@
       "follows_count": 0,
       "media_count": 53,
       "id": "28768435396155579",
-      "at": "2026-12-17T02:46:01.458Z"
+      "at": "2026-12-17T09:38:44.676Z"
     },
     "history": [
       {
@@ -3833,6 +3833,11 @@
         "at": "2026-12-17T02:46:01.458Z",
         "followers": 1447,
         "views_total": 37122
+      },
+      {
+        "at": "2026-12-17T09:38:44.676Z",
+        "followers": 1447,
+        "views_total": 37126
       }
     ],
     "reels": [
@@ -3886,15 +3891,15 @@
         "permalink": "https://www.instagram.com/reel/DgswNZWh-va/",
         "posted": "2026-12-08T19:27:54+0000",
         "caption": "Du arbeitest im Schichtdienst. Und das Gebet fällt immer in ",
-        "views": 226,
-        "reach": 175,
+        "views": 227,
+        "reach": 176,
         "likes": 5,
         "comments": 1,
         "shares": 0,
         "saved": 1,
         "total_interactions": 8,
-        "ig_reels_avg_watch_time": 7092,
-        "ig_reels_video_view_total_time": 1269512
+        "ig_reels_avg_watch_time": 7064,
+        "ig_reels_video_view_total_time": 1271695
       },
       {
         "id": "18140282311637740",
@@ -4126,30 +4131,30 @@
         "permalink": "https://www.instagram.com/reel/Df70aU_jcVH/",
         "posted": "2026-11-19T19:22:07+0000",
         "caption": "Ob Musik erlaubt ist, entscheidet sich an einem einzigen Had",
-        "views": 2446,
+        "views": 2447,
         "reach": 1892,
         "likes": 59,
         "comments": 1,
         "shares": 15,
         "saved": 43,
         "total_interactions": 118,
-        "ig_reels_avg_watch_time": 40620,
-        "ig_reels_video_view_total_time": 80916612
+        "ig_reels_avg_watch_time": 40600,
+        "ig_reels_video_view_total_time": 80917280
       },
       {
         "id": "18106103903528793",
         "permalink": "https://www.instagram.com/reel/Df5O2AmDwdF/",
         "posted": "2026-11-18T19:15:10+0000",
         "caption": "Der Prophet (saw) hat eine Regel gegeben, die aus genau zwei",
-        "views": 3667,
+        "views": 3668,
         "reach": 3173,
         "likes": 161,
         "comments": 2,
         "shares": 59,
         "saved": 49,
         "total_interactions": 282,
-        "ig_reels_avg_watch_time": 16257,
-        "ig_reels_video_view_total_time": 51797777
+        "ig_reels_avg_watch_time": 16253,
+        "ig_reels_video_view_total_time": 51798670
       },
       {
         "id": "18158649061503405",
@@ -4186,15 +4191,15 @@
         "permalink": "https://www.instagram.com/reel/Df1-RDGk9BN/",
         "posted": "2026-11-17T12:52:35+0000",
         "caption": "Es gibt einen Satz, den Muslime sagen, wenn jemand stirbt. A",
-        "views": 4085,
+        "views": 4086,
         "reach": 3334,
         "likes": 182,
         "comments": 1,
         "shares": 80,
         "saved": 54,
         "total_interactions": 329,
-        "ig_reels_avg_watch_time": 26161,
-        "ig_reels_video_view_total_time": 88479718
+        "ig_reels_avg_watch_time": 26154,
+        "ig_reels_video_view_total_time": 88480666
       },
       {
         "id": "18428033140152991",
@@ -4276,8 +4281,8 @@
   "health": {
     "min_runway": 3,
     "last_post": "2026-12-11T20:33:20.873Z",
-    "last_post_hours": 126,
-    "last_engage": "2026-12-17T02:46:01.458Z",
+    "last_post_hours": 133,
+    "last_engage": "2026-12-17T09:38:44.676Z",
     "last_engage_hours": 0,
     "scripts_total": 62,
     "videos_ready": 2,
@@ -4290,7 +4295,7 @@
       },
       {
         "level": "error",
-        "text": "Letzter Post vor 126 h – Posting-Workflow pruefen.",
+        "text": "Letzter Post vor 133 h – Posting-Workflow pruefen.",
         "action": "actions"
       }
     ],
