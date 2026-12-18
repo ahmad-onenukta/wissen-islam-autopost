@@ -929,76 +929,96 @@
       "at": "2026-12-18T17:52:00.184Z",
       "followers": 1449,
       "views_total": 32047
+    },
+    {
+      "at": "2026-12-18T21:52:32.570Z",
+      "followers": 1453,
+      "views_total": 31587
     }
   ],
   "account": {
     "username": "nurwissen_official",
-    "followers_count": 1449,
+    "followers_count": 1453,
     "follows_count": 0,
-    "media_count": 56,
+    "media_count": 57,
     "id": "28768435396155579",
-    "at": "2026-12-18T17:52:00.184Z"
+    "at": "2026-12-18T21:52:32.570Z"
   },
   "reels": [
+    {
+      "id": "18110876663456885",
+      "permalink": "https://www.instagram.com/reel/DhGWNsZhTi3/",
+      "posted": "2026-12-18T18:01:06+0000",
+      "caption": "Zwei aus deiner Familie reden seit Monaten nicht miteinander",
+      "views": 1633,
+      "reach": 1398,
+      "likes": 44,
+      "comments": 2,
+      "shares": 42,
+      "saved": 27,
+      "total_interactions": 120,
+      "ig_reels_avg_watch_time": 11695,
+      "ig_reels_video_view_total_time": 16502432
+    },
     {
       "id": "18207403336397942",
       "permalink": "https://www.instagram.com/reel/DhF48Zzh-5Q/",
       "posted": "2026-12-18T13:45:09+0000",
       "caption": "Du schaffst dein Pensum nicht mehr. Der Koran kennt dafür ei",
-      "views": 164,
-      "reach": 138,
+      "views": 165,
+      "reach": 139,
       "likes": 0,
       "comments": 1,
       "shares": 1,
       "saved": 1,
       "total_interactions": 3,
-      "ig_reels_avg_watch_time": 5724,
-      "ig_reels_video_view_total_time": 784252
+      "ig_reels_avg_watch_time": 5683,
+      "ig_reels_video_view_total_time": 784386
     },
     {
       "id": "18104364158435751",
       "permalink": "https://www.instagram.com/reel/DhDxaldxXZm/",
       "posted": "2026-12-17T18:01:03+0000",
       "caption": "Dein Vater ruft an, wenn du keine Zeit hast. Der Koran verbi",
-      "views": 190,
+      "views": 191,
       "reach": 159,
       "likes": 4,
       "comments": 1,
       "shares": 1,
       "saved": 0,
       "total_interactions": 6,
-      "ig_reels_avg_watch_time": 7655,
-      "ig_reels_video_view_total_time": 1163676
+      "ig_reels_avg_watch_time": 7764,
+      "ig_reels_video_view_total_time": 1187937
     },
     {
       "id": "18118807328273595",
       "permalink": "https://www.instagram.com/reel/DhDW1lptf0X/",
       "posted": "2026-12-17T14:08:58+0000",
       "caption": "Dein Bruder will das Erbe aufteilen, wie er es für gerecht h",
-      "views": 1345,
-      "reach": 1074,
+      "views": 1347,
+      "reach": 1076,
       "likes": 10,
       "comments": 2,
       "shares": 4,
       "saved": 13,
       "total_interactions": 30,
-      "ig_reels_avg_watch_time": 15282,
-      "ig_reels_video_view_total_time": 16963688
+      "ig_reels_avg_watch_time": 15269,
+      "ig_reels_video_view_total_time": 16964682
     },
     {
       "id": "18132129269477845",
       "permalink": "https://www.instagram.com/reel/Dg0mLX8gP2w/",
       "posted": "2026-12-11T20:33:53+0000",
       "caption": "Du verdienst mehr als früher. Und es reicht trotzdem nicht.\n",
-      "views": 212,
-      "reach": 168,
+      "views": 213,
+      "reach": 169,
       "likes": 2,
       "comments": 1,
       "shares": 2,
       "saved": 0,
       "total_interactions": 5,
-      "ig_reels_avg_watch_time": 5189,
-      "ig_reels_video_view_total_time": 861471
+      "ig_reels_avg_watch_time": 5167,
+      "ig_reels_video_view_total_time": 862968
     },
     {
       "id": "18114011177349548",
@@ -1050,15 +1070,15 @@
       "permalink": "https://www.instagram.com/reel/Dgk_UQ_zluk/",
       "posted": "2026-12-05T19:06:00+0000",
       "caption": "Du gibst Geld — und keiner sieht es. Genau das nennt der Kor",
-      "views": 270,
+      "views": 271,
       "reach": 196,
       "likes": 1,
       "comments": 1,
       "shares": 0,
       "saved": 0,
       "total_interactions": 2,
-      "ig_reels_avg_watch_time": 6687,
-      "ig_reels_video_view_total_time": 1377577
+      "ig_reels_avg_watch_time": 6659,
+      "ig_reels_video_view_total_time": 1378421
     },
     {
       "id": "18098451578680177",
@@ -1155,15 +1175,15 @@
       "permalink": "https://www.instagram.com/reel/DgKsTyrsPjA/",
       "posted": "2026-11-25T13:59:37+0000",
       "caption": "Es gibt eine Sünde, die selbst der Märtyrer nicht loswird.\n\n",
-      "views": 1807,
+      "views": 1808,
       "reach": 1497,
       "likes": 56,
       "comments": 1,
       "shares": 18,
       "saved": 25,
       "total_interactions": 106,
-      "ig_reels_avg_watch_time": 15173,
-      "ig_reels_video_view_total_time": 23048633
+      "ig_reels_avg_watch_time": 15168,
+      "ig_reels_video_view_total_time": 23056222
     },
     {
       "id": "18083275460377601",
@@ -1299,29 +1319,14 @@
       "total_interactions": 282,
       "ig_reels_avg_watch_time": 16243,
       "ig_reels_video_view_total_time": 51801466
-    },
-    {
-      "id": "18158649061503405",
-      "permalink": "https://www.instagram.com/reel/Df4iQhsiN9p/",
-      "posted": "2026-11-18T12:45:33+0000",
-      "caption": "Jede Nacht geht ein Fenster auf — immer zur gleichen Zeit. U",
-      "views": 2100,
-      "reach": 1686,
-      "likes": 96,
-      "comments": 1,
-      "shares": 45,
-      "saved": 36,
-      "total_interactions": 186,
-      "ig_reels_avg_watch_time": 19722,
-      "ig_reels_video_view_total_time": 34296902
     }
   ],
   "konto_tag": {
-    "reach": 1641,
-    "profile_views": 11,
-    "accounts_engaged": 50,
-    "total_interactions": 59,
-    "at": "2026-12-18T17:52:00.184Z"
+    "reach": 2937,
+    "profile_views": 12,
+    "accounts_engaged": 124,
+    "total_interactions": 173,
+    "at": "2026-12-18T21:52:32.570Z"
   },
   "trichter": [
     {
@@ -1635,6 +1640,14 @@
       "profile_views": 11,
       "accounts_engaged": 50,
       "total_interactions": 59
+    },
+    {
+      "at": "2026-12-18T21:52:32.570Z",
+      "followers": 1453,
+      "reach": 2937,
+      "profile_views": 12,
+      "accounts_engaged": 124,
+      "total_interactions": 173
     }
   ]
 }
