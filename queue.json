@@ -1332,14 +1332,28 @@
     "brand": "nurwissen",
     "file": "nurwissen-064-alltag.mp4",
     "publish_at": "2026-12-18T12:00:00.000Z",
-    "status": "ready",
+    "status": "posted",
     "targets": [
       "instagram",
       "youtube"
     ],
     "caption": "Du schaffst dein Pensum nicht mehr. Der Koran kennt dafür eine Obergrenze.\n\nDer letzte Vers der längsten Sure beginnt mit einer Obergrenze.\n\n„Gott erlegt keiner Seele mehr auf, als sie zu tragen vermag.\" (2:286, andere Zählung 2:287)\n\nDas arabische Wort wusa meint, was einer wirklich fassen kann — nicht, was er sich vornimmt.\n\nUnd der Vers hört dort nicht auf: danach stehen drei Bitten, darunter „bürde uns nicht auf, wozu wir keine Kraft haben\". Die Bitte steht da, obwohl die Zusage schon gefallen ist.\n\nDu schaffst dein Pensum nicht mehr. Was davon hast du dir selbst aufgeladen?\n\nHier gibt es jeden Abend einen Vers mit Quelle und Zählung — @nurwissen_official\n\nQuellen: Koran 2:286 (andere Zählung 2:287)\n\n#islam #koran #muslim #wissen #deutsch",
     "first_comment": "Zugemutet wird, was geht — erbeten wird trotzdem Erleichterung. Was hast du dir selbst aufgeladen?",
-    "thumb_offset": 4500
+    "thumb_offset": 4500,
+    "results": {
+      "instagram": {
+        "media_id": "18207403336397942",
+        "trial": false,
+        "cover": true
+      },
+      "youtube": {
+        "video_id": "C_rzi4BYipQ"
+      }
+    },
+    "media_id": "18207403336397942",
+    "first_comment_id": "18459324166193406",
+    "youtube_id": "C_rzi4BYipQ",
+    "posted_at": "2026-12-18T13:44:24.960Z"
   },
   {
     "id": "066",
