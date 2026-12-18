@@ -924,46 +924,66 @@
       "at": "2026-12-18T12:31:45.448Z",
       "followers": 1449,
       "views_total": 32217
+    },
+    {
+      "at": "2026-12-18T17:52:00.184Z",
+      "followers": 1449,
+      "views_total": 32047
     }
   ],
   "account": {
     "username": "nurwissen_official",
     "followers_count": 1449,
     "follows_count": 0,
-    "media_count": 55,
+    "media_count": 56,
     "id": "28768435396155579",
-    "at": "2026-12-18T12:31:45.448Z"
+    "at": "2026-12-18T17:52:00.184Z"
   },
   "reels": [
+    {
+      "id": "18207403336397942",
+      "permalink": "https://www.instagram.com/reel/DhF48Zzh-5Q/",
+      "posted": "2026-12-18T13:45:09+0000",
+      "caption": "Du schaffst dein Pensum nicht mehr. Der Koran kennt dafür ei",
+      "views": 164,
+      "reach": 138,
+      "likes": 0,
+      "comments": 1,
+      "shares": 1,
+      "saved": 1,
+      "total_interactions": 3,
+      "ig_reels_avg_watch_time": 5724,
+      "ig_reels_video_view_total_time": 784252
+    },
     {
       "id": "18104364158435751",
       "permalink": "https://www.instagram.com/reel/DhDxaldxXZm/",
       "posted": "2026-12-17T18:01:03+0000",
       "caption": "Dein Vater ruft an, wenn du keine Zeit hast. Der Koran verbi",
-      "views": 186,
-      "reach": 154,
+      "views": 190,
+      "reach": 159,
       "likes": 4,
       "comments": 1,
       "shares": 1,
       "saved": 0,
       "total_interactions": 6,
-      "ig_reels_avg_watch_time": 7762,
-      "ig_reels_video_view_total_time": 1156623
+      "ig_reels_avg_watch_time": 7655,
+      "ig_reels_video_view_total_time": 1163676
     },
     {
       "id": "18118807328273595",
       "permalink": "https://www.instagram.com/reel/DhDW1lptf0X/",
       "posted": "2026-12-17T14:08:58+0000",
       "caption": "Dein Bruder will das Erbe aufteilen, wie er es für gerecht h",
-      "views": 1339,
-      "reach": 1073,
+      "views": 1345,
+      "reach": 1074,
       "likes": 10,
       "comments": 2,
       "shares": 4,
       "saved": 13,
       "total_interactions": 30,
-      "ig_reels_avg_watch_time": 15336,
-      "ig_reels_video_view_total_time": 16946699
+      "ig_reels_avg_watch_time": 15282,
+      "ig_reels_video_view_total_time": 16963688
     },
     {
       "id": "18132129269477845",
@@ -985,15 +1005,15 @@
       "permalink": "https://www.instagram.com/reel/Dgx5Fp1R3TU/",
       "posted": "2026-12-10T19:21:20+0000",
       "caption": "Du hast einen Vertrag mit Handschlag geschlossen. Der längst",
-      "views": 223,
-      "reach": 171,
+      "views": 224,
+      "reach": 173,
       "likes": 2,
       "comments": 1,
       "shares": 0,
       "saved": 0,
       "total_interactions": 3,
-      "ig_reels_avg_watch_time": 7363,
-      "ig_reels_video_view_total_time": 1303324
+      "ig_reels_avg_watch_time": 7296,
+      "ig_reels_video_view_total_time": 1306127
     },
     {
       "id": "18133043725870063",
@@ -1016,7 +1036,7 @@
       "posted": "2026-12-08T19:27:54+0000",
       "caption": "Du arbeitest im Schichtdienst. Und das Gebet fällt immer in ",
       "views": 229,
-      "reach": 179,
+      "reach": 180,
       "likes": 5,
       "comments": 1,
       "shares": 0,
@@ -1294,29 +1314,14 @@
       "total_interactions": 186,
       "ig_reels_avg_watch_time": 19722,
       "ig_reels_video_view_total_time": 34296902
-    },
-    {
-      "id": "17969988672230050",
-      "permalink": "https://www.instagram.com/reel/Df2stM2F4jw/",
-      "posted": "2026-11-17T19:38:30+0000",
-      "caption": "„Der Mensch ist auf der Religion seines engen Freundes — so ",
-      "views": 345,
-      "reach": 255,
-      "likes": 9,
-      "comments": 1,
-      "shares": 4,
-      "saved": 1,
-      "total_interactions": 15,
-      "ig_reels_avg_watch_time": 10374,
-      "ig_reels_video_view_total_time": 2728575
     }
   ],
   "konto_tag": {
-    "reach": 1497,
-    "profile_views": 8,
-    "accounts_engaged": 45,
-    "total_interactions": 53,
-    "at": "2026-12-18T12:31:45.448Z"
+    "reach": 1641,
+    "profile_views": 11,
+    "accounts_engaged": 50,
+    "total_interactions": 59,
+    "at": "2026-12-18T17:52:00.184Z"
   },
   "trichter": [
     {
@@ -1622,6 +1627,14 @@
       "profile_views": 8,
       "accounts_engaged": 45,
       "total_interactions": 53
+    },
+    {
+      "at": "2026-12-18T17:52:00.184Z",
+      "followers": 1449,
+      "reach": 1641,
+      "profile_views": 11,
+      "accounts_engaged": 50,
+      "total_interactions": 59
     }
   ]
 }
