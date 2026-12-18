@@ -909,6 +909,11 @@
       "at": "2026-12-17T20:44:38.620Z",
       "followers": 1449,
       "views_total": 32106
+    },
+    {
+      "at": "2026-12-18T00:27:10.259Z",
+      "followers": 1449,
+      "views_total": 32154
     }
   ],
   "account": {
@@ -917,7 +922,7 @@
     "follows_count": 0,
     "media_count": 55,
     "id": "28768435396155579",
-    "at": "2026-12-17T20:44:38.620Z"
+    "at": "2026-12-18T00:27:10.259Z"
   },
   "reels": [
     {
@@ -925,45 +930,45 @@
       "permalink": "https://www.instagram.com/reel/DhDxaldxXZm/",
       "posted": "2026-12-17T18:01:03+0000",
       "caption": "Dein Vater ruft an, wenn du keine Zeit hast. Der Koran verbi",
-      "views": 156,
-      "reach": 130,
+      "views": 173,
+      "reach": 143,
       "likes": 4,
       "comments": 1,
       "shares": 1,
       "saved": 0,
       "total_interactions": 6,
-      "ig_reels_avg_watch_time": 8245,
-      "ig_reels_video_view_total_time": 1055427
+      "ig_reels_avg_watch_time": 8050,
+      "ig_reels_video_view_total_time": 1135170
     },
     {
       "id": "18118807328273595",
       "permalink": "https://www.instagram.com/reel/DhDW1lptf0X/",
       "posted": "2026-12-17T14:08:58+0000",
       "caption": "Dein Bruder will das Erbe aufteilen, wie er es für gerecht h",
-      "views": 1291,
-      "reach": 1044,
-      "likes": 9,
+      "views": 1319,
+      "reach": 1058,
+      "likes": 10,
       "comments": 2,
       "shares": 4,
       "saved": 13,
-      "total_interactions": 29,
-      "ig_reels_avg_watch_time": 15441,
-      "ig_reels_video_view_total_time": 16460490
+      "total_interactions": 30,
+      "ig_reels_avg_watch_time": 15410,
+      "ig_reels_video_view_total_time": 16751692
     },
     {
       "id": "18132129269477845",
       "permalink": "https://www.instagram.com/reel/Dg0mLX8gP2w/",
       "posted": "2026-12-11T20:33:53+0000",
       "caption": "Du verdienst mehr als früher. Und es reicht trotzdem nicht.\n",
-      "views": 209,
-      "reach": 165,
+      "views": 210,
+      "reach": 166,
       "likes": 2,
       "comments": 1,
       "shares": 2,
       "saved": 0,
       "total_interactions": 5,
-      "ig_reels_avg_watch_time": 5271,
-      "ig_reels_video_view_total_time": 859308
+      "ig_reels_avg_watch_time": 5245,
+      "ig_reels_video_view_total_time": 860197
     },
     {
       "id": "18114011177349548",
@@ -1045,15 +1050,15 @@
       "permalink": "https://www.instagram.com/reel/DgcIIbTTlAn/",
       "posted": "2026-12-02T08:29:45+0000",
       "caption": "Dein Nachbar grüßt seit Jahren nicht zurück. Der Koran nennt",
-      "views": 1533,
+      "views": 1534,
       "reach": 1227,
       "likes": 36,
       "comments": 1,
       "shares": 2,
       "saved": 16,
       "total_interactions": 57,
-      "ig_reels_avg_watch_time": 16815,
-      "ig_reels_video_view_total_time": 20767162
+      "ig_reels_avg_watch_time": 16824,
+      "ig_reels_video_view_total_time": 20794680
     },
     {
       "id": "18136578505749655",
@@ -1225,15 +1230,15 @@
       "permalink": "https://www.instagram.com/reel/Df9qyn5jTrb/",
       "posted": "2026-11-20T12:36:09+0000",
       "caption": "Der erste Vorwurf gegen GTA VI ist der stärkste — und er wir",
-      "views": 2559,
-      "reach": 2030,
+      "views": 2560,
+      "reach": 2033,
       "likes": 75,
       "comments": 4,
       "shares": 14,
       "saved": 30,
       "total_interactions": 128,
-      "ig_reels_avg_watch_time": 22647,
-      "ig_reels_video_view_total_time": 47470192
+      "ig_reels_avg_watch_time": 22642,
+      "ig_reels_video_view_total_time": 47482047
     },
     {
       "id": "17908314675355394",
@@ -1297,11 +1302,11 @@
     }
   ],
   "konto_tag": {
-    "reach": 1510,
-    "profile_views": 9,
-    "accounts_engaged": 49,
-    "total_interactions": 57,
-    "at": "2026-12-17T20:44:38.620Z"
+    "reach": 1615,
+    "profile_views": 10,
+    "accounts_engaged": 52,
+    "total_interactions": 61,
+    "at": "2026-12-18T00:27:10.259Z"
   },
   "trichter": [
     {
@@ -1583,6 +1588,14 @@
       "profile_views": 9,
       "accounts_engaged": 49,
       "total_interactions": 57
+    },
+    {
+      "at": "2026-12-18T00:27:10.259Z",
+      "followers": 1449,
+      "reach": 1615,
+      "profile_views": 10,
+      "accounts_engaged": 52,
+      "total_interactions": 61
     }
   ]
 }
