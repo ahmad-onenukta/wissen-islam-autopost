@@ -1388,14 +1388,28 @@
     "brand": "nurwissen",
     "file": "nurwissen-067-alltag.mp4",
     "publish_at": "2026-12-19T12:00:00.000Z",
-    "status": "ready",
+    "status": "posted",
     "targets": [
       "instagram",
       "youtube"
     ],
     "caption": "Über dich wird geredet, wenn du nicht dabei bist. Der Koran hat dafür ein Bild.\n\nDer Koran verbietet Nachrede nicht als Paragraf, sondern mit einem Bild.\n\n„Möchte einer von euch das Fleisch seines toten Bruders essen? Ihr verabscheut es doch.\" (49:12, andere Zählung 49:13)\n\n„Tot\" steht dort mit Absicht: der Betroffene kann sich nicht wehren. Und der Vers wartet die Antwort nicht ab — er gibt sie gleich mit.\n\nDirekt davor steht: meidet den Argwohn, denn mancher Argwohn ist Sünde. Gemeint ist dabei das Wahre über jemanden; das Unwahre hat einen anderen Namen.\n\nÜber dich wird geredet, wenn du nicht dabei bist. In welcher Gruppe passiert das gerade dir?\n\nHier gibt es jeden Abend einen Vers mit Quelle und Zählung — @nurwissen_official\n\nQuellen: Koran 49:12 (andere Zählung 49:13)\n\n#islam #koran #muslim #wissen #deutsch",
     "first_comment": "Der Vers meint das Wahre über jemanden — das Unwahre hat einen anderen Namen. In welcher Gruppe passiert das gerade dir?",
-    "thumb_offset": 4500
+    "thumb_offset": 4500,
+    "results": {
+      "instagram": {
+        "media_id": "18124904873084798",
+        "trial": false,
+        "cover": true
+      },
+      "youtube": {
+        "video_id": "AVthyojZdA0"
+      }
+    },
+    "media_id": "18124904873084798",
+    "first_comment_id": "17949586473398811",
+    "youtube_id": "AVthyojZdA0",
+    "posted_at": "2026-12-19T13:04:08.177Z"
   },
   {
     "id": "068",
