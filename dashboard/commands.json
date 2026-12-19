@@ -20,5 +20,12 @@
     "at": "2026-11-30T08:50:00.000Z",
     "publish_at": "2026-11-30T18:00:00.000Z",
     "grund": "Slot heute 19:00 Berlin statt des abgelaufenen Termins"
+  },
+  {
+    "op": "delete",
+    "brand": "nurwissen",
+    "id": "077",
+    "at": "2026-12-19T15:20:00.000Z",
+    "grund": "aus der Fassung vor der Freigabe gerendert - wird aus dem freigegebenen Script neu produziert"
   }
 ]
