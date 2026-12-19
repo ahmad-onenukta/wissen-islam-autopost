@@ -27,5 +27,13 @@
     "id": "077",
     "at": "2026-12-19T15:20:00.000Z",
     "grund": "aus der Fassung vor der Freigabe gerendert - wird aus dem freigegebenen Script neu produziert"
+  },
+  {
+    "op": "move",
+    "brand": "nurwissen",
+    "id": "073",
+    "at": "2026-12-19T16:25:00.000Z",
+    "publish_at": "2026-12-20T18:00:00.000Z",
+    "grund": "fuellt den Slot, den der 077-Rueckbau frei macht"
   }
 ]
