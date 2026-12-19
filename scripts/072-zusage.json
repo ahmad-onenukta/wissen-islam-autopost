@@ -1,0 +1,83 @@
+{
+  "id": "072",
+  "thema": "Alltag",
+  "title": "Das Versprechen zählt im Koran als Schuld, über die gefragt wird",
+  "hook": "Jemand sagt dir etwas zu und hält es nicht. Der Koran zählt das als Schuld.",
+  "appeal": "Jemand sagt dir etwas zu und hält es nicht. Fragst du nach oder lässt du es laufen?",
+  "caption": "Jemand sagt dir etwas zu und hält es nicht. Der Koran zählt das als Schuld.\n\nDer Koran behandelt die Zusage wie einen Posten, der offen steht.\n\n„Und haltet die Zusage.\" (17:34, andere Zählung 17:35)\n\nDirekt danach steht der Grund: nach der Zusage wird gefragt. Gefragt wird damit nicht nur nach dem Bruch, sondern nach der Zusage selbst.\n\nDer Satz steht in einer Reihe von Geboten — zwischen dem Eigentum der Waisen und dem ehrlichen Maß beim Wiegen.\n\nJemand sagt dir etwas zu und hält es nicht. Fragst du nach oder lässt du es laufen?\n\nHier gibt es jeden Abend einen Vers mit Quelle und Zählung — @nurwissen_official\n\nQuellen: Koran 17:34 (andere Zählung 17:35)\n\n#islam #koran #muslim #wissen #deutsch",
+  "first_comment": "Gefragt wird nicht nur nach dem Bruch, sondern nach der Zusage selbst. Fragst du nach oder lässt du es laufen?",
+  "thumb_offset": 4500,
+  "vo_full": "Jemand sagt dir etwas zu und hält es nicht. Der Koran zählt das als Schuld. [pause] Nicht als Versehen. Als etwas, wonach gefragt wird. [pause] Drei Worte stehen da als Auftrag. Sure siebzehn, Vers vierunddreißig. [pause] Direkt danach steht der Grund. Nach der Zusage wird gefragt. [pause] Das Wort dafür meint mehr als ein Versprechen. Es meint auch den Vertrag. [pause] Gefragt wird also nicht nur nach dem Bruch. Sondern nach der Zusage selbst. [pause] Der Satz steht in einer Reihe von Geboten. Zwischen dem Eigentum der Waisen und dem ehrlichen Maß. [pause] Und dieselbe Sure nennt kurz davor die Eltern. Die Gebote stehen alle in einem Block. [pause] Eine Zusage ist damit kein Entgegenkommen. Sie ist ein eingegangener Posten. [pause] Jemand sagt dir etwas zu und hält es nicht. Fragst du nach oder lässt du es laufen?",
+  "sources": [
+    "Koran 17:34 (andere Zählung 17:35)"
+  ],
+  "blocks": [
+    {
+      "top": "Jemand sagt dir etwas zu und hält es *nicht*.",
+      "big": "Der Koran zählt das als *Schuld*.",
+      "visual": "none"
+    },
+    {
+      "top": "Nicht als *Versehen*.",
+      "big": "Als etwas, wonach gefragt *wird*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Drei Worte stehen da als *Auftrag*.",
+      "big": "Sure siebzehn, Vers *vierunddreißig*.",
+      "visual": "ayah",
+      "ar": "*وَأَوْفُوا۟ بِٱلْعَهْدِ*",
+      "de": "Und haltet die Zusage.",
+      "ref": "SURE 17 · VERS 34"
+    },
+    {
+      "top": "Direkt danach steht der *Grund*.",
+      "big": "Nach der Zusage wird *gefragt*.",
+      "visual": "slider"
+    },
+    {
+      "top": "Das Wort dafür meint mehr als ein *Versprechen*.",
+      "big": "Es meint auch den *Vertrag*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Gefragt wird also nicht nur nach dem *Bruch*.",
+      "big": "Sondern nach der Zusage *selbst*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Der Satz steht in einer Reihe von *Geboten*.",
+      "big": "Zwischen dem Eigentum der Waisen und dem ehrlichen *Maß*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Und dieselbe Sure nennt kurz davor die Eltern.",
+      "big": "Die Gebote stehen alle in einem *Block*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Eine Zusage ist damit kein *Entgegenkommen*.",
+      "big": "Sie ist ein eingegangener *Posten*.",
+      "visual": "slider"
+    },
+    {
+      "top": "Jemand sagt dir etwas zu und hält es nicht.",
+      "big": "Fragst du nach oder lässt du es *laufen*?",
+      "visual": "question"
+    },
+    {
+      "top": "",
+      "big": "",
+      "visual": "sources",
+      "sources": [
+        "Koran 17:34 (andere Zählung 17:35)"
+      ]
+    }
+  ],
+  "handle": "@nurwissen_official",
+  "theme": "dark",
+  "captions": false,
+  "variant": "A-essay-wordsync",
+  "align": "left",
+  "voice": "robert"
+}

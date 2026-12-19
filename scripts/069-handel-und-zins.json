@@ -1,0 +1,83 @@
+{
+  "id": "069",
+  "thema": "Geld",
+  "title": "Der Koran trennt Handel und Zins in einem halben Satz",
+  "hook": "Du willst ein Auto finanzieren. Der Koran trennt das in einem halben Satz.",
+  "appeal": "Du willst ein Auto finanzieren. Hat dir das mal jemand vorgerechnet?",
+  "caption": "Du willst ein Auto finanzieren. Der Koran trennt das in einem halben Satz.\n\nDer Vers steht als Antwort auf einen Einwand: das sei doch dasselbe.\n\n„Gott hat den Handel erlaubt und den Zins verboten.\" (2:275, andere Zählung 2:276)\n\nDer Unterschied steckt darin, was passiert: beim Handel wechselt eine Sache den Besitzer, beim Zins wächst nur eine Zahl.\n\nWichtig: Welcher konkrete Vertrag wie zu bewerten ist, sagt der Vers nicht. Das gehört zu den Rechtsgelehrten, nicht in ein Reel.\n\nDu willst ein Auto finanzieren. Hat dir das mal jemand vorgerechnet?\n\nHier gibt es jeden Abend einen Vers mit Quelle und Zählung — @nurwissen_official\n\nQuellen: Koran 2:275 (andere Zählung 2:276)\n\n#islam #koran #muslim #wissen #deutsch",
+  "first_comment": "Beim Handel wechselt eine Sache den Besitzer, beim Zins wächst nur die Zahl. Hat dir das mal jemand vorgerechnet?",
+  "thumb_offset": 4500,
+  "vo_full": "Du willst ein Auto finanzieren. Der Koran trennt das in einem halben Satz. [pause] Handel auf der einen Seite. Aufschlag auf Zeit auf der anderen. [pause] Zwei Verben, ein Gegensatz. Sure zwei, Vers zweihundertfünfundsiebzig. [pause] Der Vers steht als Antwort auf einen Einwand. Das sei doch dasselbe. [pause] Der Vers steht am Ende einer langen Reihe über Geld. Direkt vor dem Vers über den Aufschub. [pause] Beim Handel wechselt eine Sache den Besitzer. Beim Zins wächst nur die Zahl. [pause] Und er nennt den Handel zuerst. Erlaubt steht vor verboten. [pause] Darum zählt beim Autokauf nicht der Name. Sondern was genau teurer wird und warum. [pause] Welche Verträge hier wie zu bewerten sind, sagt der Vers nicht für jeden Fall. Das gehört zu den Rechtsgelehrten. [pause] Du willst ein Auto finanzieren. Hat dir das mal jemand vorgerechnet?",
+  "sources": [
+    "Koran 2:275 (andere Zählung 2:276)"
+  ],
+  "blocks": [
+    {
+      "top": "Du willst ein Auto finanzieren.",
+      "big": "Der Koran trennt das in einem halben *Satz*.",
+      "visual": "none"
+    },
+    {
+      "top": "Handel auf der einen *Seite*.",
+      "big": "Aufschlag auf Zeit auf der *anderen*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Zwei Verben, ein *Gegensatz*.",
+      "big": "Sure zwei, Vers *zweihundertfünfundsiebzig*.",
+      "visual": "ayah",
+      "ar": "*وَأَحَلَّ ٱللَّهُ ٱلْبَيْعَ وَحَرَّمَ ٱلرِّبَوٰا۟*",
+      "de": "Gott hat den Handel erlaubt und den Zins verboten.",
+      "ref": "SURE 2 · VERS 275"
+    },
+    {
+      "top": "Der Vers steht als Antwort auf einen *Einwand*.",
+      "big": "Das sei doch *dasselbe*.",
+      "visual": "slider"
+    },
+    {
+      "top": "Der Vers steht am Ende einer langen Reihe über Geld.",
+      "big": "Direkt vor dem Vers über den *Aufschub*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Beim Handel wechselt eine Sache den *Besitzer*.",
+      "big": "Beim Zins wächst nur die *Zahl*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Und er nennt den Handel zuerst.",
+      "big": "Erlaubt steht vor *verboten*.",
+      "visual": "slider"
+    },
+    {
+      "top": "Darum zählt beim Autokauf nicht der *Name*.",
+      "big": "Sondern was genau teurer wird und *warum*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Welche Verträge hier wie zu bewerten sind, sagt der Vers nicht für jeden *Fall*.",
+      "big": "Das gehört zu den *Rechtsgelehrten*.",
+      "visual": "slider"
+    },
+    {
+      "top": "Du willst ein Auto finanzieren.",
+      "big": "Hat dir das mal jemand *vorgerechnet*?",
+      "visual": "question"
+    },
+    {
+      "top": "",
+      "big": "",
+      "visual": "sources",
+      "sources": [
+        "Koran 2:275 (andere Zählung 2:276)"
+      ]
+    }
+  ],
+  "handle": "@nurwissen_official",
+  "theme": "dark",
+  "captions": false,
+  "variant": "A-essay-wordsync",
+  "align": "left",
+  "voice": "robert"
+}

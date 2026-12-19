@@ -1,0 +1,83 @@
+{
+  "id": "070",
+  "thema": "Alltag",
+  "title": "Eine Hilfe, an die man erinnert wird, verliert laut Koran ihren Wert",
+  "hook": "Jemand hat dir geholfen und erinnert dich seitdem daran. Der Koran stellt ein gutes Wort darüber.",
+  "appeal": "Jemand erinnert dich an seine Hilfe. Wie fühlt sich das beim zweiten Mal an?",
+  "caption": "Jemand hat dir geholfen und erinnert dich seitdem daran. Der Koran stellt ein gutes Wort darüber.\n\nDer Koran vergleicht zwei Dinge, die man nicht zusammen denkt.\n\n„Ein freundliches Wort und Verzeihen sind besser als eine Gabe, der Kränkung folgt.\" (2:263, andere Zählung 2:264)\n\nDas Wort für Kränkung meint auch den beiläufigen Hinweis: weißt du noch, damals, von mir.\n\nDer Vers danach sagt, warum: wer gibt und daran erinnert, gibt für die Augen der anderen. Die Gabe ist dann nicht halb so viel wert — sie ist weg. Und für den, dem geholfen wurde, heißt das: er schuldet keine lebenslange Verbeugung.\n\nJemand erinnert dich an seine Hilfe. Wie fühlt sich das beim zweiten Mal an?\n\nHier gibt es jeden Abend einen Vers mit Quelle und Zählung — @nurwissen_official\n\nQuellen: Koran 2:263 (andere Zählung 2:264)\n\n#islam #koran #muslim #wissen #deutsch",
+  "first_comment": "Der Empfänger schuldet keine lebenslange Verbeugung. Wie fühlt sich das beim zweiten Mal an?",
+  "thumb_offset": 4500,
+  "vo_full": "Jemand hat dir geholfen und erinnert dich seitdem daran. Der Koran stellt ein gutes Wort darüber. [pause] Nicht gleich daneben. Darüber. [pause] Der Vergleich steht in einem Satz. Sure zwei, Vers zweihundertdreiundsechzig. [pause] Das Wort für Kränkung meint auch den beiläufigen Hinweis. Weißt du noch, damals, von mir. [pause] Der Vers steht mitten in einer Reihe über das Geben. Zwischen zwei Bildern vom Saatkorn. [pause] Und der Vers nennt den Grund davor. Wer gibt und daran erinnert, gibt für die Augen. [pause] Die Gabe ist dann nicht halb so viel wert. Sie ist weg. [pause] Und Verzeihen steht im selben Satz wie das gute Wort. Beides kostet kein Geld. [pause] Für den Empfänger heißt das auch etwas. Er schuldet keine lebenslange Verbeugung. [pause] Jemand erinnert dich an seine Hilfe. Wie fühlt sich das beim zweiten Mal an?",
+  "sources": [
+    "Koran 2:263 (andere Zählung 2:264)"
+  ],
+  "blocks": [
+    {
+      "top": "Jemand hat dir geholfen und erinnert dich seitdem *daran*.",
+      "big": "Der Koran stellt ein gutes Wort *darüber*.",
+      "visual": "none"
+    },
+    {
+      "top": "Nicht gleich *daneben*.",
+      "big": "*Darüber*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Der Vergleich steht in einem *Satz*.",
+      "big": "Sure zwei, Vers *zweihundertdreiundsechzig*.",
+      "visual": "ayah",
+      "ar": "*قَوْلٌ مَّعْرُوفٌ وَمَغْفِرَةٌ* خَيْرٌ مِّن صَدَقَةٍ يَتْبَعُهَآ أَذًى",
+      "de": "Ein freundliches Wort und Verzeihen sind besser als eine Gabe, der Kränkung folgt.",
+      "ref": "SURE 2 · VERS 263"
+    },
+    {
+      "top": "Das Wort für Kränkung meint auch den beiläufigen *Hinweis*.",
+      "big": "Weißt du noch, damals, von *mir*.",
+      "visual": "slider"
+    },
+    {
+      "top": "Der Vers steht mitten in einer Reihe über das Geben.",
+      "big": "Zwischen zwei Bildern vom *Saatkorn*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Und der Vers nennt den Grund davor.",
+      "big": "Wer gibt und daran erinnert, gibt für die *Augen*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Die Gabe ist dann nicht halb so viel *wert*.",
+      "big": "Sie ist *weg*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Und Verzeihen steht im selben Satz wie das gute *Wort*.",
+      "big": "Beides kostet kein *Geld*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Für den Empfänger heißt das auch *etwas*.",
+      "big": "Er schuldet keine lebenslange *Verbeugung*.",
+      "visual": "slider"
+    },
+    {
+      "top": "Jemand erinnert dich an seine Hilfe.",
+      "big": "Wie fühlt sich das beim zweiten Mal *an*?",
+      "visual": "question"
+    },
+    {
+      "top": "",
+      "big": "",
+      "visual": "sources",
+      "sources": [
+        "Koran 2:263 (andere Zählung 2:264)"
+      ]
+    }
+  ],
+  "handle": "@nurwissen_official",
+  "theme": "dark",
+  "captions": false,
+  "variant": "A-essay-wordsync",
+  "align": "left",
+  "voice": "robert"
+}

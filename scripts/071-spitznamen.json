@@ -1,0 +1,83 @@
+{
+  "id": "071",
+  "thema": "Alltag",
+  "title": "Spitznamen verbietet der Koran im selben Atemzug wie Spott",
+  "hook": "In eurer Gruppe hat jeder einen Spitznamen. Der Koran verbietet genau das.",
+  "appeal": "In eurer Gruppe hat jeder einen Spitznamen. Wer findet seinen nicht lustig?",
+  "caption": "In eurer Gruppe hat jeder einen Spitznamen. Der Koran verbietet genau das.\n\nDer Vers nennt zwei Dinge in einem Atemzug: Spott und Spitznamen.\n\n„Und schmäht einander nicht und gebt einander keine Spottnamen.\" (49:11, andere Zählung 49:12)\n\n„Schmäht einander\" steht im Arabischen wörtlich als „schmäht euch selbst\" — die Gruppe ist als ein Körper gedacht. Wer den anderen trifft, trifft sich.\n\nDirekt davor steht der Grund, nicht zu spotten: vielleicht ist der Verspottete besser. Und der Vers endet hart: wer nicht aufhört, ist ein Übeltäter.\n\nIn eurer Gruppe hat jeder einen Spitznamen. Wer findet seinen nicht lustig?\n\nHier gibt es jeden Abend einen Vers mit Quelle und Zählung — @nurwissen_official\n\nQuellen: Koran 49:11 (andere Zählung 49:12)\n\n#islam #koran #muslim #wissen #deutsch",
+  "first_comment": "Schmäht einander steht wörtlich: schmäht euch selbst. Wer in eurer Gruppe findet seinen Spitznamen nicht lustig?",
+  "thumb_offset": 4500,
+  "vo_full": "In eurer Gruppe hat jeder einen Spitznamen. Der Koran verbietet genau das. [pause] Nicht nur die groben Namen. Auch die, über die alle lachen. [pause] Das Verb dafür steht nur an dieser einen Stelle. Sure neunundvierzig, Vers elf. [pause] Schmäht einander steht wörtlich. Schmäht euch selbst. [pause] Der Vers spricht zuerst die Männer an, dann die Frauen. Beide Male mit demselben Verbot. [pause] Weil die Gruppe als ein Körper gedacht ist. Wer den anderen trifft, trifft sich. [pause] Davor steht das Verbot zu spotten. Vielleicht ist der Verspottete besser. [pause] Und er nennt den Grund für das Verbot des Spotts. Man weiß nicht, wer vor Gott höher steht. [pause] Und der Vers endet mit einem harten Wort. Wer nicht aufhört, ist ein Übeltäter. [pause] In eurer Gruppe hat jeder einen Spitznamen. Wer findet seinen nicht lustig?",
+  "sources": [
+    "Koran 49:11 (andere Zählung 49:12)"
+  ],
+  "blocks": [
+    {
+      "top": "In eurer Gruppe hat jeder einen *Spitznamen*.",
+      "big": "Der Koran verbietet genau *das*.",
+      "visual": "none"
+    },
+    {
+      "top": "Nicht nur die groben *Namen*.",
+      "big": "Auch die, über die alle *lachen*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Das Verb dafür steht nur an dieser einen *Stelle*.",
+      "big": "Sure neunundvierzig, Vers *elf*.",
+      "visual": "ayah",
+      "ar": "*وَلَا تَلْمِزُوٓا۟ أَنفُسَكُمْ وَلَا تَنَابَزُوا۟ بِٱلْأَلْقَـٰبِ*",
+      "de": "Und schmäht einander nicht und gebt einander keine Spottnamen.",
+      "ref": "SURE 49 · VERS 11"
+    },
+    {
+      "top": "Schmäht einander steht *wörtlich*.",
+      "big": "Schmäht euch *selbst*.",
+      "visual": "slider"
+    },
+    {
+      "top": "Der Vers spricht zuerst die Männer an, dann die Frauen.",
+      "big": "Beide Male mit demselben *Verbot*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Weil die Gruppe als ein Körper gedacht *ist*.",
+      "big": "Wer den anderen trifft, trifft *sich*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Davor steht das Verbot zu *spotten*.",
+      "big": "Vielleicht ist der Verspottete *besser*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Und er nennt den Grund für das Verbot des Spotts.",
+      "big": "Man weiß nicht, wer vor Gott höher *steht*.",
+      "visual": "slider"
+    },
+    {
+      "top": "Und der Vers endet mit einem harten *Wort*.",
+      "big": "Wer nicht aufhört, ist ein *Übeltäter*.",
+      "visual": "slider"
+    },
+    {
+      "top": "In eurer Gruppe hat jeder einen Spitznamen.",
+      "big": "Wer findet seinen nicht *lustig*?",
+      "visual": "question"
+    },
+    {
+      "top": "",
+      "big": "",
+      "visual": "sources",
+      "sources": [
+        "Koran 49:11 (andere Zählung 49:12)"
+      ]
+    }
+  ],
+  "handle": "@nurwissen_official",
+  "theme": "dark",
+  "captions": false,
+  "variant": "A-essay-wordsync",
+  "align": "left",
+  "voice": "robert"
+}
