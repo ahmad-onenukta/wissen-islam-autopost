@@ -949,15 +949,20 @@
       "at": "2026-12-19T13:08:04.759Z",
       "followers": 1458,
       "views_total": 29751
+    },
+    {
+      "at": "2026-12-19T17:51:24.977Z",
+      "followers": 1462,
+      "views_total": 30574
     }
   ],
   "account": {
     "username": "nurwissen_official",
-    "followers_count": 1458,
+    "followers_count": 1462,
     "follows_count": 0,
     "media_count": 58,
     "id": "28768435396155579",
-    "at": "2026-12-19T13:08:04.759Z"
+    "at": "2026-12-19T17:51:24.977Z"
   },
   "reels": [
     {
@@ -965,45 +970,45 @@
       "permalink": "https://www.instagram.com/reel/DhIZIGpOanA/",
       "posted": "2026-12-19T13:04:50+0000",
       "caption": "Über dich wird geredet, wenn du nicht dabei bist. Der Koran ",
-      "views": 1,
-      "reach": 0,
-      "likes": 0,
+      "views": 201,
+      "reach": 155,
+      "likes": 3,
       "comments": 1,
-      "shares": 0,
-      "saved": 0,
-      "total_interactions": 1,
-      "ig_reels_avg_watch_time": 0,
-      "ig_reels_video_view_total_time": 0
+      "shares": 1,
+      "saved": 2,
+      "total_interactions": 7,
+      "ig_reels_avg_watch_time": 9860,
+      "ig_reels_video_view_total_time": 1518526
     },
     {
       "id": "18110876663456885",
       "permalink": "https://www.instagram.com/reel/DhGWNsZhTi3/",
       "posted": "2026-12-18T18:01:06+0000",
       "caption": "Zwei aus deiner Familie reden seit Monaten nicht miteinander",
-      "views": 3399,
-      "reach": 2917,
-      "likes": 93,
+      "views": 4009,
+      "reach": 3423,
+      "likes": 102,
       "comments": 2,
-      "shares": 79,
-      "saved": 59,
-      "total_interactions": 246,
-      "ig_reels_avg_watch_time": 13796,
-      "ig_reels_video_view_total_time": 40657918
+      "shares": 99,
+      "saved": 69,
+      "total_interactions": 287,
+      "ig_reels_avg_watch_time": 13668,
+      "ig_reels_video_view_total_time": 47402987
     },
     {
       "id": "18207403336397942",
       "permalink": "https://www.instagram.com/reel/DhF48Zzh-5Q/",
       "posted": "2026-12-18T13:45:09+0000",
       "caption": "Du schaffst dein Pensum nicht mehr. Der Koran kennt dafür ei",
-      "views": 180,
-      "reach": 150,
-      "likes": 0,
+      "views": 186,
+      "reach": 154,
+      "likes": 1,
       "comments": 1,
       "shares": 1,
       "saved": 1,
-      "total_interactions": 3,
-      "ig_reels_avg_watch_time": 5787,
-      "ig_reels_video_view_total_time": 862293
+      "total_interactions": 4,
+      "ig_reels_avg_watch_time": 6040,
+      "ig_reels_video_view_total_time": 924192
     },
     {
       "id": "18104364158435751",
@@ -1085,15 +1090,15 @@
       "permalink": "https://www.instagram.com/reel/DgswNZWh-va/",
       "posted": "2026-12-08T19:27:54+0000",
       "caption": "Du arbeitest im Schichtdienst. Und das Gebet fällt immer in ",
-      "views": 235,
-      "reach": 183,
+      "views": 237,
+      "reach": 184,
       "likes": 5,
       "comments": 1,
       "shares": 0,
       "saved": 1,
       "total_interactions": 8,
-      "ig_reels_avg_watch_time": 7867,
-      "ig_reels_video_view_total_time": 1455552
+      "ig_reels_avg_watch_time": 7844,
+      "ig_reels_video_view_total_time": 1459095
     },
     {
       "id": "18140282311637740",
@@ -1145,15 +1150,15 @@
       "permalink": "https://www.instagram.com/reel/DgZGjXfBawm/",
       "posted": "2026-12-01T04:18:21+0000",
       "caption": "Du hast jemandem Geld geliehen. Und er zahlt nicht zurück.\n\n",
-      "views": 8673,
+      "views": 8675,
       "reach": 7210,
       "likes": 285,
       "comments": 3,
       "shares": 139,
       "saved": 108,
       "total_interactions": 549,
-      "ig_reels_avg_watch_time": 17321,
-      "ig_reels_video_view_total_time": 124401484
+      "ig_reels_avg_watch_time": 17326,
+      "ig_reels_video_view_total_time": 124456016
     },
     {
       "id": "18187161787437857",
@@ -1175,15 +1180,15 @@
       "permalink": "https://www.instagram.com/reel/DgPzIR7hP3s/",
       "posted": "2026-11-27T13:35:26+0000",
       "caption": "Jemand grüßt dich. Ab diesem Moment schuldest du etwas zurüc",
-      "views": 1264,
+      "views": 1265,
       "reach": 1121,
       "likes": 49,
       "comments": 1,
       "shares": 5,
       "saved": 13,
       "total_interactions": 68,
-      "ig_reels_avg_watch_time": 11142,
-      "ig_reels_video_view_total_time": 12624073
+      "ig_reels_avg_watch_time": 11133,
+      "ig_reels_video_view_total_time": 12625161
     },
     {
       "id": "18115425956156516",
@@ -1220,15 +1225,15 @@
       "permalink": "https://www.instagram.com/reel/DgFj7hgldDR/",
       "posted": "2026-11-23T14:10:17+0000",
       "caption": "DEIN GELD — TEIL 2 VON 8\n\nEs gibt eine Zahl, an der die meis",
-      "views": 285,
-      "reach": 216,
+      "views": 286,
+      "reach": 217,
       "likes": 2,
       "comments": 1,
       "shares": 1,
       "saved": 2,
       "total_interactions": 6,
-      "ig_reels_avg_watch_time": 8163,
-      "ig_reels_video_view_total_time": 1836741
+      "ig_reels_avg_watch_time": 8267,
+      "ig_reels_video_view_total_time": 1868535
     },
     {
       "id": "18035413973681352",
@@ -1325,23 +1330,23 @@
       "permalink": "https://www.instagram.com/reel/Df70aU_jcVH/",
       "posted": "2026-11-19T19:22:07+0000",
       "caption": "Ob Musik erlaubt ist, entscheidet sich an einem einzigen Had",
-      "views": 2450,
+      "views": 2451,
       "reach": 1895,
       "likes": 59,
       "comments": 1,
       "shares": 15,
       "saved": 43,
       "total_interactions": 118,
-      "ig_reels_avg_watch_time": 40541,
-      "ig_reels_video_view_total_time": 80919993
+      "ig_reels_avg_watch_time": 40521,
+      "ig_reels_video_view_total_time": 80920723
     }
   ],
   "konto_tag": {
-    "reach": 3334,
-    "profile_views": 11,
-    "accounts_engaged": 193,
-    "total_interactions": 269,
-    "at": "2026-12-19T13:08:04.759Z"
+    "reach": 4039,
+    "profile_views": 19,
+    "accounts_engaged": 234,
+    "total_interactions": 325,
+    "at": "2026-12-19T17:51:24.977Z"
   },
   "trichter": [
     {
@@ -1687,6 +1692,14 @@
       "profile_views": 11,
       "accounts_engaged": 193,
       "total_interactions": 269
+    },
+    {
+      "at": "2026-12-19T17:51:24.977Z",
+      "followers": 1462,
+      "reach": 4039,
+      "profile_views": 19,
+      "accounts_engaged": 234,
+      "total_interactions": 325
     }
   ]
 }

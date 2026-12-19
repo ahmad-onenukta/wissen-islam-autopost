@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T13:08:21.487Z",
+  "generated_at": "2026-12-19T17:51:39.121Z",
   "brands": [
     {
       "slug": "nurwissen",
@@ -20,21 +20,21 @@
         "facebook": ""
       },
       "voice": "robert",
-      "followers": 1458,
+      "followers": 1462,
       "counts": {
         "script": 1,
         "checked": 0,
         "voice": 0,
         "video": 0,
-        "queued": 1,
+        "queued": 11,
         "paused": 0,
         "live": 60,
         "archive": 0
       },
-      "runway_days": 1,
+      "runway_days": 11,
       "next": "2026-12-19T18:00:00.000Z",
-      "views_total": 29751,
-      "avg_views": 1190,
+      "views_total": 30574,
+      "avg_views": 1223,
       "engagement_rate": 6.3
     }
   ],
@@ -83,7 +83,7 @@
       "media_id": "18117667283182445",
       "permalink": "https://www.instagram.com/reel/DgPzIR7hP3s/",
       "metrics": {
-        "views": 1264,
+        "views": 1265,
         "reach": 1121,
         "likes": 49,
         "comments": 1,
@@ -1701,7 +1701,7 @@
       "media_id": "17908314675355394",
       "permalink": "https://www.instagram.com/reel/Df70aU_jcVH/",
       "metrics": {
-        "views": 2450,
+        "views": 2451,
         "reach": 1895,
         "likes": 59,
         "comments": 1,
@@ -2071,8 +2071,8 @@
       "media_id": "18083275460377601",
       "permalink": "https://www.instagram.com/reel/DgFj7hgldDR/",
       "metrics": {
-        "views": 285,
-        "reach": 216,
+        "views": 286,
+        "reach": 217,
         "likes": 2,
         "comments": 1,
         "shares": 1,
@@ -2281,7 +2281,7 @@
       "media_id": "18136578505749655",
       "permalink": "https://www.instagram.com/reel/DgZGjXfBawm/",
       "metrics": {
-        "views": 8673,
+        "views": 8675,
         "reach": 7210,
         "likes": 285,
         "comments": 3,
@@ -2494,8 +2494,8 @@
       "media_id": "18118885969844128",
       "permalink": "https://www.instagram.com/reel/DgswNZWh-va/",
       "metrics": {
-        "views": 235,
-        "reach": 183,
+        "views": 237,
+        "reach": 184,
         "likes": 5,
         "comments": 1,
         "shares": 0,
@@ -2764,9 +2764,9 @@
       "media_id": "18207403336397942",
       "permalink": "https://www.instagram.com/reel/DhF48Zzh-5Q/",
       "metrics": {
-        "views": 180,
-        "reach": 150,
-        "likes": 0,
+        "views": 186,
+        "reach": 154,
+        "likes": 1,
         "comments": 1,
         "shares": 1,
         "saved": 1
@@ -2872,12 +2872,12 @@
       "media_id": "18110876663456885",
       "permalink": "https://www.instagram.com/reel/DhGWNsZhTi3/",
       "metrics": {
-        "views": 3399,
-        "reach": 2917,
-        "likes": 93,
+        "views": 4009,
+        "reach": 3423,
+        "likes": 102,
         "comments": 2,
-        "shares": 79,
-        "saved": 59
+        "shares": 99,
+        "saved": 69
       },
       "order_rank": 999
     },
@@ -2926,12 +2926,12 @@
       "media_id": "18124904873084798",
       "permalink": "https://www.instagram.com/reel/DhIZIGpOanA/",
       "metrics": {
-        "views": 1,
-        "reach": 0,
-        "likes": 0,
+        "views": 201,
+        "reach": 155,
+        "likes": 3,
         "comments": 1,
-        "shares": 0,
-        "saved": 0
+        "shares": 1,
+        "saved": 2
       },
       "order_rank": 999
     },
@@ -2972,16 +2972,396 @@
       "permalink": null,
       "metrics": null,
       "order_rank": 999
+    },
+    {
+      "brand": "nurwissen",
+      "id": "069",
+      "title": "Der Koran trennt Handel und Zins in einem halben Satz",
+      "thema": "Geld",
+      "hook": "Du willst ein Auto finanzieren. Der Koran trennt das in einem halben Satz.",
+      "voice": "robert",
+      "stage": "queued",
+      "fact_check": "offen",
+      "sources": {
+        "total": 1,
+        "verified": 0
+      },
+      "source_list": [
+        {
+          "claim": "",
+          "ref": "",
+          "url": "",
+          "verified": false
+        }
+      ],
+      "file": "scripts/069-handel-und-zins.json",
+      "script_url": "https://raw.githubusercontent.com/ahmad-onenukta/wissen-islam-autopost/main/scripts/069-handel-und-zins.json",
+      "vo_at": "2026-12-19T13:48:16.910Z",
+      "archived": false,
+      "blocks": 11,
+      "dauer": null,
+      "publish_at": "2026-12-20T12:00:00.000Z",
+      "targets": [
+        "instagram",
+        "youtube"
+      ],
+      "results": null,
+      "media_id": null,
+      "permalink": null,
+      "metrics": null,
+      "order_rank": 999
+    },
+    {
+      "brand": "nurwissen",
+      "id": "070",
+      "title": "Eine Hilfe, an die man erinnert wird, verliert laut Koran ihren Wert",
+      "thema": "Alltag",
+      "hook": "Jemand hat dir geholfen und erinnert dich seitdem daran. Der Koran stellt ein gutes Wort darüber.",
+      "voice": "robert",
+      "stage": "queued",
+      "fact_check": "offen",
+      "sources": {
+        "total": 1,
+        "verified": 0
+      },
+      "source_list": [
+        {
+          "claim": "",
+          "ref": "",
+          "url": "",
+          "verified": false
+        }
+      ],
+      "file": "scripts/070-gabe-und-vorwurf.json",
+      "script_url": "https://raw.githubusercontent.com/ahmad-onenukta/wissen-islam-autopost/main/scripts/070-gabe-und-vorwurf.json",
+      "vo_at": "2026-12-19T15:33:25.106Z",
+      "archived": false,
+      "blocks": 11,
+      "dauer": null,
+      "publish_at": "2026-12-22T12:00:00.000Z",
+      "targets": [
+        "instagram",
+        "youtube"
+      ],
+      "results": null,
+      "media_id": null,
+      "permalink": null,
+      "metrics": null,
+      "order_rank": 999
+    },
+    {
+      "brand": "nurwissen",
+      "id": "071",
+      "title": "Spitznamen verbietet der Koran im selben Atemzug wie Spott",
+      "thema": "Alltag",
+      "hook": "In eurer Gruppe hat jeder einen Spitznamen. Der Koran verbietet genau das.",
+      "voice": "robert",
+      "stage": "queued",
+      "fact_check": "offen",
+      "sources": {
+        "total": 1,
+        "verified": 0
+      },
+      "source_list": [
+        {
+          "claim": "",
+          "ref": "",
+          "url": "",
+          "verified": false
+        }
+      ],
+      "file": "scripts/071-spitznamen.json",
+      "script_url": "https://raw.githubusercontent.com/ahmad-onenukta/wissen-islam-autopost/main/scripts/071-spitznamen.json",
+      "vo_at": "2026-12-19T15:40:26.083Z",
+      "archived": false,
+      "blocks": 11,
+      "dauer": null,
+      "publish_at": "2026-12-22T18:00:00.000Z",
+      "targets": [
+        "instagram",
+        "youtube"
+      ],
+      "results": null,
+      "media_id": null,
+      "permalink": null,
+      "metrics": null,
+      "order_rank": 999
+    },
+    {
+      "brand": "nurwissen",
+      "id": "072",
+      "title": "Das Versprechen zählt im Koran als Schuld, über die gefragt wird",
+      "thema": "Alltag",
+      "hook": "Jemand sagt dir etwas zu und hält es nicht. Der Koran zählt das als Schuld.",
+      "voice": "robert",
+      "stage": "queued",
+      "fact_check": "offen",
+      "sources": {
+        "total": 1,
+        "verified": 0
+      },
+      "source_list": [
+        {
+          "claim": "",
+          "ref": "",
+          "url": "",
+          "verified": false
+        }
+      ],
+      "file": "scripts/072-zusage.json",
+      "script_url": "https://raw.githubusercontent.com/ahmad-onenukta/wissen-islam-autopost/main/scripts/072-zusage.json",
+      "vo_at": "2026-12-19T15:46:39.938Z",
+      "archived": false,
+      "blocks": 11,
+      "dauer": null,
+      "publish_at": "2026-12-23T12:00:00.000Z",
+      "targets": [
+        "instagram",
+        "youtube"
+      ],
+      "results": null,
+      "media_id": null,
+      "permalink": null,
+      "metrics": null,
+      "order_rank": 999
+    },
+    {
+      "brand": "nurwissen",
+      "id": "073",
+      "title": "Die Frage, was du Silvester machst, hat im Koran zwei mögliche Antworten",
+      "thema": "Silvester",
+      "hook": "Dein Kollege fragt, was du Silvester machst. Du suchst drei Sekunden nach einer Antwort.",
+      "voice": "robert",
+      "stage": "queued",
+      "fact_check": "offen",
+      "sources": {
+        "total": 1,
+        "verified": 0
+      },
+      "source_list": [
+        {
+          "claim": "",
+          "ref": "",
+          "url": "",
+          "verified": false
+        }
+      ],
+      "file": "scripts/073-silvester.json",
+      "script_url": "https://raw.githubusercontent.com/ahmad-onenukta/wissen-islam-autopost/main/scripts/073-silvester.json",
+      "vo_at": "2026-12-19T15:18:32.203Z",
+      "archived": false,
+      "blocks": 10,
+      "dauer": null,
+      "publish_at": "2026-12-21T12:00:00.000Z",
+      "targets": [
+        "instagram",
+        "youtube"
+      ],
+      "results": null,
+      "media_id": null,
+      "permalink": null,
+      "metrics": null,
+      "order_rank": 999
+    },
+    {
+      "brand": "nurwissen",
+      "id": "074",
+      "title": "Warum sich der Jahresrückblick so dünn anfühlt, obwohl viel passiert ist",
+      "thema": "Rückblick",
+      "hook": "Jemand fragt dich, wie dein Jahr war. Du zählst auf, und es fühlt sich dünn an.",
+      "voice": "robert",
+      "stage": "queued",
+      "fact_check": "offen",
+      "sources": {
+        "total": 1,
+        "verified": 0
+      },
+      "source_list": [
+        {
+          "claim": "",
+          "ref": "",
+          "url": "",
+          "verified": false
+        }
+      ],
+      "file": "scripts/074-rueckblick.json",
+      "script_url": "https://raw.githubusercontent.com/ahmad-onenukta/wissen-islam-autopost/main/scripts/074-rueckblick.json",
+      "vo_at": "2026-12-19T15:58:01.185Z",
+      "archived": false,
+      "blocks": 10,
+      "dauer": null,
+      "publish_at": "2026-12-24T12:00:00.000Z",
+      "targets": [
+        "instagram",
+        "youtube"
+      ],
+      "results": null,
+      "media_id": null,
+      "permalink": null,
+      "metrics": null,
+      "order_rank": 999
+    },
+    {
+      "brand": "nurwissen",
+      "id": "075",
+      "title": "Der Koran hat für Verschwendung kein mildes Wort — und der Vers davor erklärt, warum",
+      "thema": "Geld",
+      "hook": "In eurer Gruppe wird gerade für Böller gesammelt. In zehn Minuten ist das Geld verbrannt.",
+      "voice": "robert",
+      "stage": "queued",
+      "fact_check": "offen",
+      "sources": {
+        "total": 1,
+        "verified": 0
+      },
+      "source_list": [
+        {
+          "claim": "",
+          "ref": "",
+          "url": "",
+          "verified": false
+        }
+      ],
+      "file": "scripts/075-boeller.json",
+      "script_url": "https://raw.githubusercontent.com/ahmad-onenukta/wissen-islam-autopost/main/scripts/075-boeller.json",
+      "vo_at": "2026-12-19T15:52:25.207Z",
+      "archived": false,
+      "blocks": 10,
+      "dauer": null,
+      "publish_at": "2026-12-23T18:00:00.000Z",
+      "targets": [
+        "instagram",
+        "youtube"
+      ],
+      "results": null,
+      "media_id": null,
+      "permalink": null,
+      "metrics": null,
+      "order_rank": 999
+    },
+    {
+      "brand": "nurwissen",
+      "id": "076",
+      "title": "Warum die Liste jedes Jahr bis Februar hält — der Koran nennt einen anderen Grund",
+      "thema": "Vorsätze",
+      "hook": "Du schreibst dir die Liste jedes Jahr neu. Jedes Jahr hält sie bis Februar.",
+      "voice": "robert",
+      "stage": "queued",
+      "fact_check": "offen",
+      "sources": {
+        "total": 1,
+        "verified": 0
+      },
+      "source_list": [
+        {
+          "claim": "",
+          "ref": "",
+          "url": "",
+          "verified": false
+        }
+      ],
+      "file": "scripts/076-vorsaetze.json",
+      "script_url": "https://raw.githubusercontent.com/ahmad-onenukta/wissen-islam-autopost/main/scripts/076-vorsaetze.json",
+      "vo_at": "2026-12-19T16:03:05.246Z",
+      "archived": false,
+      "blocks": 10,
+      "dauer": null,
+      "publish_at": "2026-12-24T18:00:00.000Z",
+      "targets": [
+        "instagram",
+        "youtube"
+      ],
+      "results": null,
+      "media_id": null,
+      "permalink": null,
+      "metrics": null,
+      "order_rank": 999
+    },
+    {
+      "brand": "nurwissen",
+      "id": "077",
+      "title": "Im Wohnzimmer steht ein Tannenbaum und niemand sagt etwas",
+      "thema": "Diskussion",
+      "hook": "Du kommst rein, und im Wohnzimmer steht ein Tannenbaum. Niemand sagt etwas, aber alle haben eine Meinung.",
+      "voice": "robert",
+      "stage": "queued",
+      "fact_check": "offen",
+      "sources": {
+        "total": 1,
+        "verified": 0
+      },
+      "source_list": [
+        {
+          "claim": "",
+          "ref": "",
+          "url": "",
+          "verified": false
+        }
+      ],
+      "file": "scripts/077-tannenbaum.json",
+      "script_url": "https://raw.githubusercontent.com/ahmad-onenukta/wissen-islam-autopost/main/scripts/077-tannenbaum.json",
+      "vo_at": "2026-12-19T13:58:39.580Z",
+      "archived": false,
+      "blocks": 9,
+      "dauer": null,
+      "publish_at": "2026-12-20T18:00:00.000Z",
+      "targets": [
+        "instagram",
+        "youtube"
+      ],
+      "results": null,
+      "media_id": null,
+      "permalink": null,
+      "metrics": null,
+      "order_rank": 999
+    },
+    {
+      "brand": "nurwissen",
+      "id": "078",
+      "title": "Die Geburt von Jesus im Koran — und der Satz, den kaum jemand zitiert",
+      "thema": "Diskussion",
+      "hook": "Deine Kollegin fragt, ob ihr an Jesus glaubt. Seine Geburt steht im Koran in einer eigenen Sure.",
+      "voice": "robert",
+      "stage": "queued",
+      "fact_check": "offen",
+      "sources": {
+        "total": 1,
+        "verified": 0
+      },
+      "source_list": [
+        {
+          "claim": "",
+          "ref": "",
+          "url": "",
+          "verified": false
+        }
+      ],
+      "file": "scripts/078-maryam.json",
+      "script_url": "https://raw.githubusercontent.com/ahmad-onenukta/wissen-islam-autopost/main/scripts/078-maryam.json",
+      "vo_at": "2026-12-19T15:25:35.363Z",
+      "archived": false,
+      "blocks": 10,
+      "dauer": null,
+      "publish_at": "2026-12-21T18:00:00.000Z",
+      "targets": [
+        "instagram",
+        "youtube"
+      ],
+      "results": null,
+      "media_id": null,
+      "permalink": null,
+      "metrics": null,
+      "order_rank": 999
     }
   ],
   "stats": {
     "account": {
       "username": "nurwissen_official",
-      "followers_count": 1458,
+      "followers_count": 1462,
       "follows_count": 0,
       "media_count": 58,
       "id": "28768435396155579",
-      "at": "2026-12-19T13:08:04.759Z"
+      "at": "2026-12-19T17:51:24.977Z"
     },
     "history": [
       {
@@ -3933,6 +4313,11 @@
         "at": "2026-12-19T13:08:04.759Z",
         "followers": 1458,
         "views_total": 29751
+      },
+      {
+        "at": "2026-12-19T17:51:24.977Z",
+        "followers": 1462,
+        "views_total": 30574
       }
     ],
     "reels": [
@@ -3941,45 +4326,45 @@
         "permalink": "https://www.instagram.com/reel/DhIZIGpOanA/",
         "posted": "2026-12-19T13:04:50+0000",
         "caption": "Über dich wird geredet, wenn du nicht dabei bist. Der Koran ",
-        "views": 1,
-        "reach": 0,
-        "likes": 0,
+        "views": 201,
+        "reach": 155,
+        "likes": 3,
         "comments": 1,
-        "shares": 0,
-        "saved": 0,
-        "total_interactions": 1,
-        "ig_reels_avg_watch_time": 0,
-        "ig_reels_video_view_total_time": 0
+        "shares": 1,
+        "saved": 2,
+        "total_interactions": 7,
+        "ig_reels_avg_watch_time": 9860,
+        "ig_reels_video_view_total_time": 1518526
       },
       {
         "id": "18110876663456885",
         "permalink": "https://www.instagram.com/reel/DhGWNsZhTi3/",
         "posted": "2026-12-18T18:01:06+0000",
         "caption": "Zwei aus deiner Familie reden seit Monaten nicht miteinander",
-        "views": 3399,
-        "reach": 2917,
-        "likes": 93,
+        "views": 4009,
+        "reach": 3423,
+        "likes": 102,
         "comments": 2,
-        "shares": 79,
-        "saved": 59,
-        "total_interactions": 246,
-        "ig_reels_avg_watch_time": 13796,
-        "ig_reels_video_view_total_time": 40657918
+        "shares": 99,
+        "saved": 69,
+        "total_interactions": 287,
+        "ig_reels_avg_watch_time": 13668,
+        "ig_reels_video_view_total_time": 47402987
       },
       {
         "id": "18207403336397942",
         "permalink": "https://www.instagram.com/reel/DhF48Zzh-5Q/",
         "posted": "2026-12-18T13:45:09+0000",
         "caption": "Du schaffst dein Pensum nicht mehr. Der Koran kennt dafür ei",
-        "views": 180,
-        "reach": 150,
-        "likes": 0,
+        "views": 186,
+        "reach": 154,
+        "likes": 1,
         "comments": 1,
         "shares": 1,
         "saved": 1,
-        "total_interactions": 3,
-        "ig_reels_avg_watch_time": 5787,
-        "ig_reels_video_view_total_time": 862293
+        "total_interactions": 4,
+        "ig_reels_avg_watch_time": 6040,
+        "ig_reels_video_view_total_time": 924192
       },
       {
         "id": "18104364158435751",
@@ -4061,15 +4446,15 @@
         "permalink": "https://www.instagram.com/reel/DgswNZWh-va/",
         "posted": "2026-12-08T19:27:54+0000",
         "caption": "Du arbeitest im Schichtdienst. Und das Gebet fällt immer in ",
-        "views": 235,
-        "reach": 183,
+        "views": 237,
+        "reach": 184,
         "likes": 5,
         "comments": 1,
         "shares": 0,
         "saved": 1,
         "total_interactions": 8,
-        "ig_reels_avg_watch_time": 7867,
-        "ig_reels_video_view_total_time": 1455552
+        "ig_reels_avg_watch_time": 7844,
+        "ig_reels_video_view_total_time": 1459095
       },
       {
         "id": "18140282311637740",
@@ -4121,15 +4506,15 @@
         "permalink": "https://www.instagram.com/reel/DgZGjXfBawm/",
         "posted": "2026-12-01T04:18:21+0000",
         "caption": "Du hast jemandem Geld geliehen. Und er zahlt nicht zurück.\n\n",
-        "views": 8673,
+        "views": 8675,
         "reach": 7210,
         "likes": 285,
         "comments": 3,
         "shares": 139,
         "saved": 108,
         "total_interactions": 549,
-        "ig_reels_avg_watch_time": 17321,
-        "ig_reels_video_view_total_time": 124401484
+        "ig_reels_avg_watch_time": 17326,
+        "ig_reels_video_view_total_time": 124456016
       },
       {
         "id": "18187161787437857",
@@ -4151,15 +4536,15 @@
         "permalink": "https://www.instagram.com/reel/DgPzIR7hP3s/",
         "posted": "2026-11-27T13:35:26+0000",
         "caption": "Jemand grüßt dich. Ab diesem Moment schuldest du etwas zurüc",
-        "views": 1264,
+        "views": 1265,
         "reach": 1121,
         "likes": 49,
         "comments": 1,
         "shares": 5,
         "saved": 13,
         "total_interactions": 68,
-        "ig_reels_avg_watch_time": 11142,
-        "ig_reels_video_view_total_time": 12624073
+        "ig_reels_avg_watch_time": 11133,
+        "ig_reels_video_view_total_time": 12625161
       },
       {
         "id": "18115425956156516",
@@ -4196,15 +4581,15 @@
         "permalink": "https://www.instagram.com/reel/DgFj7hgldDR/",
         "posted": "2026-11-23T14:10:17+0000",
         "caption": "DEIN GELD — TEIL 2 VON 8\n\nEs gibt eine Zahl, an der die meis",
-        "views": 285,
-        "reach": 216,
+        "views": 286,
+        "reach": 217,
         "likes": 2,
         "comments": 1,
         "shares": 1,
         "saved": 2,
         "total_interactions": 6,
-        "ig_reels_avg_watch_time": 8163,
-        "ig_reels_video_view_total_time": 1836741
+        "ig_reels_avg_watch_time": 8267,
+        "ig_reels_video_view_total_time": 1868535
       },
       {
         "id": "18035413973681352",
@@ -4301,15 +4686,15 @@
         "permalink": "https://www.instagram.com/reel/Df70aU_jcVH/",
         "posted": "2026-11-19T19:22:07+0000",
         "caption": "Ob Musik erlaubt ist, entscheidet sich an einem einzigen Had",
-        "views": 2450,
+        "views": 2451,
         "reach": 1895,
         "likes": 59,
         "comments": 1,
         "shares": 15,
         "saved": 43,
         "total_interactions": 118,
-        "ig_reels_avg_watch_time": 40541,
-        "ig_reels_video_view_total_time": 80919993
+        "ig_reels_avg_watch_time": 40521,
+        "ig_reels_video_view_total_time": 80920723
       }
     ]
   },
@@ -4366,30 +4751,23 @@
     }
   ],
   "credits": {
-    "at": "2026-12-18T10:22:36.907Z",
-    "rest": 163226,
+    "at": "2026-12-19T16:02:53.036Z",
+    "rest": 157891,
     "limit": 166597,
     "tier": "creator",
-    "reicht_fuer": 81,
+    "reicht_fuer": 78,
     "erneuert_am": "2027-01-04T14:09:11.000Z"
   },
   "health": {
     "min_runway": 3,
     "last_post": "2026-12-19T13:04:08.177Z",
-    "last_post_hours": 0,
-    "last_engage": "2026-12-19T13:08:04.759Z",
+    "last_post_hours": 5,
+    "last_engage": "2026-12-19T17:51:24.977Z",
     "last_engage_hours": 0,
-    "scripts_total": 62,
-    "videos_ready": 1,
-    "alerts": [
-      {
-        "level": "error",
-        "brand": "nurwissen",
-        "text": "Vorrat nur 1 Tag(e) in der Queue (Soll 3). 0 gepruefte Scripts warten auf Produktion.",
-        "action": "produce"
-      }
-    ],
-    "status": "error"
+    "scripts_total": 72,
+    "videos_ready": 11,
+    "alerts": [],
+    "status": "ok"
   },
   "jobs": [
     {
