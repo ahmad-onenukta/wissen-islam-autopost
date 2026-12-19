@@ -1,0 +1,78 @@
+{
+  "id": "075",
+  "thema": "Geld",
+  "title": "Der Koran hat für Verschwendung kein mildes Wort — und der Vers davor erklärt, warum",
+  "hook": "In eurer Gruppe wird gerade für Böller gesammelt. In zehn Minuten ist das Geld verbrannt.",
+  "appeal": "In eurer Gruppe wird gerade gesammelt. Wem hättest du es gegeben?",
+  "caption": "In eurer Gruppe wird gerade für Böller gesammelt. In zehn Minuten ist das Geld verbrannt.\n\nDer Koran hat für Verschwendung kein mildes Wort. Nicht dumm, nicht unnötig, sondern eine Verwandtschaft:\n\n„Die Verschwender sind Brüder der Satane.\" (17:27, andere Zählung 17:28)\n\nBrüder, weil beide dasselbe tun: sie vernichten, was nützen könnte. Der härtere Teil steht im Vers davor — dort steht, wem das Geld gehört hätte: dem Verwandten, dem Bedürftigen, dem, der unterwegs festsitzt.\n\nDie Reihenfolge ist kein Zufall: erst der Empfänger, dann das Urteil.\n\nIn eurer Gruppe wird gerade gesammelt. Wem hättest du es gegeben?\n\nHier gibt es jeden Abend einen Vers mit Quelle und Zählung — @nurwissen_official\n\nQuellen: Koran 17:26-27 (andere Zählung 17:27-28)\n\n#islam #koran #muslim #wissen #deutsch",
+  "first_comment": "Die einen sagen, Freude kostet eben etwas. Die anderen sagen, Freude darf nichts vernichten. Wem hättest du das Geld gegeben?",
+  "thumb_offset": 4500,
+  "vo_full": "In eurer Gruppe wird gerade für Böller gesammelt. In zehn Minuten ist das Geld verbrannt. [pause] Der Koran hat dafür kein mildes Wort. Nicht dumm, nicht unnötig. [pause] Sondern eine Verwandtschaft. Sure siebzehn, Vers siebenundzwanzig. [pause] Brüder, weil beide dasselbe tun. Sie vernichten, was nützen könnte. [pause] Und der härtere Teil steht im Vers davor. Dort steht, wem das Geld gehört hätte. [pause] Dem Verwandten, dem Bedürftigen. Dem, der unterwegs festsitzt. [pause] Die Reihenfolge ist kein Zufall. Erst der Empfänger, dann das Urteil. [pause] Es geht also nicht um das Geräusch. Es geht um das, was dabei verbrennt. [pause] In eurer Gruppe wird gerade gesammelt. Wem hättest du es gegeben?",
+  "sources": [
+    "Koran 17:26-27 (andere Zählung 17:27-28)"
+  ],
+  "blocks": [
+    {
+      "top": "In eurer Gruppe wird gerade für Böller *gesammelt*.",
+      "big": "In zehn Minuten ist das Geld *verbrannt*.",
+      "visual": "none"
+    },
+    {
+      "top": "Der Koran hat dafür kein mildes *Wort*.",
+      "big": "Nicht dumm, nicht *unnötig*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Sondern eine *Verwandtschaft*.",
+      "big": "Sure siebzehn, Vers *siebenundzwanzig*.",
+      "visual": "ayah",
+      "ar": "*إِنَّ ٱلْمُبَذِّرِينَ كَانُوٓا۟ إِخْوَٰنَ ٱلشَّيَـٰطِينِ*",
+      "de": "Die Verschwender sind Brüder der Satane.",
+      "ref": "SURE 17 · VERS 27"
+    },
+    {
+      "top": "Brüder, weil beide dasselbe *tun*.",
+      "big": "Sie vernichten, was *nützen* könnte.",
+      "visual": "slider"
+    },
+    {
+      "top": "Und der härtere Teil steht im Vers *davor*.",
+      "big": "Dort steht, wem das Geld gehört *hätte*.",
+      "visual": "none"
+    },
+    {
+      "top": "Dem Verwandten, dem *Bedürftigen*.",
+      "big": "Dem, der unterwegs *festsitzt*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Die Reihenfolge ist kein *Zufall*.",
+      "big": "Erst der Empfänger, dann das *Urteil*.",
+      "visual": "slider"
+    },
+    {
+      "top": "Es geht also nicht um das *Geräusch*.",
+      "big": "Es geht um das, was dabei *verbrennt*.",
+      "visual": "compare"
+    },
+    {
+      "top": "In eurer Gruppe wird gerade gesammelt.",
+      "big": "Wem hättest du es *gegeben*?",
+      "visual": "question"
+    },
+    {
+      "top": "",
+      "big": "",
+      "visual": "sources",
+      "sources": [
+        "Koran 17:26-27 (andere Zählung 17:27-28)"
+      ]
+    }
+  ],
+  "handle": "@nurwissen_official",
+  "theme": "dark",
+  "captions": false,
+  "variant": "A-essay-wordsync",
+  "align": "left",
+  "voice": "robert"
+}

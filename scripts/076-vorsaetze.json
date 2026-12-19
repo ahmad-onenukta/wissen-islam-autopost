@@ -1,0 +1,78 @@
+{
+  "id": "076",
+  "thema": "Vorsätze",
+  "title": "Warum die Liste jedes Jahr bis Februar hält — der Koran nennt einen anderen Grund",
+  "hook": "Du schreibst dir die Liste jedes Jahr neu. Jedes Jahr hält sie bis Februar.",
+  "appeal": "Du schreibst dir die Liste jedes Jahr neu. Was stand letztes Jahr drauf?",
+  "caption": "Du schreibst dir die Liste jedes Jahr neu. Jedes Jahr hält sie bis Februar.\n\nDass die Liste jedes Jahr bis Februar hält, liegt nicht an der Disziplin, sondern an der Reihenfolge:\n\n„Gott ändert nicht den Zustand eines Volkes, bis sie ändern, was in ihnen ist.\" (13:11, andere Zählung 13:12)\n\nNicht, was sie machen — was in ihnen ist. Ein Vorsatz ändert das Verhalten, der Vers meint das Davor. Deshalb fangen Listen am falschen Ende an.\n\nUnd der Vers spricht von einem Volk, nicht von einem Einzelnen: die einen lesen darin fang bei dir an, die anderen fangt gemeinsam an.\n\nDu schreibst dir die Liste jedes Jahr neu. Was stand letztes Jahr drauf?\n\nHier gibt es jeden Abend einen Vers mit Quelle und Zählung — @nurwissen_official\n\nQuellen: Koran 13:11 (andere Zählung 13:12)\n\n#islam #koran #muslim #wissen #deutsch",
+  "first_comment": "Der Vers spricht von einem Volk, nicht von einem Einzelnen — fang bei dir an, oder fangt gemeinsam an? Was stand letztes Jahr auf deiner Liste?",
+  "thumb_offset": 4500,
+  "vo_full": "Du schreibst dir die Liste jedes Jahr neu. Jedes Jahr hält sie bis Februar. [pause] Es liegt nicht an der Disziplin. Es liegt an der Reihenfolge. [pause] Der Koran setzt woanders an. Sure dreizehn, Vers elf. [pause] Nicht, was sie machen. Was in ihnen ist. [pause] Und hier wird der Vers unbequem. Er verspricht keine Änderung von außen. [pause] Ein Vorsatz ändert das Verhalten. Der Vers meint das Davor. [pause] Deshalb halten Listen selten lange. Sie fangen am falschen Ende an. [pause] Und der Vers spricht von einem Volk. Nicht von einem Einzelnen. [pause] Du schreibst dir die Liste jedes Jahr neu. Was stand letztes Jahr drauf?",
+  "sources": [
+    "Koran 13:11 (andere Zählung 13:12)"
+  ],
+  "blocks": [
+    {
+      "top": "Du schreibst dir die Liste jedes Jahr *neu*.",
+      "big": "Jedes Jahr hält sie bis *Februar*.",
+      "visual": "none"
+    },
+    {
+      "top": "Es liegt nicht an der *Disziplin*.",
+      "big": "Es liegt an der *Reihenfolge*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Der Koran setzt *woanders* an.",
+      "big": "Sure dreizehn, Vers *elf*.",
+      "visual": "ayah",
+      "ar": "*إِنَّ ٱللَّهَ لَا يُغَيِّرُ مَا بِقَوْمٍ حَتَّىٰ يُغَيِّرُوا۟ مَا بِأَنفُسِهِمْ*",
+      "de": "Gott ändert nicht den Zustand eines Volkes, bis sie ändern, was in ihnen ist.",
+      "ref": "SURE 13 · VERS 11"
+    },
+    {
+      "top": "Nicht, was sie *machen*.",
+      "big": "Was in ihnen *ist*.",
+      "visual": "slider"
+    },
+    {
+      "top": "Und hier wird der Vers *unbequem*.",
+      "big": "Er verspricht keine Änderung von *außen*.",
+      "visual": "none"
+    },
+    {
+      "top": "Ein Vorsatz ändert das *Verhalten*.",
+      "big": "Der Vers meint das *Davor*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Deshalb halten Listen selten *lange*.",
+      "big": "Sie fangen am falschen Ende *an*.",
+      "visual": "slider"
+    },
+    {
+      "top": "Und der Vers spricht von einem *Volk*.",
+      "big": "Nicht von einem *Einzelnen*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Du schreibst dir die Liste jedes Jahr neu.",
+      "big": "Was stand letztes Jahr *drauf*?",
+      "visual": "question"
+    },
+    {
+      "top": "",
+      "big": "",
+      "visual": "sources",
+      "sources": [
+        "Koran 13:11 (andere Zählung 13:12)"
+      ]
+    }
+  ],
+  "handle": "@nurwissen_official",
+  "theme": "dark",
+  "captions": false,
+  "variant": "A-essay-wordsync",
+  "align": "left",
+  "voice": "robert"
+}

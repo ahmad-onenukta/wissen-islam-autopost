@@ -1,0 +1,78 @@
+{
+  "id": "074",
+  "thema": "Rückblick",
+  "title": "Warum sich der Jahresrückblick so dünn anfühlt, obwohl viel passiert ist",
+  "hook": "Jemand fragt dich, wie dein Jahr war. Du zählst auf, und es fühlt sich dünn an.",
+  "appeal": "Jemand fragt dich, wie dein Jahr war. Was hast du dieses Jahr weggegeben?",
+  "caption": "Jemand fragt dich, wie dein Jahr war. Du zählst auf, und es fühlt sich dünn an.\n\nWir zählen am Jahresende fast immer dasselbe: Zahlen, Wohnung, Titel, Fotos. Der Koran zählt anders:\n\n„Und jede Seele schaue, was sie für morgen vorausgeschickt hat.\" (59:18, andere Zählung 59:19)\n\nVorausgeschickt heißt: schon abgegeben, nicht mehr in deiner Hand. Damit kippt die ganze Liste — das meiste liegt noch bei uns, es ist Besitz, nicht Bilanz. Vorausgeschickt ist nur, was jemand anders jetzt hat.\n\nDie einen lesen darin nur Spenden, die anderen jede Stunde für einen Menschen.\n\nJemand fragt dich, wie dein Jahr war. Was hast du dieses Jahr weggegeben?\n\nHier gibt es jeden Abend einen Vers mit Quelle und Zählung — @nurwissen_official\n\nQuellen: Koran 59:18 (andere Zählung 59:19)\n\n#islam #koran #muslim #wissen #deutsch",
+  "first_comment": "Die einen lesen vorausgeschickt als Spende, die anderen als jede Stunde für einen Menschen. Was hast du dieses Jahr weggegeben?",
+  "thumb_offset": 4500,
+  "vo_full": "Jemand fragt dich, wie dein Jahr war. Du zählst auf, und es fühlt sich dünn an. [pause] Wir zählen fast immer dasselbe. Zahlen, Wohnung, Titel, Fotos. [pause] Der Koran zählt anders. Sure neunundfünfzig, Vers achtzehn. [pause] Vorausgeschickt heißt: schon abgegeben. Nicht mehr in deiner Hand. [pause] Und damit kippt die ganze Liste. Fast nichts darauf ist vorausgeschickt. [pause] Das meiste liegt noch bei uns. Es ist Besitz, nicht Bilanz. [pause] Vorausgeschickt ist nur, was weg ist. Was jemand anders jetzt hat. [pause] Deshalb steht im selben Vers eine Mahnung. Achtet auf Gott. [pause] Jemand fragt dich, wie dein Jahr war. Was hast du dieses Jahr weggegeben?",
+  "sources": [
+    "Koran 59:18 (andere Zählung 59:19)"
+  ],
+  "blocks": [
+    {
+      "top": "Jemand fragt dich, wie dein Jahr *war*.",
+      "big": "Du zählst auf, und es fühlt sich dünn *an*.",
+      "visual": "none"
+    },
+    {
+      "top": "Wir zählen fast immer *dasselbe*.",
+      "big": "Zahlen, Wohnung, Titel, *Fotos*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Der Koran zählt *anders*.",
+      "big": "Sure neunundfünfzig, Vers *achtzehn*.",
+      "visual": "ayah",
+      "ar": "*وَلْتَنظُرْ نَفْسٌ مَّا قَدَّمَتْ لِغَدٍ*",
+      "de": "Und jede Seele schaue, was sie für morgen vorausgeschickt hat.",
+      "ref": "SURE 59 · VERS 18"
+    },
+    {
+      "top": "Vorausgeschickt heißt: schon *abgegeben*.",
+      "big": "Nicht mehr in deiner *Hand*.",
+      "visual": "slider"
+    },
+    {
+      "top": "Und damit kippt die ganze *Liste*.",
+      "big": "Fast nichts darauf ist *vorausgeschickt*.",
+      "visual": "none"
+    },
+    {
+      "top": "Das meiste liegt noch *bei uns*.",
+      "big": "Es ist Besitz, nicht *Bilanz*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Vorausgeschickt ist nur, was *weg* ist.",
+      "big": "Was jemand anders jetzt *hat*.",
+      "visual": "slider"
+    },
+    {
+      "top": "Deshalb steht im selben Vers eine *Mahnung*.",
+      "big": "Achtet auf *Gott*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Jemand fragt dich, wie dein Jahr war.",
+      "big": "Was hast du dieses Jahr *weggegeben*?",
+      "visual": "question"
+    },
+    {
+      "top": "",
+      "big": "",
+      "visual": "sources",
+      "sources": [
+        "Koran 59:18 (andere Zählung 59:19)"
+      ]
+    }
+  ],
+  "handle": "@nurwissen_official",
+  "theme": "dark",
+  "captions": false,
+  "variant": "A-essay-wordsync",
+  "align": "left",
+  "voice": "robert"
+}

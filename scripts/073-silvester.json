@@ -1,0 +1,78 @@
+{
+  "id": "073",
+  "thema": "Silvester",
+  "title": "Die Frage, was du Silvester machst, hat im Koran zwei mögliche Antworten",
+  "hook": "Dein Kollege fragt, was du Silvester machst. Du suchst drei Sekunden nach einer Antwort.",
+  "appeal": "Dein Kollege fragt, was du Silvester machst. Was hast du letztes Jahr gesagt?",
+  "caption": "Dein Kollege fragt, was du Silvester machst. Du suchst drei Sekunden nach einer Antwort.\n\nSagst du ab, klingt es nach Hochmut. Sagst du zu, klingt es nach Beliebigkeit. Zwischen beidem liegt ein Vers:\n\n„Und wenn sie am Sinnlosen vorbeigehen, gehen sie würdevoll vorbei.\" (25:72, andere Zählung 25:73)\n\nDas Wort heißt nicht fliehen, es heißt würdevoll. Der Vers beschreibt gar keine Grenze, sondern einen Gang: man geht vorbei, man flieht nicht. Kein Vortrag, keine Belehrung, keine Szene am Buffet.\n\nDaraus werden zwei Lesarten: hingehen und still bleiben — oder gar nicht erst hingehen.\n\nDein Kollege fragt, was du Silvester machst. Was hast du letztes Jahr gesagt?\n\nHier gibt es jeden Abend einen Vers mit Quelle und Zählung — @nurwissen_official\n\nQuellen: Koran 25:72 (andere Zählung 25:73)\n\n#islam #koran #muslim #wissen #deutsch",
+  "first_comment": "Die einen lesen darin: hingehen und still bleiben. Die anderen: gar nicht erst hingehen. Was hast du letztes Jahr gesagt?",
+  "thumb_offset": 4500,
+  "vo_full": "Dein Kollege fragt, was du Silvester machst. Du suchst drei Sekunden nach einer Antwort. [pause] Sagst du ab, klingt es nach Hochmut. Sagst du zu, klingt es nach Beliebigkeit. [pause] Zwischen beidem liegt ein Vers. Sure fünfundzwanzig, Vers zweiundsiebzig. [pause] Das Wort heißt nicht fliehen. Es heißt würdevoll. [pause] Und jetzt dreht der Vers die Frage um. Er beschreibt gar keine Grenze. [pause] Er beschreibt einen Gang. Man geht vorbei, man flieht nicht. [pause] Kein Vortrag, keine Belehrung. Keine Szene am Buffet. [pause] Der Satz davor sagt, was sie stattdessen tun. Sie bezeugen nichts Falsches. [pause] Dein Kollege fragt, was du Silvester machst. Was hast du letztes Jahr gesagt?",
+  "sources": [
+    "Koran 25:72 (andere Zählung 25:73)"
+  ],
+  "blocks": [
+    {
+      "top": "Dein Kollege fragt, was du Silvester *machst*.",
+      "big": "Du suchst drei Sekunden nach einer *Antwort*.",
+      "visual": "none"
+    },
+    {
+      "top": "Sagst du ab, klingt es nach *Hochmut*.",
+      "big": "Sagst du zu, klingt es nach *Beliebigkeit*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Zwischen beidem liegt ein *Vers*.",
+      "big": "Sure fünfundzwanzig, Vers *zweiundsiebzig*.",
+      "visual": "ayah",
+      "ar": "*وَإِذَا مَرُّوا۟ بِٱللَّغْوِ مَرُّوا۟ كِرَامًا*",
+      "de": "Und wenn sie am Sinnlosen vorbeigehen, gehen sie würdevoll vorbei.",
+      "ref": "SURE 25 · VERS 72"
+    },
+    {
+      "top": "Das Wort heißt nicht *fliehen*.",
+      "big": "Es heißt *würdevoll*.",
+      "visual": "slider"
+    },
+    {
+      "top": "Und jetzt dreht der Vers die Frage *um*.",
+      "big": "Er beschreibt gar keine *Grenze*.",
+      "visual": "none"
+    },
+    {
+      "top": "Er beschreibt einen *Gang*.",
+      "big": "Man geht vorbei, man flieht *nicht*.",
+      "visual": "slider"
+    },
+    {
+      "top": "Kein Vortrag, keine *Belehrung*.",
+      "big": "Keine Szene am *Buffet*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Der Satz davor sagt, was sie stattdessen *tun*.",
+      "big": "Sie bezeugen nichts *Falsches*.",
+      "visual": "slider"
+    },
+    {
+      "top": "Dein Kollege fragt, was du Silvester machst.",
+      "big": "Was hast du letztes Jahr *gesagt*?",
+      "visual": "question"
+    },
+    {
+      "top": "",
+      "big": "",
+      "visual": "sources",
+      "sources": [
+        "Koran 25:72 (andere Zählung 25:73)"
+      ]
+    }
+  ],
+  "handle": "@nurwissen_official",
+  "theme": "dark",
+  "captions": false,
+  "variant": "A-essay-wordsync",
+  "align": "left",
+  "voice": "robert"
+}
