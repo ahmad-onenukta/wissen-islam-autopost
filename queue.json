@@ -1416,14 +1416,28 @@
     "brand": "nurwissen",
     "file": "nurwissen-068-geld.mp4",
     "publish_at": "2026-12-19T18:00:00.000Z",
-    "status": "ready",
+    "status": "posted",
     "targets": [
       "instagram",
       "youtube"
     ],
     "caption": "Jemand fragt dich, ob du ihm Geld leihst. Der Koran nennt das ein Darlehen an Gott.\n\nDer Vers dreht die Richtung um: verliehen wird nicht an den, der fragt.\n\n„Wer ist es, der Gott ein schönes Darlehen gibt?\" (2:245, andere Zählung 2:246)\n\n„Darlehen\" heißt, dass es zurückkommt — eine Spende ist es nicht. Und „schön\" heißt zweierlei: ohne Aufschlag und ohne Vorwurf.\n\nDer Schuldner bleibt dabei in der Pflicht. Der Vers nimmt ihm nichts ab; er ändert nur, wen der Verleiher vor sich sieht.\n\nJemand fragt dich, ob du ihm Geld leihst. Was entscheidet bei dir das Ja?\n\nHier gibt es jeden Abend einen Vers mit Quelle und Zählung — @nurwissen_official\n\nQuellen: Koran 2:245 (andere Zählung 2:246)\n\n#islam #koran #muslim #wissen #deutsch",
     "first_comment": "Darlehen heißt, es kommt zurück — eine Spende ist es nicht. Was entscheidet bei dir das Ja?",
-    "thumb_offset": 4500
+    "thumb_offset": 4500,
+    "results": {
+      "instagram": {
+        "media_id": "17982932526157243",
+        "trial": false,
+        "cover": true
+      },
+      "youtube": {
+        "video_id": "Bd2Wk5etN4o"
+      }
+    },
+    "media_id": "17982932526157243",
+    "first_comment_id": "18227282296345290",
+    "youtube_id": "Bd2Wk5etN4o",
+    "posted_at": "2026-12-19T18:00:07.559Z"
   },
   {
     "id": "069",
@@ -1437,20 +1451,6 @@
     ],
     "caption": "Du willst ein Auto finanzieren. Der Koran trennt das in einem halben Satz.\n\nDer Vers steht als Antwort auf einen Einwand: das sei doch dasselbe.\n\n„Gott hat den Handel erlaubt und den Zins verboten.\" (2:275, andere Zählung 2:276)\n\nDer Unterschied steckt darin, was passiert: beim Handel wechselt eine Sache den Besitzer, beim Zins wächst nur eine Zahl.\n\nWichtig: Welcher konkrete Vertrag wie zu bewerten ist, sagt der Vers nicht. Das gehört zu den Rechtsgelehrten, nicht in ein Reel.\n\nDu willst ein Auto finanzieren. Hat dir das mal jemand vorgerechnet?\n\nHier gibt es jeden Abend einen Vers mit Quelle und Zählung — @nurwissen_official\n\nQuellen: Koran 2:275 (andere Zählung 2:276)\n\n#islam #koran #muslim #wissen #deutsch",
     "first_comment": "Beim Handel wechselt eine Sache den Besitzer, beim Zins wächst nur die Zahl. Hat dir das mal jemand vorgerechnet?",
-    "thumb_offset": 4500
-  },
-  {
-    "id": "077",
-    "brand": "nurwissen",
-    "file": "nurwissen-077-diskussion.mp4",
-    "publish_at": "2026-12-20T18:00:00.000Z",
-    "status": "ready",
-    "targets": [
-      "instagram",
-      "youtube"
-    ],
-    "caption": "Dein Cousin hat einen Tannenbaum im Wohnzimmer. In der Familie reden seitdem alle aneinander vorbei.\n\nDie Frage bricht in vielen Familien jedes Jahr neu auf — und meistens reden beide Seiten über Verschiedenes.\n\nDer Koran entscheidet diesen Streit nicht, er zieht eine andere Linie:\n\n„Euch euer Glaube und mir mein Glaube.\" (109:6, andere Zählung 109:7)\n\nDer Vers trennt, ohne zu beschimpfen. Deshalb geht es unter Gelehrten auch nicht um Höflichkeit, sondern um Teilnahme: die einen trennen den Brauch von seiner Bedeutung, die anderen sagen, der Brauch trägt die Bedeutung mit.\n\nWas bei dir zuhause gilt, entscheidet kein Reel. Dafür sind Rechtsgelehrte da.\n\nDein Cousin hat einen Tannenbaum im Wohnzimmer. Worüber streitet ihr dabei wirklich?\n\nHier gibt es jeden Abend einen Vers mit Quelle und Zählung — @nurwissen_official\n\nQuellen: Koran 109:6 (andere Zählung 109:7)\n\n#islam #koran #muslim #wissen #deutsch",
-    "first_comment": "Die Gelehrten streiten nicht über Höflichkeit, sondern über Teilnahme. Worüber streitet ihr in der Familie wirklich?",
     "thumb_offset": 4500
   },
   {
