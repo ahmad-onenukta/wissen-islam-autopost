@@ -964,15 +964,20 @@
       "at": "2026-12-19T23:59:11.562Z",
       "followers": 1462,
       "views_total": 27384
+    },
+    {
+      "at": "2026-12-20T04:48:15.919Z",
+      "followers": 1463,
+      "views_total": 27439
     }
   ],
   "account": {
     "username": "nurwissen_official",
-    "followers_count": 1462,
+    "followers_count": 1463,
     "follows_count": 0,
     "media_count": 60,
     "id": "28768435396155579",
-    "at": "2026-12-19T23:59:11.562Z"
+    "at": "2026-12-20T04:48:15.919Z"
   },
   "reels": [
     {
@@ -980,75 +985,75 @@
       "permalink": "https://www.instagram.com/reel/DhI7SOqPH1D/",
       "posted": "2026-12-19T18:03:09+0000",
       "caption": "Jemand fragt dich, ob du ihm Geld leihst. Der Koran nennt da",
-      "views": 165,
-      "reach": 136,
+      "views": 173,
+      "reach": 138,
       "likes": 1,
       "comments": 1,
       "shares": 0,
       "saved": 1,
       "total_interactions": 3,
-      "ig_reels_avg_watch_time": 7466,
-      "ig_reels_video_view_total_time": 1000546
+      "ig_reels_avg_watch_time": 7463,
+      "ig_reels_video_view_total_time": 1014972
     },
     {
       "id": "17982932526157243",
       "permalink": "https://www.instagram.com/reel/DhI7ACGzRIi/",
       "posted": "2026-12-19T18:01:00+0000",
       "caption": "Jemand fragt dich, ob du ihm Geld leihst. Der Koran nennt da",
-      "views": 1364,
-      "reach": 1129,
+      "views": 1382,
+      "reach": 1143,
       "likes": 21,
       "comments": 1,
       "shares": 17,
-      "saved": 15,
-      "total_interactions": 54,
-      "ig_reels_avg_watch_time": 14642,
-      "ig_reels_video_view_total_time": 16678233
+      "saved": 17,
+      "total_interactions": 56,
+      "ig_reels_avg_watch_time": 14658,
+      "ig_reels_video_view_total_time": 16886409
     },
     {
       "id": "18124904873084798",
       "permalink": "https://www.instagram.com/reel/DhIZIGpOanA/",
       "posted": "2026-12-19T13:04:50+0000",
       "caption": "Über dich wird geredet, wenn du nicht dabei bist. Der Koran ",
-      "views": 236,
-      "reach": 186,
+      "views": 248,
+      "reach": 194,
       "likes": 5,
       "comments": 1,
       "shares": 1,
       "saved": 2,
       "total_interactions": 9,
-      "ig_reels_avg_watch_time": 10265,
-      "ig_reels_video_view_total_time": 1940223
+      "ig_reels_avg_watch_time": 9784,
+      "ig_reels_video_view_total_time": 1956830
     },
     {
       "id": "18110876663456885",
       "permalink": "https://www.instagram.com/reel/DhGWNsZhTi3/",
       "posted": "2026-12-18T18:01:06+0000",
       "caption": "Zwei aus deiner Familie reden seit Monaten nicht miteinander",
-      "views": 4241,
-      "reach": 3648,
+      "views": 4253,
+      "reach": 3654,
       "likes": 109,
       "comments": 2,
       "shares": 103,
       "saved": 73,
       "total_interactions": 302,
-      "ig_reels_avg_watch_time": 13753,
-      "ig_reels_video_view_total_time": 50997721
+      "ig_reels_avg_watch_time": 13757,
+      "ig_reels_video_view_total_time": 51136423
     },
     {
       "id": "18207403336397942",
       "permalink": "https://www.instagram.com/reel/DhF48Zzh-5Q/",
       "posted": "2026-12-18T13:45:09+0000",
       "caption": "Du schaffst dein Pensum nicht mehr. Der Koran kennt dafür ei",
-      "views": 193,
-      "reach": 158,
+      "views": 196,
+      "reach": 160,
       "likes": 1,
       "comments": 1,
       "shares": 1,
       "saved": 1,
       "total_interactions": 4,
-      "ig_reels_avg_watch_time": 6310,
-      "ig_reels_video_view_total_time": 996999
+      "ig_reels_avg_watch_time": 6661,
+      "ig_reels_video_view_total_time": 1065897
     },
     {
       "id": "18104364158435751",
@@ -1070,15 +1075,15 @@
       "permalink": "https://www.instagram.com/reel/DhDW1lptf0X/",
       "posted": "2026-12-17T14:08:58+0000",
       "caption": "Dein Bruder will das Erbe aufteilen, wie er es für gerecht h",
-      "views": 1363,
+      "views": 1365,
       "reach": 1088,
       "likes": 10,
       "comments": 2,
       "shares": 4,
       "saved": 13,
       "total_interactions": 30,
-      "ig_reels_avg_watch_time": 15233,
-      "ig_reels_video_view_total_time": 17152646
+      "ig_reels_avg_watch_time": 15223,
+      "ig_reels_video_view_total_time": 17156679
     },
     {
       "id": "18132129269477845",
@@ -1177,11 +1182,11 @@
       "caption": "Dein Nachbar grüßt seit Jahren nicht zurück. Der Koran nennt",
       "views": 1536,
       "reach": 1229,
-      "likes": 36,
+      "likes": 35,
       "comments": 1,
       "shares": 2,
       "saved": 16,
-      "total_interactions": 57,
+      "total_interactions": 56,
       "ig_reels_avg_watch_time": 16785,
       "ig_reels_video_view_total_time": 20797111
     },
@@ -1352,11 +1357,11 @@
     }
   ],
   "konto_tag": {
-    "reach": 5462,
-    "profile_views": 26,
-    "accounts_engaged": 281,
-    "total_interactions": 405,
-    "at": "2026-12-19T23:59:11.562Z"
+    "reach": 5552,
+    "profile_views": 27,
+    "accounts_engaged": 290,
+    "total_interactions": 413,
+    "at": "2026-12-20T04:48:15.919Z"
   },
   "trichter": [
     {
@@ -1726,6 +1731,14 @@
       "profile_views": 26,
       "accounts_engaged": 281,
       "total_interactions": 405
+    },
+    {
+      "at": "2026-12-20T04:48:15.919Z",
+      "followers": 1463,
+      "reach": 5552,
+      "profile_views": 27,
+      "accounts_engaged": 290,
+      "total_interactions": 413
     }
   ]
 }
