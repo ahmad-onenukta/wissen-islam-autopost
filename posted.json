@@ -931,5 +931,24 @@
         "video_id": "rnY9DD5rU_8"
       }
     }
+  },
+  {
+    "id": "073",
+    "brand": "nurwissen",
+    "file": "nurwissen-073-silvester.mp4",
+    "media_id": "18084326141721276",
+    "posted_at": "2026-12-20T18:00:10.675Z",
+    "trial": false,
+    "cover": true,
+    "results": {
+      "instagram": {
+        "media_id": "18084326141721276",
+        "trial": false,
+        "cover": true
+      },
+      "youtube": {
+        "video_id": "MXySmPjUwqk"
+      }
+    }
   }
 ]

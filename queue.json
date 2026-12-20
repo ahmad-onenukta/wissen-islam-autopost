@@ -1472,14 +1472,28 @@
     "brand": "nurwissen",
     "file": "nurwissen-073-silvester.mp4",
     "publish_at": "2026-12-20T18:00:00.000Z",
-    "status": "ready",
+    "status": "posted",
     "targets": [
       "instagram",
       "youtube"
     ],
     "caption": "Dein Kollege fragt, was du Silvester machst. Du suchst drei Sekunden nach einer Antwort.\n\nSagst du ab, klingt es nach Hochmut. Sagst du zu, klingt es nach Beliebigkeit. Zwischen beidem liegt ein Vers:\n\n„Und wenn sie am Sinnlosen vorbeigehen, gehen sie würdevoll vorbei.\" (25:72, andere Zählung 25:73)\n\nDas Wort heißt nicht fliehen, es heißt würdevoll. Der Vers beschreibt gar keine Grenze, sondern einen Gang: man geht vorbei, man flieht nicht. Kein Vortrag, keine Belehrung, keine Szene am Buffet.\n\nDaraus werden zwei Lesarten: hingehen und still bleiben — oder gar nicht erst hingehen.\n\nDein Kollege fragt, was du Silvester machst. Was hast du letztes Jahr gesagt?\n\nHier gibt es jeden Abend einen Vers mit Quelle und Zählung — @nurwissen_official\n\nQuellen: Koran 25:72 (andere Zählung 25:73)\n\n#islam #koran #muslim #wissen #deutsch",
     "first_comment": "Die einen lesen darin: hingehen und still bleiben. Die anderen: gar nicht erst hingehen. Was hast du letztes Jahr gesagt?",
-    "thumb_offset": 4500
+    "thumb_offset": 4500,
+    "results": {
+      "instagram": {
+        "media_id": "18084326141721276",
+        "trial": false,
+        "cover": true
+      },
+      "youtube": {
+        "video_id": "MXySmPjUwqk"
+      }
+    },
+    "media_id": "18084326141721276",
+    "first_comment_id": "17982334362171508",
+    "youtube_id": "MXySmPjUwqk",
+    "posted_at": "2026-12-20T18:00:10.675Z"
   },
   {
     "id": "078",
