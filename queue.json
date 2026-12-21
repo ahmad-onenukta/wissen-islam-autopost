@@ -1500,14 +1500,28 @@
     "brand": "nurwissen",
     "file": "nurwissen-078-diskussion.mp4",
     "publish_at": "2026-12-21T18:00:00.000Z",
-    "status": "ready",
+    "status": "posted",
     "targets": [
       "instagram",
       "youtube"
     ],
     "caption": "Deine Kollegin fragt, ob ihr an Jesus glaubt. Seine Geburt steht im Koran in einer eigenen Sure.\n\nDie Geburt steht im Koran in einer eigenen Sure, benannt nach Maryam — der einzigen Sure, die den Namen einer Frau trägt. Und die Szene ist nicht die aus dem Stall:\n\n„Da trieben die Wehen sie zum Stamm der Palme.\" (19:23, andere Zählung 19:24)\n\nKeine Herberge, keine Hirten. Eine junge Frau allein unter einem Baum. Dann sagt sie einen Satz, den kaum jemand zitiert — sie wünscht sich, vorher gestorben zu sein. Es ist der tiefste Punkt der Geschichte, und niemand ist bei ihr.\n\nDie Antwort kommt nicht als Trost, sondern als Anweisung: schüttle den Stamm, dann fallen Datteln. Die Gebärende soll selbst zugreifen.\n\nDeine Kollegin fragt, ob ihr an Jesus glaubt. Was hast du ihr geantwortet?\n\nHier gibt es jeden Abend einen Vers mit Quelle und Zählung — @nurwissen_official\n\nQuellen: Koran 19:23 (andere Zählung 19:24)\n\n#islam #koran #muslim #wissen #deutsch",
     "first_comment": "Die Antwort kommt nicht als Trost, sondern als Anweisung — die einen lesen darin Härte, die anderen Würde. Was hast du geantwortet, als dich jemand danach gefragt hat?",
-    "thumb_offset": 4500
+    "thumb_offset": 4500,
+    "results": {
+      "instagram": {
+        "media_id": "18658047958027886",
+        "trial": false,
+        "cover": true
+      },
+      "youtube": {
+        "video_id": "uam0REu79mI"
+      }
+    },
+    "media_id": "18658047958027886",
+    "first_comment_id": "18121073753041403",
+    "youtube_id": "uam0REu79mI",
+    "posted_at": "2026-12-21T20:03:13.886Z"
   },
   {
     "id": "070",
