@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T02:04:12.338Z",
+  "generated_at": "2026-12-22T08:46:21.850Z",
   "brands": [
     {
       "slug": "nurwissen",
@@ -20,7 +20,7 @@
         "facebook": ""
       },
       "voice": "robert",
-      "followers": 1465,
+      "followers": 1464,
       "counts": {
         "script": 1,
         "checked": 0,
@@ -33,8 +33,8 @@
       },
       "runway_days": 6,
       "next": "2026-12-22T12:00:00.000Z",
-      "views_total": 26529,
-      "avg_views": 1153,
+      "views_total": 26555,
+      "avg_views": 1155,
       "engagement_rate": 6.3
     }
   ],
@@ -2830,9 +2830,9 @@
       "media_id": "18110876663456885",
       "permalink": "https://www.instagram.com/reel/DhGWNsZhTi3/",
       "metrics": {
-        "views": 4338,
+        "views": 4342,
         "reach": 3690,
-        "likes": 114,
+        "likes": 115,
         "comments": 2,
         "shares": 103,
         "saved": 74
@@ -2884,7 +2884,7 @@
       "media_id": "18124904873084798",
       "permalink": "https://www.instagram.com/reel/DhIZIGpOanA/",
       "metrics": {
-        "views": 264,
+        "views": 268,
         "reach": 211,
         "likes": 5,
         "comments": 1,
@@ -2992,8 +2992,8 @@
       "media_id": "18384859801246867",
       "permalink": "https://www.instagram.com/reel/DhK-i6LIDaN/",
       "metrics": {
-        "views": 187,
-        "reach": 149,
+        "views": 190,
+        "reach": 152,
         "likes": 2,
         "comments": 1,
         "shares": 0,
@@ -3160,8 +3160,8 @@
       "media_id": "18084326141721276",
       "permalink": "https://www.instagram.com/reel/DhLf2lEQiZM/",
       "metrics": {
-        "views": 182,
-        "reach": 146,
+        "views": 186,
+        "reach": 149,
         "likes": 1,
         "comments": 1,
         "shares": 0,
@@ -3366,8 +3366,8 @@
       "media_id": "18658047958027886",
       "permalink": "https://www.instagram.com/reel/DhOSru3Kl01/",
       "metrics": {
-        "views": 196,
-        "reach": 152,
+        "views": 207,
+        "reach": 159,
         "likes": 3,
         "comments": 1,
         "shares": 2,
@@ -3379,18 +3379,13 @@
   "stats": {
     "account": {
       "username": "nurwissen_official",
-      "followers_count": 1465,
+      "followers_count": 1464,
       "follows_count": 0,
       "media_count": 64,
       "id": "28768435396155579",
-      "at": "2026-12-22T02:03:51.480Z"
+      "at": "2026-12-22T08:46:08.585Z"
     },
     "history": [
-      {
-        "at": "2026-10-21T00:38:36.943Z",
-        "followers": 0,
-        "views_total": 9
-      },
       {
         "at": "2026-10-21T07:41:35.698Z",
         "followers": 0,
@@ -4385,6 +4380,11 @@
         "at": "2026-12-22T02:03:51.480Z",
         "followers": 1465,
         "views_total": 26930
+      },
+      {
+        "at": "2026-12-22T08:46:08.585Z",
+        "followers": 1464,
+        "views_total": 26958
       }
     ],
     "reels": [
@@ -4393,60 +4393,60 @@
         "permalink": "https://www.instagram.com/reel/DhOSru3Kl01/",
         "posted": "2026-12-21T20:03:47+0000",
         "caption": "Deine Kollegin fragt, ob ihr an Jesus glaubt. Seine Geburt s",
-        "views": 196,
-        "reach": 152,
+        "views": 207,
+        "reach": 159,
         "likes": 3,
         "comments": 1,
         "shares": 2,
         "saved": 0,
         "total_interactions": 6,
-        "ig_reels_avg_watch_time": 8198,
-        "ig_reels_video_view_total_time": 1246244
+        "ig_reels_avg_watch_time": 8696,
+        "ig_reels_video_view_total_time": 1400171
       },
       {
         "id": "18033132710928256",
         "permalink": "https://www.instagram.com/reel/DhLgDLzBRf-/",
         "posted": "2026-12-20T18:03:14+0000",
         "caption": "Dein Kollege fragt, was du Silvester machst. Du suchst drei ",
-        "views": 204,
-        "reach": 163,
+        "views": 206,
+        "reach": 165,
         "likes": 3,
         "comments": 1,
         "shares": 0,
         "saved": 1,
         "total_interactions": 5,
-        "ig_reels_avg_watch_time": 8032,
-        "ig_reels_video_view_total_time": 1309365
+        "ig_reels_avg_watch_time": 8222,
+        "ig_reels_video_view_total_time": 1356642
       },
       {
         "id": "18084326141721276",
         "permalink": "https://www.instagram.com/reel/DhLf2lEQiZM/",
         "posted": "2026-12-20T18:01:25+0000",
         "caption": "Dein Kollege fragt, was du Silvester machst. Du suchst drei ",
-        "views": 182,
-        "reach": 146,
+        "views": 186,
+        "reach": 149,
         "likes": 1,
         "comments": 1,
         "shares": 0,
         "saved": 0,
         "total_interactions": 2,
-        "ig_reels_avg_watch_time": 7393,
-        "ig_reels_video_view_total_time": 1079490
+        "ig_reels_avg_watch_time": 7285,
+        "ig_reels_video_view_total_time": 1085505
       },
       {
         "id": "18384859801246867",
         "permalink": "https://www.instagram.com/reel/DhK-i6LIDaN/",
         "posted": "2026-12-20T13:10:27+0000",
         "caption": "Du willst ein Auto finanzieren. Der Koran trennt das in eine",
-        "views": 187,
-        "reach": 149,
+        "views": 190,
+        "reach": 152,
         "likes": 2,
         "comments": 1,
         "shares": 0,
         "saved": 1,
         "total_interactions": 4,
-        "ig_reels_avg_watch_time": 6723,
-        "ig_reels_video_view_total_time": 1015249
+        "ig_reels_avg_watch_time": 6627,
+        "ig_reels_video_view_total_time": 1020706
       },
       {
         "id": "18002276220028750",
@@ -4483,7 +4483,7 @@
         "permalink": "https://www.instagram.com/reel/DhIZIGpOanA/",
         "posted": "2026-12-19T13:04:50+0000",
         "caption": "Über dich wird geredet, wenn du nicht dabei bist. Der Koran ",
-        "views": 264,
+        "views": 268,
         "reach": 211,
         "likes": 5,
         "comments": 1,
@@ -4498,15 +4498,15 @@
         "permalink": "https://www.instagram.com/reel/DhGWNsZhTi3/",
         "posted": "2026-12-18T18:01:06+0000",
         "caption": "Zwei aus deiner Familie reden seit Monaten nicht miteinander",
-        "views": 4338,
+        "views": 4342,
         "reach": 3690,
-        "likes": 114,
+        "likes": 115,
         "comments": 2,
         "shares": 103,
         "saved": 74,
-        "total_interactions": 308,
-        "ig_reels_avg_watch_time": 13728,
-        "ig_reels_video_view_total_time": 52004061
+        "total_interactions": 309,
+        "ig_reels_avg_watch_time": 13726,
+        "ig_reels_video_view_total_time": 52036098
       },
       {
         "id": "18207403336397942",
@@ -4828,8 +4828,8 @@
   "health": {
     "min_runway": 3,
     "last_post": "2026-12-21T20:03:13.886Z",
-    "last_post_hours": 6,
-    "last_engage": "2026-12-22T02:03:51.480Z",
+    "last_post_hours": 13,
+    "last_engage": "2026-12-22T08:46:08.585Z",
     "last_engage_hours": 0,
     "scripts_total": 72,
     "videos_ready": 6,
