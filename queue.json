@@ -1556,14 +1556,28 @@
     "brand": "nurwissen",
     "file": "nurwissen-071-alltag.mp4",
     "publish_at": "2026-12-22T18:00:00.000Z",
-    "status": "ready",
+    "status": "posted",
     "targets": [
       "instagram",
       "youtube"
     ],
     "caption": "In eurer Gruppe hat jeder einen Spitznamen. Der Koran verbietet genau das.\n\nDer Vers nennt zwei Dinge in einem Atemzug: Spott und Spitznamen.\n\n„Und schmäht einander nicht und gebt einander keine Spottnamen.\" (49:11, andere Zählung 49:12)\n\n„Schmäht einander\" steht im Arabischen wörtlich als „schmäht euch selbst\" — die Gruppe ist als ein Körper gedacht. Wer den anderen trifft, trifft sich.\n\nDirekt davor steht der Grund, nicht zu spotten: vielleicht ist der Verspottete besser. Und der Vers endet hart: wer nicht aufhört, ist ein Übeltäter.\n\nIn eurer Gruppe hat jeder einen Spitznamen. Wer findet seinen nicht lustig?\n\nHier gibt es jeden Abend einen Vers mit Quelle und Zählung — @nurwissen_official\n\nQuellen: Koran 49:11 (andere Zählung 49:12)\n\n#islam #koran #muslim #wissen #deutsch",
     "first_comment": "Schmäht einander steht wörtlich: schmäht euch selbst. Wer in eurer Gruppe findet seinen Spitznamen nicht lustig?",
-    "thumb_offset": 4500
+    "thumb_offset": 4500,
+    "results": {
+      "instagram": {
+        "media_id": "17999377788085328",
+        "trial": false,
+        "cover": true
+      },
+      "youtube": {
+        "video_id": "e2Gqax7VAZI"
+      }
+    },
+    "media_id": "17999377788085328",
+    "first_comment_id": "18099626564169595",
+    "youtube_id": "e2Gqax7VAZI",
+    "posted_at": "2026-12-22T18:00:11.763Z"
   },
   {
     "id": "072",
