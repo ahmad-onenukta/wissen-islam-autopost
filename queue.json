@@ -1528,14 +1528,28 @@
     "brand": "nurwissen",
     "file": "nurwissen-070-alltag.mp4",
     "publish_at": "2026-12-22T12:00:00.000Z",
-    "status": "ready",
+    "status": "posted",
     "targets": [
       "instagram",
       "youtube"
     ],
     "caption": "Jemand hat dir geholfen und erinnert dich seitdem daran. Der Koran stellt ein gutes Wort darüber.\n\nDer Koran vergleicht zwei Dinge, die man nicht zusammen denkt.\n\n„Ein freundliches Wort und Verzeihen sind besser als eine Gabe, der Kränkung folgt.\" (2:263, andere Zählung 2:264)\n\nDas Wort für Kränkung meint auch den beiläufigen Hinweis: weißt du noch, damals, von mir.\n\nDer Vers danach sagt, warum: wer gibt und daran erinnert, gibt für die Augen der anderen. Die Gabe ist dann nicht halb so viel wert — sie ist weg. Und für den, dem geholfen wurde, heißt das: er schuldet keine lebenslange Verbeugung.\n\nJemand erinnert dich an seine Hilfe. Wie fühlt sich das beim zweiten Mal an?\n\nHier gibt es jeden Abend einen Vers mit Quelle und Zählung — @nurwissen_official\n\nQuellen: Koran 2:263 (andere Zählung 2:264)\n\n#islam #koran #muslim #wissen #deutsch",
     "first_comment": "Der Empfänger schuldet keine lebenslange Verbeugung. Wie fühlt sich das beim zweiten Mal an?",
-    "thumb_offset": 4500
+    "thumb_offset": 4500,
+    "results": {
+      "instagram": {
+        "media_id": "17913374520330200",
+        "trial": false,
+        "cover": true
+      },
+      "youtube": {
+        "video_id": "8bYC1XiEBLA"
+      }
+    },
+    "media_id": "17913374520330200",
+    "first_comment_id": "17975223971962071",
+    "youtube_id": "8bYC1XiEBLA",
+    "posted_at": "2026-12-22T14:53:34.501Z"
   },
   {
     "id": "071",
