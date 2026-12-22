@@ -1004,31 +1004,51 @@
       "at": "2026-12-21T19:47:07.156Z",
       "followers": 1464,
       "views_total": 27008
+    },
+    {
+      "at": "2026-12-22T02:03:51.480Z",
+      "followers": 1465,
+      "views_total": 26930
     }
   ],
   "account": {
     "username": "nurwissen_official",
-    "followers_count": 1464,
+    "followers_count": 1465,
     "follows_count": 0,
-    "media_count": 63,
+    "media_count": 64,
     "id": "28768435396155579",
-    "at": "2026-12-21T19:47:07.156Z"
+    "at": "2026-12-22T02:03:51.480Z"
   },
   "reels": [
+    {
+      "id": "18658047958027886",
+      "permalink": "https://www.instagram.com/reel/DhOSru3Kl01/",
+      "posted": "2026-12-21T20:03:47+0000",
+      "caption": "Deine Kollegin fragt, ob ihr an Jesus glaubt. Seine Geburt s",
+      "views": 196,
+      "reach": 152,
+      "likes": 3,
+      "comments": 1,
+      "shares": 2,
+      "saved": 0,
+      "total_interactions": 6,
+      "ig_reels_avg_watch_time": 8198,
+      "ig_reels_video_view_total_time": 1246244
+    },
     {
       "id": "18033132710928256",
       "permalink": "https://www.instagram.com/reel/DhLgDLzBRf-/",
       "posted": "2026-12-20T18:03:14+0000",
       "caption": "Dein Kollege fragt, was du Silvester machst. Du suchst drei ",
-      "views": 203,
-      "reach": 162,
+      "views": 204,
+      "reach": 163,
       "likes": 3,
       "comments": 1,
       "shares": 0,
       "saved": 1,
       "total_interactions": 5,
-      "ig_reels_avg_watch_time": 8070,
-      "ig_reels_video_view_total_time": 1307401
+      "ig_reels_avg_watch_time": 8032,
+      "ig_reels_video_view_total_time": 1309365
     },
     {
       "id": "18084326141721276",
@@ -1065,60 +1085,60 @@
       "permalink": "https://www.instagram.com/reel/DhI7SOqPH1D/",
       "posted": "2026-12-19T18:03:09+0000",
       "caption": "Jemand fragt dich, ob du ihm Geld leihst. Der Koran nennt da",
-      "views": 193,
-      "reach": 156,
+      "views": 197,
+      "reach": 157,
       "likes": 2,
       "comments": 1,
       "shares": 0,
       "saved": 2,
       "total_interactions": 5,
-      "ig_reels_avg_watch_time": 7653,
-      "ig_reels_video_view_total_time": 1178645
+      "ig_reels_avg_watch_time": 7622,
+      "ig_reels_video_view_total_time": 1181518
     },
     {
       "id": "17982932526157243",
       "permalink": "https://www.instagram.com/reel/DhI7ACGzRIi/",
       "posted": "2026-12-19T18:01:00+0000",
       "caption": "Jemand fragt dich, ob du ihm Geld leihst. Der Koran nennt da",
-      "views": 1503,
-      "reach": 1245,
+      "views": 1505,
+      "reach": 1249,
       "likes": 23,
       "comments": 1,
       "shares": 17,
       "saved": 16,
       "total_interactions": 57,
-      "ig_reels_avg_watch_time": 14803,
-      "ig_reels_video_view_total_time": 18622584
+      "ig_reels_avg_watch_time": 14781,
+      "ig_reels_video_view_total_time": 18624373
     },
     {
       "id": "18124904873084798",
       "permalink": "https://www.instagram.com/reel/DhIZIGpOanA/",
       "posted": "2026-12-19T13:04:50+0000",
       "caption": "Über dich wird geredet, wenn du nicht dabei bist. Der Koran ",
-      "views": 263,
-      "reach": 210,
+      "views": 264,
+      "reach": 211,
       "likes": 5,
       "comments": 1,
       "shares": 1,
       "saved": 2,
       "total_interactions": 9,
-      "ig_reels_avg_watch_time": 9448,
-      "ig_reels_video_view_total_time": 2069139
+      "ig_reels_avg_watch_time": 9415,
+      "ig_reels_video_view_total_time": 2071308
     },
     {
       "id": "18110876663456885",
       "permalink": "https://www.instagram.com/reel/DhGWNsZhTi3/",
       "posted": "2026-12-18T18:01:06+0000",
       "caption": "Zwei aus deiner Familie reden seit Monaten nicht miteinander",
-      "views": 4332,
+      "views": 4338,
       "reach": 3690,
       "likes": 114,
       "comments": 2,
       "shares": 103,
       "saved": 74,
       "total_interactions": 308,
-      "ig_reels_avg_watch_time": 13726,
-      "ig_reels_video_view_total_time": 51926248
+      "ig_reels_avg_watch_time": 13728,
+      "ig_reels_video_view_total_time": 52004061
     },
     {
       "id": "18207403336397942",
@@ -1282,8 +1302,8 @@
       "shares": 139,
       "saved": 108,
       "total_interactions": 549,
-      "ig_reels_avg_watch_time": 17319,
-      "ig_reels_video_view_total_time": 124458156
+      "ig_reels_avg_watch_time": 17317,
+      "ig_reels_video_view_total_time": 124461095
     },
     {
       "id": "18187161787437857",
@@ -1374,29 +1394,14 @@
       "total_interactions": 60,
       "ig_reels_avg_watch_time": 10471,
       "ig_reels_video_view_total_time": 10931807
-    },
-    {
-      "id": "18211653349371162",
-      "permalink": "https://www.instagram.com/reel/DgCysyPD92C/",
-      "posted": "2026-11-22T12:21:37+0000",
-      "caption": "Dieser Vers wird gegen Serien, Spiele und Musik zitiert: „Ge",
-      "views": 288,
-      "reach": 211,
-      "likes": 1,
-      "comments": 1,
-      "shares": 0,
-      "saved": 1,
-      "total_interactions": 3,
-      "ig_reels_avg_watch_time": 11918,
-      "ig_reels_video_view_total_time": 2562582
     }
   ],
   "konto_tag": {
-    "reach": 940,
+    "reach": 1177,
     "profile_views": 4,
-    "accounts_engaged": 40,
-    "total_interactions": 47,
-    "at": "2026-12-21T19:47:07.156Z"
+    "accounts_engaged": 50,
+    "total_interactions": 63,
+    "at": "2026-12-22T02:03:51.480Z"
   },
   "trichter": [
     {
@@ -1830,6 +1835,14 @@
       "profile_views": 4,
       "accounts_engaged": 40,
       "total_interactions": 47
+    },
+    {
+      "at": "2026-12-22T02:03:51.480Z",
+      "followers": 1465,
+      "reach": 1177,
+      "profile_views": 4,
+      "accounts_engaged": 50,
+      "total_interactions": 63
     }
   ]
 }
