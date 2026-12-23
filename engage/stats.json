@@ -1039,91 +1039,111 @@
       "at": "2026-12-23T16:30:43.242Z",
       "followers": 1466,
       "views_total": 24391
+    },
+    {
+      "at": "2026-12-23T21:31:34.487Z",
+      "followers": 1466,
+      "views_total": 24506
     }
   ],
   "account": {
     "username": "nurwissen_official",
     "followers_count": 1466,
     "follows_count": 0,
-    "media_count": 67,
+    "media_count": 68,
     "id": "28768435396155579",
-    "at": "2026-12-23T16:30:43.242Z"
+    "at": "2026-12-23T21:31:34.487Z"
   },
   "reels": [
+    {
+      "id": "17928259218451698",
+      "permalink": "https://www.instagram.com/reel/DhTOSDTBCC-/",
+      "posted": "2026-12-23T18:01:53+0000",
+      "caption": "In eurer Gruppe wird gerade für Böller gesammelt. In zehn Mi",
+      "views": 153,
+      "reach": 131,
+      "likes": 2,
+      "comments": 1,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 3,
+      "ig_reels_avg_watch_time": 5091,
+      "ig_reels_video_view_total_time": 672043
+    },
     {
       "id": "17961802452301972",
       "permalink": "https://www.instagram.com/reel/DhS35i1B6ml/",
       "posted": "2026-12-23T14:46:08+0000",
       "caption": "Jemand sagt dir etwas zu und hält es nicht. Der Koran zählt ",
-      "views": 218,
-      "reach": 156,
-      "likes": 4,
+      "views": 445,
+      "reach": 378,
+      "likes": 12,
       "comments": 1,
       "shares": 2,
-      "saved": 3,
-      "total_interactions": 10,
-      "ig_reels_avg_watch_time": 9530,
-      "ig_reels_video_view_total_time": 1734593
+      "saved": 7,
+      "total_interactions": 23,
+      "ig_reels_avg_watch_time": 8971,
+      "ig_reels_video_view_total_time": 3391390
     },
     {
       "id": "17999377788085328",
       "permalink": "https://www.instagram.com/reel/DhQpaLhhZel/",
       "posted": "2026-12-22T18:01:05+0000",
       "caption": "In eurer Gruppe hat jeder einen Spitznamen. Der Koran verbie",
-      "views": 196,
-      "reach": 149,
+      "views": 197,
+      "reach": 150,
       "likes": 4,
       "comments": 1,
       "shares": 0,
       "saved": 1,
       "total_interactions": 6,
-      "ig_reels_avg_watch_time": 8981,
-      "ig_reels_video_view_total_time": 1356182
+      "ig_reels_avg_watch_time": 8927,
+      "ig_reels_video_view_total_time": 1356994
     },
     {
       "id": "17913374520330200",
       "permalink": "https://www.instagram.com/reel/DhQUCYlMnjP/",
       "posted": "2026-12-22T14:54:27+0000",
       "caption": "Jemand hat dir geholfen und erinnert dich seitdem daran. Der",
-      "views": 198,
-      "reach": 154,
+      "views": 203,
+      "reach": 155,
       "likes": 3,
       "comments": 1,
       "shares": 4,
       "saved": 1,
       "total_interactions": 9,
-      "ig_reels_avg_watch_time": 8792,
-      "ig_reels_video_view_total_time": 1380485
+      "ig_reels_avg_watch_time": 8783,
+      "ig_reels_video_view_total_time": 1387850
     },
     {
       "id": "18658047958027886",
       "permalink": "https://www.instagram.com/reel/DhOSru3Kl01/",
       "posted": "2026-12-21T20:03:47+0000",
       "caption": "Deine Kollegin fragt, ob ihr an Jesus glaubt. Seine Geburt s",
-      "views": 223,
+      "views": 224,
       "reach": 173,
       "likes": 4,
       "comments": 1,
       "shares": 2,
       "saved": 1,
       "total_interactions": 9,
-      "ig_reels_avg_watch_time": 8476,
-      "ig_reels_video_view_total_time": 1491911
+      "ig_reels_avg_watch_time": 8704,
+      "ig_reels_video_view_total_time": 1540709
     },
     {
       "id": "18033132710928256",
       "permalink": "https://www.instagram.com/reel/DhLgDLzBRf-/",
       "posted": "2026-12-20T18:03:14+0000",
       "caption": "Dein Kollege fragt, was du Silvester machst. Du suchst drei ",
-      "views": 209,
-      "reach": 168,
+      "views": 211,
+      "reach": 169,
       "likes": 3,
       "comments": 1,
       "shares": 0,
       "saved": 1,
       "total_interactions": 5,
-      "ig_reels_avg_watch_time": 8378,
-      "ig_reels_video_view_total_time": 1407629
+      "ig_reels_avg_watch_time": 8607,
+      "ig_reels_video_view_total_time": 1454593
     },
     {
       "id": "18084326141721276",
@@ -1175,45 +1195,45 @@
       "permalink": "https://www.instagram.com/reel/DhI7ACGzRIi/",
       "posted": "2026-12-19T18:01:00+0000",
       "caption": "Jemand fragt dich, ob du ihm Geld leihst. Der Koran nennt da",
-      "views": 1519,
+      "views": 1520,
       "reach": 1256,
       "likes": 23,
       "comments": 1,
       "shares": 17,
       "saved": 16,
       "total_interactions": 57,
-      "ig_reels_avg_watch_time": 14710,
-      "ig_reels_video_view_total_time": 18696639
+      "ig_reels_avg_watch_time": 14699,
+      "ig_reels_video_view_total_time": 18697616
     },
     {
       "id": "18124904873084798",
       "permalink": "https://www.instagram.com/reel/DhIZIGpOanA/",
       "posted": "2026-12-19T13:04:50+0000",
       "caption": "Über dich wird geredet, wenn du nicht dabei bist. Der Koran ",
-      "views": 274,
-      "reach": 216,
+      "views": 275,
+      "reach": 217,
       "likes": 5,
       "comments": 1,
       "shares": 1,
       "saved": 3,
       "total_interactions": 10,
-      "ig_reels_avg_watch_time": 9298,
-      "ig_reels_video_view_total_time": 2092188
+      "ig_reels_avg_watch_time": 9272,
+      "ig_reels_video_view_total_time": 2095599
     },
     {
       "id": "18110876663456885",
       "permalink": "https://www.instagram.com/reel/DhGWNsZhTi3/",
       "posted": "2026-12-18T18:01:06+0000",
       "caption": "Zwei aus deiner Familie reden seit Monaten nicht miteinander",
-      "views": 4359,
+      "views": 4363,
       "reach": 3696,
       "likes": 116,
       "comments": 2,
       "shares": 103,
       "saved": 74,
       "total_interactions": 310,
-      "ig_reels_avg_watch_time": 13705,
-      "ig_reels_video_view_total_time": 52162816
+      "ig_reels_avg_watch_time": 13693,
+      "ig_reels_video_view_total_time": 52170784
     },
     {
       "id": "18207403336397942",
@@ -1409,29 +1429,14 @@
       "total_interactions": 68,
       "ig_reels_avg_watch_time": 11133,
       "ig_reels_video_view_total_time": 12625161
-    },
-    {
-      "id": "18115425956156516",
-      "permalink": "https://www.instagram.com/reel/DgNOt0WJBBi/",
-      "posted": "2026-11-26T13:38:51+0000",
-      "caption": "Dieser Vers steht auf Plakaten gegen den Islam. Und in den S",
-      "views": 280,
-      "reach": 215,
-      "likes": 0,
-      "comments": 1,
-      "shares": 3,
-      "saved": 1,
-      "total_interactions": 5,
-      "ig_reels_avg_watch_time": 7608,
-      "ig_reels_video_view_total_time": 1734701
     }
   ],
   "konto_tag": {
-    "reach": 887,
-    "profile_views": 6,
-    "accounts_engaged": 43,
-    "total_interactions": 62,
-    "at": "2026-12-23T16:30:43.242Z"
+    "reach": 1236,
+    "profile_views": 11,
+    "accounts_engaged": 61,
+    "total_interactions": 85,
+    "at": "2026-12-23T21:31:34.487Z"
   },
   "trichter": [
     {
@@ -1921,6 +1926,14 @@
       "profile_views": 6,
       "accounts_engaged": 43,
       "total_interactions": 62
+    },
+    {
+      "at": "2026-12-23T21:31:34.487Z",
+      "followers": 1466,
+      "reach": 1236,
+      "profile_views": 11,
+      "accounts_engaged": 61,
+      "total_interactions": 85
     }
   ]
 }
