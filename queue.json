@@ -1584,14 +1584,28 @@
     "brand": "nurwissen",
     "file": "nurwissen-072-alltag.mp4",
     "publish_at": "2026-12-23T12:00:00.000Z",
-    "status": "ready",
+    "status": "posted",
     "targets": [
       "instagram",
       "youtube"
     ],
     "caption": "Jemand sagt dir etwas zu und hält es nicht. Der Koran zählt das als Schuld.\n\nDer Koran behandelt die Zusage wie einen Posten, der offen steht.\n\n„Und haltet die Zusage.\" (17:34, andere Zählung 17:35)\n\nDirekt danach steht der Grund: nach der Zusage wird gefragt. Gefragt wird damit nicht nur nach dem Bruch, sondern nach der Zusage selbst.\n\nDer Satz steht in einer Reihe von Geboten — zwischen dem Eigentum der Waisen und dem ehrlichen Maß beim Wiegen.\n\nJemand sagt dir etwas zu und hält es nicht. Fragst du nach oder lässt du es laufen?\n\nHier gibt es jeden Abend einen Vers mit Quelle und Zählung — @nurwissen_official\n\nQuellen: Koran 17:34 (andere Zählung 17:35)\n\n#islam #koran #muslim #wissen #deutsch",
     "first_comment": "Gefragt wird nicht nur nach dem Bruch, sondern nach der Zusage selbst. Fragst du nach oder lässt du es laufen?",
-    "thumb_offset": 4500
+    "thumb_offset": 4500,
+    "results": {
+      "instagram": {
+        "media_id": "17961802452301972",
+        "trial": false,
+        "cover": true
+      },
+      "youtube": {
+        "video_id": "ZAmzdfRXzJs"
+      }
+    },
+    "media_id": "17961802452301972",
+    "first_comment_id": "18227904040349898",
+    "youtube_id": "ZAmzdfRXzJs",
+    "posted_at": "2026-12-23T14:45:25.873Z"
   },
   {
     "id": "075",
