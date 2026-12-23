@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T09:03:19.353Z",
+  "generated_at": "2026-12-23T16:30:59.711Z",
   "brands": [
     {
       "slug": "nurwissen",
@@ -20,22 +20,22 @@
         "facebook": ""
       },
       "voice": "robert",
-      "followers": 1467,
+      "followers": 1466,
       "counts": {
         "script": 1,
         "checked": 0,
         "voice": 1,
         "video": 0,
-        "queued": 4,
+        "queued": 3,
         "paused": 0,
-        "live": 66,
+        "live": 67,
         "archive": 0
       },
-      "runway_days": 4,
-      "next": "2026-12-23T12:00:00.000Z",
-      "views_total": 25546,
-      "avg_views": 1111,
-      "engagement_rate": 6.4
+      "runway_days": 3,
+      "next": "2026-12-23T18:00:00.000Z",
+      "views_total": 23980,
+      "avg_views": 1043,
+      "engagement_rate": 6.3
     }
   ],
   "pipeline": [
@@ -2065,15 +2065,8 @@
         }
       },
       "media_id": "18009979823789606",
-      "permalink": "https://www.instagram.com/reel/DgKsTyrsPjA/",
-      "metrics": {
-        "views": 1812,
-        "reach": 1505,
-        "likes": 57,
-        "comments": 1,
-        "shares": 18,
-        "saved": 25
-      },
+      "permalink": null,
+      "metrics": null,
       "order_rank": 999
     },
     {
@@ -2492,8 +2485,8 @@
       "media_id": "18133043725870063",
       "permalink": "https://www.instagram.com/reel/DgvoXzaC-1W/",
       "metrics": {
-        "views": 230,
-        "reach": 188,
+        "views": 233,
+        "reach": 189,
         "likes": 2,
         "comments": 1,
         "shares": 0,
@@ -2762,8 +2755,8 @@
       "media_id": "18118807328273595",
       "permalink": "https://www.instagram.com/reel/DhDW1lptf0X/",
       "metrics": {
-        "views": 1378,
-        "reach": 1096,
+        "views": 1379,
+        "reach": 1098,
         "likes": 10,
         "comments": 2,
         "shares": 4,
@@ -2816,7 +2809,7 @@
       "media_id": "18110876663456885",
       "permalink": "https://www.instagram.com/reel/DhGWNsZhTi3/",
       "metrics": {
-        "views": 4355,
+        "views": 4359,
         "reach": 3696,
         "likes": 116,
         "comments": 2,
@@ -2978,8 +2971,8 @@
       "media_id": "18384859801246867",
       "permalink": "https://www.instagram.com/reel/DhK-i6LIDaN/",
       "metrics": {
-        "views": 193,
-        "reach": 156,
+        "views": 195,
+        "reach": 157,
         "likes": 2,
         "comments": 1,
         "shares": 0,
@@ -3032,8 +3025,8 @@
       "media_id": "17913374520330200",
       "permalink": "https://www.instagram.com/reel/DhQUCYlMnjP/",
       "metrics": {
-        "views": 191,
-        "reach": 151,
+        "views": 198,
+        "reach": 154,
         "likes": 3,
         "comments": 1,
         "shares": 4,
@@ -3086,8 +3079,8 @@
       "media_id": "17999377788085328",
       "permalink": "https://www.instagram.com/reel/DhQpaLhhZel/",
       "metrics": {
-        "views": 185,
-        "reach": 144,
+        "views": 196,
+        "reach": 149,
         "likes": 4,
         "comments": 1,
         "shares": 0,
@@ -3102,7 +3095,7 @@
       "thema": "Alltag",
       "hook": "Jemand sagt dir etwas zu und hält es nicht. Der Koran zählt das als Schuld.",
       "voice": "robert",
-      "stage": "queued",
+      "stage": "live",
       "fact_check": "offen",
       "sources": {
         "total": 1,
@@ -3127,10 +3120,26 @@
         "instagram",
         "youtube"
       ],
-      "results": null,
-      "media_id": null,
-      "permalink": null,
-      "metrics": null,
+      "results": {
+        "instagram": {
+          "media_id": "17961802452301972",
+          "trial": false,
+          "cover": true
+        },
+        "youtube": {
+          "video_id": "ZAmzdfRXzJs"
+        }
+      },
+      "media_id": "17961802452301972",
+      "permalink": "https://www.instagram.com/reel/DhS35i1B6ml/",
+      "metrics": {
+        "views": 218,
+        "reach": 156,
+        "likes": 4,
+        "comments": 1,
+        "shares": 2,
+        "saved": 3
+      },
       "order_rank": 999
     },
     {
@@ -3397,18 +3406,13 @@
   "stats": {
     "account": {
       "username": "nurwissen_official",
-      "followers_count": 1467,
+      "followers_count": 1466,
       "follows_count": 0,
-      "media_count": 66,
+      "media_count": 67,
       "id": "28768435396155579",
-      "at": "2026-12-23T09:03:05.948Z"
+      "at": "2026-12-23T16:30:43.242Z"
     },
     "history": [
-      {
-        "at": "2026-10-22T04:51:22.462Z",
-        "followers": 0,
-        "views_total": 27
-      },
       {
         "at": "2026-10-22T11:56:30.064Z",
         "followers": 0,
@@ -4403,38 +4407,58 @@
         "at": "2026-12-23T09:03:05.948Z",
         "followers": 1467,
         "views_total": 25952
+      },
+      {
+        "at": "2026-12-23T16:30:43.242Z",
+        "followers": 1466,
+        "views_total": 24391
       }
     ],
     "reels": [
+      {
+        "id": "17961802452301972",
+        "permalink": "https://www.instagram.com/reel/DhS35i1B6ml/",
+        "posted": "2026-12-23T14:46:08+0000",
+        "caption": "Jemand sagt dir etwas zu und hält es nicht. Der Koran zählt ",
+        "views": 218,
+        "reach": 156,
+        "likes": 4,
+        "comments": 1,
+        "shares": 2,
+        "saved": 3,
+        "total_interactions": 10,
+        "ig_reels_avg_watch_time": 9530,
+        "ig_reels_video_view_total_time": 1734593
+      },
       {
         "id": "17999377788085328",
         "permalink": "https://www.instagram.com/reel/DhQpaLhhZel/",
         "posted": "2026-12-22T18:01:05+0000",
         "caption": "In eurer Gruppe hat jeder einen Spitznamen. Der Koran verbie",
-        "views": 185,
-        "reach": 144,
+        "views": 196,
+        "reach": 149,
         "likes": 4,
         "comments": 1,
         "shares": 0,
         "saved": 1,
         "total_interactions": 6,
-        "ig_reels_avg_watch_time": 8948,
-        "ig_reels_video_view_total_time": 1288633
+        "ig_reels_avg_watch_time": 8981,
+        "ig_reels_video_view_total_time": 1356182
       },
       {
         "id": "17913374520330200",
         "permalink": "https://www.instagram.com/reel/DhQUCYlMnjP/",
         "posted": "2026-12-22T14:54:27+0000",
         "caption": "Jemand hat dir geholfen und erinnert dich seitdem daran. Der",
-        "views": 191,
-        "reach": 151,
+        "views": 198,
+        "reach": 154,
         "likes": 3,
         "comments": 1,
         "shares": 4,
         "saved": 1,
         "total_interactions": 9,
-        "ig_reels_avg_watch_time": 8885,
-        "ig_reels_video_view_total_time": 1368427
+        "ig_reels_avg_watch_time": 8792,
+        "ig_reels_video_view_total_time": 1380485
       },
       {
         "id": "18658047958027886",
@@ -4456,15 +4480,15 @@
         "permalink": "https://www.instagram.com/reel/DhLgDLzBRf-/",
         "posted": "2026-12-20T18:03:14+0000",
         "caption": "Dein Kollege fragt, was du Silvester machst. Du suchst drei ",
-        "views": 207,
-        "reach": 166,
+        "views": 209,
+        "reach": 168,
         "likes": 3,
         "comments": 1,
         "shares": 0,
         "saved": 1,
         "total_interactions": 5,
-        "ig_reels_avg_watch_time": 8194,
-        "ig_reels_video_view_total_time": 1360228
+        "ig_reels_avg_watch_time": 8378,
+        "ig_reels_video_view_total_time": 1407629
       },
       {
         "id": "18084326141721276",
@@ -4486,30 +4510,30 @@
         "permalink": "https://www.instagram.com/reel/DhK-i6LIDaN/",
         "posted": "2026-12-20T13:10:27+0000",
         "caption": "Du willst ein Auto finanzieren. Der Koran trennt das in eine",
-        "views": 193,
-        "reach": 156,
+        "views": 195,
+        "reach": 157,
         "likes": 2,
         "comments": 1,
         "shares": 0,
         "saved": 1,
         "total_interactions": 4,
-        "ig_reels_avg_watch_time": 6537,
-        "ig_reels_video_view_total_time": 1026379
+        "ig_reels_avg_watch_time": 6513,
+        "ig_reels_video_view_total_time": 1029057
       },
       {
         "id": "18002276220028750",
         "permalink": "https://www.instagram.com/reel/DhI7SOqPH1D/",
         "posted": "2026-12-19T18:03:09+0000",
         "caption": "Jemand fragt dich, ob du ihm Geld leihst. Der Koran nennt da",
-        "views": 199,
-        "reach": 158,
+        "views": 202,
+        "reach": 160,
         "likes": 2,
         "comments": 1,
         "shares": 0,
         "saved": 2,
         "total_interactions": 5,
-        "ig_reels_avg_watch_time": 7601,
-        "ig_reels_video_view_total_time": 1185768
+        "ig_reels_avg_watch_time": 7520,
+        "ig_reels_video_view_total_time": 1188316
       },
       {
         "id": "17982932526157243",
@@ -4546,15 +4570,15 @@
         "permalink": "https://www.instagram.com/reel/DhGWNsZhTi3/",
         "posted": "2026-12-18T18:01:06+0000",
         "caption": "Zwei aus deiner Familie reden seit Monaten nicht miteinander",
-        "views": 4355,
+        "views": 4359,
         "reach": 3696,
         "likes": 116,
         "comments": 2,
         "shares": 103,
         "saved": 74,
         "total_interactions": 310,
-        "ig_reels_avg_watch_time": 13698,
-        "ig_reels_video_view_total_time": 52094703
+        "ig_reels_avg_watch_time": 13705,
+        "ig_reels_video_view_total_time": 52162816
       },
       {
         "id": "18207403336397942",
@@ -4591,15 +4615,15 @@
         "permalink": "https://www.instagram.com/reel/DhDW1lptf0X/",
         "posted": "2026-12-17T14:08:58+0000",
         "caption": "Dein Bruder will das Erbe aufteilen, wie er es für gerecht h",
-        "views": 1378,
-        "reach": 1096,
+        "views": 1379,
+        "reach": 1098,
         "likes": 10,
         "comments": 2,
         "shares": 4,
         "saved": 13,
         "total_interactions": 30,
-        "ig_reels_avg_watch_time": 15144,
-        "ig_reels_video_view_total_time": 17189200
+        "ig_reels_avg_watch_time": 15131,
+        "ig_reels_video_view_total_time": 17189898
       },
       {
         "id": "18132129269477845",
@@ -4636,15 +4660,15 @@
         "permalink": "https://www.instagram.com/reel/DgvoXzaC-1W/",
         "posted": "2026-12-09T22:16:51+0000",
         "caption": "Du hast dir mal etwas geliehen. Und es nie zurückgegeben.\n\nA",
-        "views": 230,
-        "reach": 188,
+        "views": 233,
+        "reach": 189,
         "likes": 2,
         "comments": 1,
         "shares": 0,
         "saved": 0,
         "total_interactions": 3,
-        "ig_reels_avg_watch_time": 6466,
-        "ig_reels_video_view_total_time": 1209166
+        "ig_reels_avg_watch_time": 6447,
+        "ig_reels_video_view_total_time": 1212060
       },
       {
         "id": "18118885969844128",
@@ -4765,21 +4789,6 @@
         "total_interactions": 5,
         "ig_reels_avg_watch_time": 7608,
         "ig_reels_video_view_total_time": 1734701
-      },
-      {
-        "id": "18009979823789606",
-        "permalink": "https://www.instagram.com/reel/DgKsTyrsPjA/",
-        "posted": "2026-11-25T13:59:37+0000",
-        "caption": "Es gibt eine Sünde, die selbst der Märtyrer nicht loswird.\n\n",
-        "views": 1812,
-        "reach": 1505,
-        "likes": 57,
-        "comments": 1,
-        "shares": 18,
-        "saved": 25,
-        "total_interactions": 107,
-        "ig_reels_avg_watch_time": 15169,
-        "ig_reels_video_view_total_time": 23118824
       }
     ]
   },
@@ -4788,7 +4797,7 @@
     "done": 0,
     "skip": 0
   },
-  "posted_total": 67,
+  "posted_total": 68,
   "channels": [
     {
       "platform": "instagram",
@@ -4796,9 +4805,9 @@
       "handle": "nurwissen_official",
       "geplant": true,
       "status": "laeuft",
-      "posts": 59,
+      "posts": 60,
       "fehler": 0,
-      "last_ok": "2026-12-22T18:00:11.763Z",
+      "last_ok": "2026-12-23T14:45:25.873Z",
       "last_error": null
     },
     {
@@ -4807,9 +4816,9 @@
       "handle": "NurWissen",
       "geplant": true,
       "status": "laeuft",
-      "posts": 54,
+      "posts": 55,
       "fehler": 5,
-      "last_ok": "2026-12-22T18:00:11.763Z",
+      "last_ok": "2026-12-23T14:45:25.873Z",
       "last_error": "YouTube-Token: {\"error\":\"invalid_grant\",\"error_description\":\"Token has been expired or revoked.\"}"
     },
     {
@@ -4845,12 +4854,12 @@
   },
   "health": {
     "min_runway": 3,
-    "last_post": "2026-12-22T18:00:11.763Z",
-    "last_post_hours": 15,
-    "last_engage": "2026-12-23T09:03:05.948Z",
+    "last_post": "2026-12-23T14:45:25.873Z",
+    "last_post_hours": 2,
+    "last_engage": "2026-12-23T16:30:43.242Z",
     "last_engage_hours": 0,
     "scripts_total": 72,
-    "videos_ready": 4,
+    "videos_ready": 3,
     "alerts": [],
     "status": "ok"
   },
