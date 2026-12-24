@@ -1640,14 +1640,28 @@
     "brand": "nurwissen",
     "file": "nurwissen-074-r-ckblick.mp4",
     "publish_at": "2026-12-24T12:00:00.000Z",
-    "status": "ready",
+    "status": "posted",
     "targets": [
       "instagram",
       "youtube"
     ],
     "caption": "Jemand fragt dich, wie dein Jahr war. Du zählst auf, und es fühlt sich dünn an.\n\nWir zählen am Jahresende fast immer dasselbe: Zahlen, Wohnung, Titel, Fotos. Der Koran zählt anders:\n\n„Und jede Seele schaue, was sie für morgen vorausgeschickt hat.\" (59:18, andere Zählung 59:19)\n\nVorausgeschickt heißt: schon abgegeben, nicht mehr in deiner Hand. Damit kippt die ganze Liste — das meiste liegt noch bei uns, es ist Besitz, nicht Bilanz. Vorausgeschickt ist nur, was jemand anders jetzt hat.\n\nDie einen lesen darin nur Spenden, die anderen jede Stunde für einen Menschen.\n\nJemand fragt dich, wie dein Jahr war. Was hast du dieses Jahr weggegeben?\n\nHier gibt es jeden Abend einen Vers mit Quelle und Zählung — @nurwissen_official\n\nQuellen: Koran 59:18 (andere Zählung 59:19)\n\n#islam #koran #muslim #wissen #deutsch",
     "first_comment": "Die einen lesen vorausgeschickt als Spende, die anderen als jede Stunde für einen Menschen. Was hast du dieses Jahr weggegeben?",
-    "thumb_offset": 4500
+    "thumb_offset": 4500,
+    "results": {
+      "instagram": {
+        "media_id": "18003433089029100",
+        "trial": false,
+        "cover": true
+      },
+      "youtube": {
+        "video_id": "LrtF1JOkSSM"
+      }
+    },
+    "media_id": "18003433089029100",
+    "first_comment_id": "18228037432349781",
+    "youtube_id": "LrtF1JOkSSM",
+    "posted_at": "2026-12-24T14:45:55.666Z"
   },
   {
     "id": "076",

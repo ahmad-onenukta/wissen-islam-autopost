@@ -1045,5 +1045,24 @@
         "video_id": "Lt-ssoaJWN0"
       }
     }
+  },
+  {
+    "id": "074",
+    "brand": "nurwissen",
+    "file": "nurwissen-074-r-ckblick.mp4",
+    "media_id": "18003433089029100",
+    "posted_at": "2026-12-24T14:45:55.666Z",
+    "trial": false,
+    "cover": true,
+    "results": {
+      "instagram": {
+        "media_id": "18003433089029100",
+        "trial": false,
+        "cover": true
+      },
+      "youtube": {
+        "video_id": "LrtF1JOkSSM"
+      }
+    }
   }
 ]
