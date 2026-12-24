@@ -1054,46 +1054,66 @@
       "at": "2026-12-24T08:43:35.905Z",
       "followers": 1467,
       "views_total": 25389
+    },
+    {
+      "at": "2026-12-24T16:24:07.196Z",
+      "followers": 1467,
+      "views_total": 24288
     }
   ],
   "account": {
     "username": "nurwissen_official",
     "followers_count": 1467,
     "follows_count": 0,
-    "media_count": 68,
+    "media_count": 69,
     "id": "28768435396155579",
-    "at": "2026-12-24T08:43:35.905Z"
+    "at": "2026-12-24T16:24:07.196Z"
   },
   "reels": [
+    {
+      "id": "18003433089029100",
+      "permalink": "https://www.instagram.com/reel/DhVcwGFvH4_/",
+      "posted": "2026-12-24T14:46:48+0000",
+      "caption": "Jemand fragt dich, wie dein Jahr war. Du zählst auf, und es ",
+      "views": 130,
+      "reach": 97,
+      "likes": 0,
+      "comments": 1,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 1,
+      "ig_reels_avg_watch_time": 3715,
+      "ig_reels_video_view_total_time": 360407
+    },
     {
       "id": "17928259218451698",
       "permalink": "https://www.instagram.com/reel/DhTOSDTBCC-/",
       "posted": "2026-12-23T18:01:53+0000",
       "caption": "In eurer Gruppe wird gerade für Böller gesammelt. In zehn Mi",
-      "views": 173,
-      "reach": 142,
+      "views": 184,
+      "reach": 147,
       "likes": 2,
       "comments": 1,
       "shares": 0,
       "saved": 0,
       "total_interactions": 3,
-      "ig_reels_avg_watch_time": 5383,
-      "ig_reels_video_view_total_time": 775199
+      "ig_reels_avg_watch_time": 5260,
+      "ig_reels_video_view_total_time": 789019
     },
     {
       "id": "17961802452301972",
       "permalink": "https://www.instagram.com/reel/DhS35i1B6ml/",
       "posted": "2026-12-23T14:46:08+0000",
       "caption": "Jemand sagt dir etwas zu und hält es nicht. Der Koran zählt ",
-      "views": 1272,
-      "reach": 1096,
-      "likes": 43,
+      "views": 1285,
+      "reach": 1110,
+      "likes": 44,
       "comments": 1,
       "shares": 7,
       "saved": 21,
-      "total_interactions": 76,
-      "ig_reels_avg_watch_time": 31121,
-      "ig_reels_video_view_total_time": 34451746
+      "total_interactions": 77,
+      "ig_reels_avg_watch_time": 31415,
+      "ig_reels_video_view_total_time": 35216271
     },
     {
       "id": "17999377788085328",
@@ -1115,37 +1135,37 @@
       "permalink": "https://www.instagram.com/reel/DhQUCYlMnjP/",
       "posted": "2026-12-22T14:54:27+0000",
       "caption": "Jemand hat dir geholfen und erinnert dich seitdem daran. Der",
-      "views": 211,
-      "reach": 160,
+      "views": 212,
+      "reach": 161,
       "likes": 3,
       "comments": 1,
       "shares": 4,
       "saved": 1,
       "total_interactions": 9,
-      "ig_reels_avg_watch_time": 8724,
-      "ig_reels_video_view_total_time": 1422070
+      "ig_reels_avg_watch_time": 8683,
+      "ig_reels_video_view_total_time": 1424133
     },
     {
       "id": "18658047958027886",
       "permalink": "https://www.instagram.com/reel/DhOSru3Kl01/",
       "posted": "2026-12-21T20:03:47+0000",
       "caption": "Deine Kollegin fragt, ob ihr an Jesus glaubt. Seine Geburt s",
-      "views": 225,
-      "reach": 174,
+      "views": 227,
+      "reach": 176,
       "likes": 4,
       "comments": 1,
       "shares": 2,
       "saved": 1,
       "total_interactions": 9,
-      "ig_reels_avg_watch_time": 8661,
-      "ig_reels_video_view_total_time": 1541772
+      "ig_reels_avg_watch_time": 8603,
+      "ig_reels_video_view_total_time": 1548716
     },
     {
       "id": "18033132710928256",
       "permalink": "https://www.instagram.com/reel/DhLgDLzBRf-/",
       "posted": "2026-12-20T18:03:14+0000",
       "caption": "Dein Kollege fragt, was du Silvester machst. Du suchst drei ",
-      "views": 213,
+      "views": 214,
       "reach": 172,
       "likes": 3,
       "comments": 1,
@@ -1175,15 +1195,15 @@
       "permalink": "https://www.instagram.com/reel/DhK-i6LIDaN/",
       "posted": "2026-12-20T13:10:27+0000",
       "caption": "Du willst ein Auto finanzieren. Der Koran trennt das in eine",
-      "views": 195,
-      "reach": 157,
+      "views": 196,
+      "reach": 158,
       "likes": 2,
       "comments": 1,
       "shares": 0,
       "saved": 1,
       "total_interactions": 4,
-      "ig_reels_avg_watch_time": 6513,
-      "ig_reels_video_view_total_time": 1029057
+      "ig_reels_avg_watch_time": 6480,
+      "ig_reels_video_view_total_time": 1030384
     },
     {
       "id": "18002276220028750",
@@ -1220,30 +1240,30 @@
       "permalink": "https://www.instagram.com/reel/DhIZIGpOanA/",
       "posted": "2026-12-19T13:04:50+0000",
       "caption": "Über dich wird geredet, wenn du nicht dabei bist. Der Koran ",
-      "views": 281,
-      "reach": 220,
+      "views": 282,
+      "reach": 221,
       "likes": 6,
       "comments": 1,
       "shares": 1,
       "saved": 3,
       "total_interactions": 11,
-      "ig_reels_avg_watch_time": 9286,
-      "ig_reels_video_view_total_time": 2126568
+      "ig_reels_avg_watch_time": 9297,
+      "ig_reels_video_view_total_time": 2138325
     },
     {
       "id": "18110876663456885",
       "permalink": "https://www.instagram.com/reel/DhGWNsZhTi3/",
       "posted": "2026-12-18T18:01:06+0000",
       "caption": "Zwei aus deiner Familie reden seit Monaten nicht miteinander",
-      "views": 4372,
+      "views": 4374,
       "reach": 3714,
       "likes": 117,
       "comments": 2,
       "shares": 103,
       "saved": 74,
       "total_interactions": 311,
-      "ig_reels_avg_watch_time": 13697,
-      "ig_reels_video_view_total_time": 52283423
+      "ig_reels_avg_watch_time": 13703,
+      "ig_reels_video_view_total_time": 52332247
     },
     {
       "id": "18207403336397942",
@@ -1370,15 +1390,15 @@
       "permalink": "https://www.instagram.com/reel/DgieBr-Rcsc/",
       "posted": "2026-12-04T19:36:22+0000",
       "caption": "Jemand macht dich wütend. Und du schluckst es runter.\n\nDer K",
-      "views": 1736,
-      "reach": 1452,
+      "views": 1737,
+      "reach": 1454,
       "likes": 84,
       "comments": 2,
       "shares": 19,
       "saved": 28,
       "total_interactions": 135,
-      "ig_reels_avg_watch_time": 10794,
-      "ig_reels_video_view_total_time": 16170805
+      "ig_reels_avg_watch_time": 10788,
+      "ig_reels_video_view_total_time": 16172249
     },
     {
       "id": "17991153725881277",
@@ -1400,15 +1420,15 @@
       "permalink": "https://www.instagram.com/reel/DgZGjXfBawm/",
       "posted": "2026-12-01T04:18:21+0000",
       "caption": "Du hast jemandem Geld geliehen. Und er zahlt nicht zurück.\n\n",
-      "views": 8680,
+      "views": 8681,
       "reach": 7221,
       "likes": 285,
       "comments": 3,
       "shares": 139,
       "saved": 108,
       "total_interactions": 549,
-      "ig_reels_avg_watch_time": 17315,
-      "ig_reels_video_view_total_time": 124461703
+      "ig_reels_avg_watch_time": 17313,
+      "ig_reels_video_view_total_time": 124463252
     },
     {
       "id": "18187161787437857",
@@ -1424,29 +1444,14 @@
       "total_interactions": 1,
       "ig_reels_avg_watch_time": 3862,
       "ig_reels_video_view_total_time": 405572
-    },
-    {
-      "id": "18117667283182445",
-      "permalink": "https://www.instagram.com/reel/DgPzIR7hP3s/",
-      "posted": "2026-11-27T13:35:26+0000",
-      "caption": "Jemand grüßt dich. Ab diesem Moment schuldest du etwas zurüc",
-      "views": 1265,
-      "reach": 1121,
-      "likes": 49,
-      "comments": 1,
-      "shares": 5,
-      "saved": 13,
-      "total_interactions": 68,
-      "ig_reels_avg_watch_time": 11133,
-      "ig_reels_video_view_total_time": 12625161
     }
   ],
   "konto_tag": {
-    "reach": 1499,
+    "reach": 1661,
     "profile_views": 10,
-    "accounts_engaged": 84,
-    "total_interactions": 98,
-    "at": "2026-12-24T08:43:35.905Z"
+    "accounts_engaged": 89,
+    "total_interactions": 107,
+    "at": "2026-12-24T16:24:07.196Z"
   },
   "trichter": [
     {
@@ -1960,6 +1965,14 @@
       "profile_views": 10,
       "accounts_engaged": 84,
       "total_interactions": 98
+    },
+    {
+      "at": "2026-12-24T16:24:07.196Z",
+      "followers": 1467,
+      "reach": 1661,
+      "profile_views": 10,
+      "accounts_engaged": 89,
+      "total_interactions": 107
     }
   ]
 }
