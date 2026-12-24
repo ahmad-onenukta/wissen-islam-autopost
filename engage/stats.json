@@ -1059,31 +1059,51 @@
       "at": "2026-12-24T16:24:07.196Z",
       "followers": 1467,
       "views_total": 24288
+    },
+    {
+      "at": "2026-12-24T21:28:06.076Z",
+      "followers": 1467,
+      "views_total": 24395
     }
   ],
   "account": {
     "username": "nurwissen_official",
     "followers_count": 1467,
     "follows_count": 0,
-    "media_count": 69,
+    "media_count": 70,
     "id": "28768435396155579",
-    "at": "2026-12-24T16:24:07.196Z"
+    "at": "2026-12-24T21:28:06.076Z"
   },
   "reels": [
+    {
+      "id": "17889046977523410",
+      "permalink": "https://www.instagram.com/reel/DhVy-xBgFfJ/",
+      "posted": "2026-12-24T18:01:02+0000",
+      "caption": "Du schreibst dir die Liste jedes Jahr neu. Jedes Jahr hält s",
+      "views": 153,
+      "reach": 130,
+      "likes": 1,
+      "comments": 1,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 2,
+      "ig_reels_avg_watch_time": 2554,
+      "ig_reels_video_view_total_time": 329562
+    },
     {
       "id": "18003433089029100",
       "permalink": "https://www.instagram.com/reel/DhVcwGFvH4_/",
       "posted": "2026-12-24T14:46:48+0000",
       "caption": "Jemand fragt dich, wie dein Jahr war. Du zählst auf, und es ",
-      "views": 130,
-      "reach": 97,
+      "views": 165,
+      "reach": 129,
       "likes": 0,
       "comments": 1,
       "shares": 0,
       "saved": 0,
       "total_interactions": 1,
-      "ig_reels_avg_watch_time": 3715,
-      "ig_reels_video_view_total_time": 360407
+      "ig_reels_avg_watch_time": 4447,
+      "ig_reels_video_view_total_time": 587092
     },
     {
       "id": "17928259218451698",
@@ -1105,30 +1125,30 @@
       "permalink": "https://www.instagram.com/reel/DhS35i1B6ml/",
       "posted": "2026-12-23T14:46:08+0000",
       "caption": "Jemand sagt dir etwas zu und hält es nicht. Der Koran zählt ",
-      "views": 1285,
-      "reach": 1110,
+      "views": 1290,
+      "reach": 1115,
       "likes": 44,
       "comments": 1,
       "shares": 7,
-      "saved": 21,
-      "total_interactions": 77,
-      "ig_reels_avg_watch_time": 31415,
-      "ig_reels_video_view_total_time": 35216271
+      "saved": 22,
+      "total_interactions": 78,
+      "ig_reels_avg_watch_time": 31346,
+      "ig_reels_video_view_total_time": 35264578
     },
     {
       "id": "17999377788085328",
       "permalink": "https://www.instagram.com/reel/DhQpaLhhZel/",
       "posted": "2026-12-22T18:01:05+0000",
       "caption": "In eurer Gruppe hat jeder einen Spitznamen. Der Koran verbie",
-      "views": 198,
-      "reach": 151,
+      "views": 201,
+      "reach": 152,
       "likes": 4,
       "comments": 1,
       "shares": 0,
       "saved": 1,
       "total_interactions": 6,
-      "ig_reels_avg_watch_time": 8878,
-      "ig_reels_video_view_total_time": 1358468
+      "ig_reels_avg_watch_time": 8858,
+      "ig_reels_video_view_total_time": 1364188
     },
     {
       "id": "17913374520330200",
@@ -1150,30 +1170,30 @@
       "permalink": "https://www.instagram.com/reel/DhOSru3Kl01/",
       "posted": "2026-12-21T20:03:47+0000",
       "caption": "Deine Kollegin fragt, ob ihr an Jesus glaubt. Seine Geburt s",
-      "views": 227,
-      "reach": 176,
+      "views": 234,
+      "reach": 178,
       "likes": 4,
       "comments": 1,
       "shares": 2,
       "saved": 1,
       "total_interactions": 9,
-      "ig_reels_avg_watch_time": 8603,
-      "ig_reels_video_view_total_time": 1548716
+      "ig_reels_avg_watch_time": 9148,
+      "ig_reels_video_view_total_time": 1664944
     },
     {
       "id": "18033132710928256",
       "permalink": "https://www.instagram.com/reel/DhLgDLzBRf-/",
       "posted": "2026-12-20T18:03:14+0000",
       "caption": "Dein Kollege fragt, was du Silvester machst. Du suchst drei ",
-      "views": 214,
-      "reach": 172,
+      "views": 217,
+      "reach": 176,
       "likes": 3,
       "comments": 1,
       "shares": 0,
       "saved": 1,
       "total_interactions": 5,
-      "ig_reels_avg_watch_time": 8528,
-      "ig_reels_video_view_total_time": 1458296
+      "ig_reels_avg_watch_time": 8375,
+      "ig_reels_video_view_total_time": 1465651
     },
     {
       "id": "18084326141721276",
@@ -1195,15 +1215,15 @@
       "permalink": "https://www.instagram.com/reel/DhK-i6LIDaN/",
       "posted": "2026-12-20T13:10:27+0000",
       "caption": "Du willst ein Auto finanzieren. Der Koran trennt das in eine",
-      "views": 196,
-      "reach": 158,
+      "views": 198,
+      "reach": 159,
       "likes": 2,
       "comments": 1,
       "shares": 0,
       "saved": 1,
       "total_interactions": 4,
-      "ig_reels_avg_watch_time": 6480,
-      "ig_reels_video_view_total_time": 1030384
+      "ig_reels_avg_watch_time": 6443,
+      "ig_reels_video_view_total_time": 1030960
     },
     {
       "id": "18002276220028750",
@@ -1225,45 +1245,45 @@
       "permalink": "https://www.instagram.com/reel/DhI7ACGzRIi/",
       "posted": "2026-12-19T18:01:00+0000",
       "caption": "Jemand fragt dich, ob du ihm Geld leihst. Der Koran nennt da",
-      "views": 1525,
+      "views": 1526,
       "reach": 1266,
       "likes": 23,
       "comments": 1,
       "shares": 17,
       "saved": 16,
       "total_interactions": 57,
-      "ig_reels_avg_watch_time": 14654,
-      "ig_reels_video_view_total_time": 18714372
+      "ig_reels_avg_watch_time": 14644,
+      "ig_reels_video_view_total_time": 18715234
     },
     {
       "id": "18124904873084798",
       "permalink": "https://www.instagram.com/reel/DhIZIGpOanA/",
       "posted": "2026-12-19T13:04:50+0000",
       "caption": "Über dich wird geredet, wenn du nicht dabei bist. Der Koran ",
-      "views": 282,
-      "reach": 221,
+      "views": 283,
+      "reach": 222,
       "likes": 6,
       "comments": 1,
       "shares": 1,
       "saved": 3,
       "total_interactions": 11,
-      "ig_reels_avg_watch_time": 9297,
-      "ig_reels_video_view_total_time": 2138325
+      "ig_reels_avg_watch_time": 9258,
+      "ig_reels_video_view_total_time": 2138797
     },
     {
       "id": "18110876663456885",
       "permalink": "https://www.instagram.com/reel/DhGWNsZhTi3/",
       "posted": "2026-12-18T18:01:06+0000",
       "caption": "Zwei aus deiner Familie reden seit Monaten nicht miteinander",
-      "views": 4374,
-      "reach": 3714,
+      "views": 4380,
+      "reach": 3720,
       "likes": 117,
       "comments": 2,
       "shares": 103,
       "saved": 74,
       "total_interactions": 311,
-      "ig_reels_avg_watch_time": 13703,
-      "ig_reels_video_view_total_time": 52332247
+      "ig_reels_avg_watch_time": 13708,
+      "ig_reels_video_view_total_time": 52407987
     },
     {
       "id": "18207403336397942",
@@ -1315,15 +1335,15 @@
       "permalink": "https://www.instagram.com/reel/Dg0mLX8gP2w/",
       "posted": "2026-12-11T20:33:53+0000",
       "caption": "Du verdienst mehr als früher. Und es reicht trotzdem nicht.\n",
-      "views": 223,
-      "reach": 179,
+      "views": 224,
+      "reach": 180,
       "likes": 2,
       "comments": 1,
       "shares": 2,
       "saved": 0,
       "total_interactions": 5,
-      "ig_reels_avg_watch_time": 4962,
-      "ig_reels_video_view_total_time": 883266
+      "ig_reels_avg_watch_time": 4936,
+      "ig_reels_video_view_total_time": 883689
     },
     {
       "id": "18114011177349548",
@@ -1390,15 +1410,15 @@
       "permalink": "https://www.instagram.com/reel/DgieBr-Rcsc/",
       "posted": "2026-12-04T19:36:22+0000",
       "caption": "Jemand macht dich wütend. Und du schluckst es runter.\n\nDer K",
-      "views": 1737,
-      "reach": 1454,
+      "views": 1738,
+      "reach": 1456,
       "likes": 84,
       "comments": 2,
       "shares": 19,
       "saved": 28,
       "total_interactions": 135,
-      "ig_reels_avg_watch_time": 10788,
-      "ig_reels_video_view_total_time": 16172249
+      "ig_reels_avg_watch_time": 10783,
+      "ig_reels_video_view_total_time": 16174533
     },
     {
       "id": "17991153725881277",
@@ -1429,29 +1449,14 @@
       "total_interactions": 549,
       "ig_reels_avg_watch_time": 17313,
       "ig_reels_video_view_total_time": 124463252
-    },
-    {
-      "id": "18187161787437857",
-      "permalink": "https://www.instagram.com/reel/DgS68K1hugG/",
-      "posted": "2026-11-28T18:41:10+0000",
-      "caption": "undefined",
-      "views": 111,
-      "reach": 103,
-      "likes": 0,
-      "comments": 1,
-      "shares": 0,
-      "saved": 0,
-      "total_interactions": 1,
-      "ig_reels_avg_watch_time": 3862,
-      "ig_reels_video_view_total_time": 405572
     }
   ],
   "konto_tag": {
-    "reach": 1661,
-    "profile_views": 10,
-    "accounts_engaged": 89,
-    "total_interactions": 107,
-    "at": "2026-12-24T16:24:07.196Z"
+    "reach": 1865,
+    "profile_views": 13,
+    "accounts_engaged": 94,
+    "total_interactions": 113,
+    "at": "2026-12-24T21:28:06.076Z"
   },
   "trichter": [
     {
@@ -1973,6 +1978,14 @@
       "profile_views": 10,
       "accounts_engaged": 89,
       "total_interactions": 107
+    },
+    {
+      "at": "2026-12-24T21:28:06.076Z",
+      "followers": 1467,
+      "reach": 1865,
+      "profile_views": 13,
+      "accounts_engaged": 94,
+      "total_interactions": 113
     }
   ]
 }
