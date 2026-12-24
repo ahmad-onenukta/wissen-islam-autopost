@@ -1064,5 +1064,24 @@
         "video_id": "LrtF1JOkSSM"
       }
     }
+  },
+  {
+    "id": "076",
+    "brand": "nurwissen",
+    "file": "nurwissen-076-vors-tze.mp4",
+    "media_id": "17889046977523410",
+    "posted_at": "2026-12-24T18:00:08.884Z",
+    "trial": false,
+    "cover": true,
+    "results": {
+      "instagram": {
+        "media_id": "17889046977523410",
+        "trial": false,
+        "cover": true
+      },
+      "youtube": {
+        "video_id": "wVoThaairHw"
+      }
+    }
   }
 ]

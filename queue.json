@@ -1668,14 +1668,28 @@
     "brand": "nurwissen",
     "file": "nurwissen-076-vors-tze.mp4",
     "publish_at": "2026-12-24T18:00:00.000Z",
-    "status": "ready",
+    "status": "posted",
     "targets": [
       "instagram",
       "youtube"
     ],
     "caption": "Du schreibst dir die Liste jedes Jahr neu. Jedes Jahr hält sie bis Februar.\n\nDass die Liste jedes Jahr bis Februar hält, liegt nicht an der Disziplin, sondern an der Reihenfolge:\n\n„Gott ändert nicht den Zustand eines Volkes, bis sie ändern, was in ihnen ist.\" (13:11, andere Zählung 13:12)\n\nNicht, was sie machen — was in ihnen ist. Ein Vorsatz ändert das Verhalten, der Vers meint das Davor. Deshalb fangen Listen am falschen Ende an.\n\nUnd der Vers spricht von einem Volk, nicht von einem Einzelnen: die einen lesen darin fang bei dir an, die anderen fangt gemeinsam an.\n\nDu schreibst dir die Liste jedes Jahr neu. Was stand letztes Jahr drauf?\n\nHier gibt es jeden Abend einen Vers mit Quelle und Zählung — @nurwissen_official\n\nQuellen: Koran 13:11 (andere Zählung 13:12)\n\n#islam #koran #muslim #wissen #deutsch",
     "first_comment": "Der Vers spricht von einem Volk, nicht von einem Einzelnen — fang bei dir an, oder fangt gemeinsam an? Was stand letztes Jahr auf deiner Liste?",
-    "thumb_offset": 4500
+    "thumb_offset": 4500,
+    "results": {
+      "instagram": {
+        "media_id": "17889046977523410",
+        "trial": false,
+        "cover": true
+      },
+      "youtube": {
+        "video_id": "wVoThaairHw"
+      }
+    },
+    "media_id": "17889046977523410",
+    "first_comment_id": "18475939435142138",
+    "youtube_id": "wVoThaairHw",
+    "posted_at": "2026-12-24T18:00:08.884Z"
   },
   {
     "id": "077",
