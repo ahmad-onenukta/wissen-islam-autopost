@@ -1069,6 +1069,11 @@
       "at": "2026-12-25T01:44:14.207Z",
       "followers": 1467,
       "views_total": 24436
+    },
+    {
+      "at": "2026-12-25T08:54:40.325Z",
+      "followers": 1467,
+      "views_total": 24451
     }
   ],
   "account": {
@@ -1077,7 +1082,7 @@
     "follows_count": 0,
     "media_count": 70,
     "id": "28768435396155579",
-    "at": "2026-12-25T01:44:14.207Z"
+    "at": "2026-12-25T08:54:40.325Z"
   },
   "reels": [
     {
@@ -1085,30 +1090,30 @@
       "permalink": "https://www.instagram.com/reel/DhVy-xBgFfJ/",
       "posted": "2026-12-24T18:01:02+0000",
       "caption": "Du schreibst dir die Liste jedes Jahr neu. Jedes Jahr hält s",
-      "views": 166,
-      "reach": 136,
+      "views": 167,
+      "reach": 137,
       "likes": 1,
       "comments": 1,
       "shares": 0,
       "saved": 0,
       "total_interactions": 2,
-      "ig_reels_avg_watch_time": 2567,
-      "ig_reels_video_view_total_time": 346635
+      "ig_reels_avg_watch_time": 2577,
+      "ig_reels_video_view_total_time": 350567
     },
     {
       "id": "18003433089029100",
       "permalink": "https://www.instagram.com/reel/DhVcwGFvH4_/",
       "posted": "2026-12-24T14:46:48+0000",
       "caption": "Jemand fragt dich, wie dein Jahr war. Du zählst auf, und es ",
-      "views": 165,
-      "reach": 129,
+      "views": 174,
+      "reach": 133,
       "likes": 0,
       "comments": 1,
       "shares": 0,
       "saved": 0,
       "total_interactions": 1,
-      "ig_reels_avg_watch_time": 4447,
-      "ig_reels_video_view_total_time": 587092
+      "ig_reels_avg_watch_time": 4474,
+      "ig_reels_video_view_total_time": 604043
     },
     {
       "id": "17928259218451698",
@@ -1130,15 +1135,15 @@
       "permalink": "https://www.instagram.com/reel/DhS35i1B6ml/",
       "posted": "2026-12-23T14:46:08+0000",
       "caption": "Jemand sagt dir etwas zu und hält es nicht. Der Koran zählt ",
-      "views": 1291,
+      "views": 1292,
       "reach": 1117,
       "likes": 44,
       "comments": 1,
       "shares": 7,
       "saved": 22,
       "total_interactions": 78,
-      "ig_reels_avg_watch_time": 31320,
-      "ig_reels_video_view_total_time": 35267321
+      "ig_reels_avg_watch_time": 31294,
+      "ig_reels_video_view_total_time": 35268978
     },
     {
       "id": "17999377788085328",
@@ -1280,15 +1285,15 @@
       "permalink": "https://www.instagram.com/reel/DhGWNsZhTi3/",
       "posted": "2026-12-18T18:01:06+0000",
       "caption": "Zwei aus deiner Familie reden seit Monaten nicht miteinander",
-      "views": 4388,
+      "views": 4391,
       "reach": 3726,
       "likes": 118,
       "comments": 2,
       "shares": 103,
       "saved": 74,
       "total_interactions": 312,
-      "ig_reels_avg_watch_time": 13710,
-      "ig_reels_video_view_total_time": 52510310
+      "ig_reels_avg_watch_time": 13704,
+      "ig_reels_video_view_total_time": 52516813
     },
     {
       "id": "18207403336397942",
@@ -1445,23 +1450,23 @@
       "permalink": "https://www.instagram.com/reel/DgZGjXfBawm/",
       "posted": "2026-12-01T04:18:21+0000",
       "caption": "Du hast jemandem Geld geliehen. Und er zahlt nicht zurück.\n\n",
-      "views": 8682,
+      "views": 8683,
       "reach": 7221,
       "likes": 285,
       "comments": 3,
       "shares": 139,
       "saved": 108,
       "total_interactions": 549,
-      "ig_reels_avg_watch_time": 17312,
-      "ig_reels_video_view_total_time": 124479869
+      "ig_reels_avg_watch_time": 17310,
+      "ig_reels_video_view_total_time": 124481514
     }
   ],
   "konto_tag": {
-    "reach": 1969,
-    "profile_views": 15,
-    "accounts_engaged": 99,
-    "total_interactions": 122,
-    "at": "2026-12-25T01:44:14.207Z"
+    "reach": 643,
+    "profile_views": 6,
+    "accounts_engaged": 18,
+    "total_interactions": 26,
+    "at": "2026-12-25T08:54:40.325Z"
   },
   "trichter": [
     {
@@ -1999,6 +2004,14 @@
       "profile_views": 15,
       "accounts_engaged": 99,
       "total_interactions": 122
+    },
+    {
+      "at": "2026-12-25T08:54:40.325Z",
+      "followers": 1467,
+      "reach": 643,
+      "profile_views": 6,
+      "accounts_engaged": 18,
+      "total_interactions": 26
     }
   ]
 }
