@@ -1083,5 +1083,24 @@
         "video_id": "wVoThaairHw"
       }
     }
+  },
+  {
+    "id": "077",
+    "brand": "nurwissen",
+    "file": "nurwissen-077-diskussion.mp4",
+    "media_id": "18091872446687439",
+    "posted_at": "2026-12-25T14:45:14.311Z",
+    "trial": false,
+    "cover": false,
+    "results": {
+      "instagram": {
+        "media_id": "18091872446687439",
+        "trial": false,
+        "cover": false
+      },
+      "youtube": {
+        "video_id": "p64dzqCEOwk"
+      }
+    }
   }
 ]
