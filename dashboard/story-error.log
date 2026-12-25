@@ -1,4 +1,4 @@
-== story 2026-11-15T19:01:02.679Z ==
+== story 2026-12-25T19:00:24.053Z ==
 Error: Instagram meldet ERROR beim Verarbeiten
     at file:///home/runner/work/wissen-islam-autopost/wissen-islam-autopost/scripts/story.mjs:104:43
     at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
