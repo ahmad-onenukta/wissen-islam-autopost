@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T10:05:41.431Z",
+  "generated_at": "2026-12-27T16:56:56.350Z",
   "brands": [
     {
       "slug": "nurwissen",
@@ -20,7 +20,7 @@
         "facebook": ""
       },
       "voice": "robert",
-      "followers": 1464,
+      "followers": 1463,
       "counts": {
         "script": 1,
         "checked": 0,
@@ -33,7 +33,7 @@
       },
       "runway_days": 0,
       "next": null,
-      "views_total": 15770,
+      "views_total": 15782,
       "avg_views": 686,
       "engagement_rate": 5.6
     }
@@ -2248,7 +2248,7 @@
         "likes": 35,
         "comments": 1,
         "shares": 2,
-        "saved": 16
+        "saved": 15
       },
       "order_rank": 999
     },
@@ -2673,8 +2673,8 @@
       "media_id": "18207403336397942",
       "permalink": "https://www.instagram.com/reel/DhF48Zzh-5Q/",
       "metrics": {
-        "views": 208,
-        "reach": 168,
+        "views": 210,
+        "reach": 169,
         "likes": 1,
         "comments": 1,
         "shares": 1,
@@ -2727,8 +2727,8 @@
       "media_id": "18118807328273595",
       "permalink": "https://www.instagram.com/reel/DhDW1lptf0X/",
       "metrics": {
-        "views": 1390,
-        "reach": 1108,
+        "views": 1392,
+        "reach": 1110,
         "likes": 10,
         "comments": 2,
         "shares": 4,
@@ -2781,8 +2781,8 @@
       "media_id": "18110876663456885",
       "permalink": "https://www.instagram.com/reel/DhGWNsZhTi3/",
       "metrics": {
-        "views": 4406,
-        "reach": 3732,
+        "views": 4408,
+        "reach": 3739,
         "likes": 118,
         "comments": 2,
         "shares": 104,
@@ -3052,7 +3052,7 @@
       "permalink": "https://www.instagram.com/reel/DhQpaLhhZel/",
       "metrics": {
         "views": 218,
-        "reach": 163,
+        "reach": 164,
         "likes": 4,
         "comments": 1,
         "shares": 0,
@@ -3105,8 +3105,8 @@
       "media_id": "17961802452301972",
       "permalink": "https://www.instagram.com/reel/DhS35i1B6ml/",
       "metrics": {
-        "views": 1315,
-        "reach": 1129,
+        "views": 1317,
+        "reach": 1131,
         "likes": 44,
         "comments": 1,
         "shares": 7,
@@ -3321,7 +3321,7 @@
       "media_id": "17889046977523410",
       "permalink": "https://www.instagram.com/reel/DhVy-xBgFfJ/",
       "metrics": {
-        "views": 200,
+        "views": 201,
         "reach": 156,
         "likes": 1,
         "comments": 1,
@@ -3375,8 +3375,8 @@
       "media_id": "18091872446687439",
       "permalink": "https://www.instagram.com/reel/DhYBd03TZvk/",
       "metrics": {
-        "views": 203,
-        "reach": 157,
+        "views": 206,
+        "reach": 159,
         "likes": 0,
         "comments": 1,
         "shares": 0,
@@ -3442,18 +3442,13 @@
   "stats": {
     "account": {
       "username": "nurwissen_official",
-      "followers_count": 1464,
+      "followers_count": 1463,
       "follows_count": 0,
       "media_count": 71,
       "id": "28768435396155579",
-      "at": "2026-12-27T10:05:30.526Z"
+      "at": "2026-12-27T16:56:39.524Z"
     },
     "history": [
-      {
-        "at": "2026-10-25T20:53:12.886Z",
-        "followers": 446,
-        "views_total": 103584
-      },
       {
         "at": "2026-10-26T00:24:29.730Z",
         "followers": 457,
@@ -4448,6 +4443,11 @@
         "at": "2026-12-27T10:05:30.526Z",
         "followers": 1464,
         "views_total": 16217
+      },
+      {
+        "at": "2026-12-27T16:56:39.524Z",
+        "followers": 1463,
+        "views_total": 16229
       }
     ],
     "reels": [
@@ -4456,30 +4456,30 @@
         "permalink": "https://www.instagram.com/reel/DhYBd03TZvk/",
         "posted": "2026-12-25T14:46:08+0000",
         "caption": "Du kommst rein, und im Wohnzimmer steht ein Tannenbaum. Niem",
-        "views": 203,
-        "reach": 157,
+        "views": 206,
+        "reach": 159,
         "likes": 0,
         "comments": 1,
         "shares": 0,
         "saved": 0,
         "total_interactions": 1,
-        "ig_reels_avg_watch_time": 7857,
-        "ig_reels_video_view_total_time": 1233630
+        "ig_reels_avg_watch_time": 7908,
+        "ig_reels_video_view_total_time": 1257525
       },
       {
         "id": "17889046977523410",
         "permalink": "https://www.instagram.com/reel/DhVy-xBgFfJ/",
         "posted": "2026-12-24T18:01:02+0000",
         "caption": "Du schreibst dir die Liste jedes Jahr neu. Jedes Jahr hält s",
-        "views": 200,
+        "views": 201,
         "reach": 156,
         "likes": 1,
         "comments": 1,
         "shares": 0,
         "saved": 0,
         "total_interactions": 2,
-        "ig_reels_avg_watch_time": 3232,
-        "ig_reels_video_view_total_time": 507580
+        "ig_reels_avg_watch_time": 3274,
+        "ig_reels_video_view_total_time": 517391
       },
       {
         "id": "18003433089029100",
@@ -4516,15 +4516,15 @@
         "permalink": "https://www.instagram.com/reel/DhS35i1B6ml/",
         "posted": "2026-12-23T14:46:08+0000",
         "caption": "Jemand sagt dir etwas zu und hält es nicht. Der Koran zählt ",
-        "views": 1315,
-        "reach": 1129,
+        "views": 1317,
+        "reach": 1131,
         "likes": 44,
         "comments": 1,
         "shares": 7,
         "saved": 22,
         "total_interactions": 78,
-        "ig_reels_avg_watch_time": 30901,
-        "ig_reels_video_view_total_time": 35444546
+        "ig_reels_avg_watch_time": 30875,
+        "ig_reels_video_view_total_time": 35445249
       },
       {
         "id": "17999377788085328",
@@ -4532,7 +4532,7 @@
         "posted": "2026-12-22T18:01:05+0000",
         "caption": "In eurer Gruppe hat jeder einen Spitznamen. Der Koran verbie",
         "views": 218,
-        "reach": 163,
+        "reach": 164,
         "likes": 4,
         "comments": 1,
         "shares": 0,
@@ -4666,30 +4666,30 @@
         "permalink": "https://www.instagram.com/reel/DhGWNsZhTi3/",
         "posted": "2026-12-18T18:01:06+0000",
         "caption": "Zwei aus deiner Familie reden seit Monaten nicht miteinander",
-        "views": 4406,
-        "reach": 3732,
+        "views": 4408,
+        "reach": 3739,
         "likes": 118,
         "comments": 2,
         "shares": 104,
         "saved": 73,
         "total_interactions": 312,
-        "ig_reels_avg_watch_time": 13686,
-        "ig_reels_video_view_total_time": 52626109
+        "ig_reels_avg_watch_time": 13688,
+        "ig_reels_video_view_total_time": 52647778
       },
       {
         "id": "18207403336397942",
         "permalink": "https://www.instagram.com/reel/DhF48Zzh-5Q/",
         "posted": "2026-12-18T13:45:09+0000",
         "caption": "Du schaffst dein Pensum nicht mehr. Der Koran kennt dafür ei",
-        "views": 208,
-        "reach": 168,
+        "views": 210,
+        "reach": 169,
         "likes": 1,
         "comments": 1,
         "shares": 1,
         "saved": 1,
         "total_interactions": 4,
-        "ig_reels_avg_watch_time": 6404,
-        "ig_reels_video_view_total_time": 1082423
+        "ig_reels_avg_watch_time": 6678,
+        "ig_reels_video_view_total_time": 1135282
       },
       {
         "id": "18104364158435751",
@@ -4711,15 +4711,15 @@
         "permalink": "https://www.instagram.com/reel/DhDW1lptf0X/",
         "posted": "2026-12-17T14:08:58+0000",
         "caption": "Dein Bruder will das Erbe aufteilen, wie er es für gerecht h",
-        "views": 1390,
-        "reach": 1108,
+        "views": 1392,
+        "reach": 1110,
         "likes": 10,
         "comments": 2,
         "shares": 4,
         "saved": 13,
         "total_interactions": 30,
-        "ig_reels_avg_watch_time": 15060,
-        "ig_reels_video_view_total_time": 17259820
+        "ig_reels_avg_watch_time": 15056,
+        "ig_reels_video_view_total_time": 17269486
       },
       {
         "id": "18132129269477845",
@@ -4821,8 +4821,8 @@
         "likes": 35,
         "comments": 1,
         "shares": 2,
-        "saved": 16,
-        "total_interactions": 56,
+        "saved": 15,
+        "total_interactions": 55,
         "ig_reels_avg_watch_time": 16793,
         "ig_reels_video_view_total_time": 20823692
       }
@@ -4891,8 +4891,8 @@
   "health": {
     "min_runway": 3,
     "last_post": "2026-12-25T14:45:14.311Z",
-    "last_post_hours": 43,
-    "last_engage": "2026-12-27T10:05:30.526Z",
+    "last_post_hours": 50,
+    "last_engage": "2026-12-27T16:56:39.524Z",
     "last_engage_hours": 0,
     "scripts_total": 72,
     "videos_ready": 0,
@@ -4905,7 +4905,7 @@
       },
       {
         "level": "error",
-        "text": "Letzter Post vor 43 h – Posting-Workflow pruefen.",
+        "text": "Letzter Post vor 50 h – Posting-Workflow pruefen.",
         "action": "actions"
       },
       {
