@@ -1724,14 +1724,28 @@
     "brand": "nurwissen",
     "file": "nurwissen-079-geld.mp4",
     "publish_at": "2026-12-28T18:00:00.000Z",
-    "status": "ready",
+    "status": "posted",
     "targets": [
       "instagram",
       "youtube"
     ],
     "caption": "Du leihst dir Geld und gibst etwas als Pfand. Die Rollen sind dabei vertauscht.\n\nMan denkt, ein Pfand sichert den Geldgeber. Der Vers spricht von seiner Pflicht:\n\n„Wenn einer dem anderen vertraut, soll der, dem vertraut wurde, das Anvertraute zurückgeben.\" (2:283, andere Zählung 2:284)\n\nDas Pfand ist kein Besitz, es ist etwas Anvertrautes. Wer es behält, obwohl die Schuld bezahlt ist, hat nicht gesichert, sondern genommen.\n\nDu leihst dir Geld und gibst etwas als Pfand. Was hast du damals hinterlegt?\n\nHier gibt es jeden Abend einen Vers mit Quelle und Zählung — @nurwissen_official\n\nQuellen: Koran 2:283 (andere Zählung 2:284)\n\n#islam #koran #muslim #wissen #deutsch",
     "first_comment": "Das Pfand ist kein Besitz, sondern etwas Anvertrautes. Was hast du schon mal hinterlegt?",
-    "thumb_offset": 4500
+    "thumb_offset": 4500,
+    "results": {
+      "instagram": {
+        "media_id": "18008049503800564",
+        "trial": false,
+        "cover": true
+      },
+      "youtube": {
+        "video_id": "xEyeooHahuU"
+      }
+    },
+    "media_id": "18008049503800564",
+    "first_comment_id": "18214205746369977",
+    "youtube_id": "xEyeooHahuU",
+    "posted_at": "2026-12-28T21:21:18.105Z"
   },
   {
     "id": "080",
