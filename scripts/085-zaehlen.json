@@ -1,0 +1,73 @@
+{
+  "id": "085",
+  "thema": "Geld",
+  "title": "Drei Verse über einen Mann, der jeden Abend sein Geld zählt",
+  "hook": "Du schaust jeden Abend auf dein Konto. Genau dieser Mensch steht im Koran.",
+  "appeal": "Du schaust jeden Abend auf dein Konto. Wie oft am Tag schaust du nach?",
+  "caption": "Du schaust jeden Abend auf dein Konto. Genau dieser Mensch steht im Koran.\n\nDer Koran beschreibt diesen Menschen in einer Sure mit neun Versen, und der zweite trifft sofort:\n\n„Der Vermögen sammelt und es immer wieder zählt.\" (104:2, andere Zählung 104:3)\n\nDas Zählen ist hier kein Überblick, sondern ein Verhältnis. Der Vers davor nennt den Grund: es beginnt mit dem Reden über andere. Lästern und Zählen stehen nebeneinander — beides misst, wer mehr hat.\n\nDu schaust jeden Abend auf dein Konto. Wie oft am Tag schaust du nach?\n\nHier gibt es jeden Abend einen Vers mit Quelle und Zählung — @nurwissen_official\n\nQuellen: Koran 104:1-2 (andere Zählung 104:2-3)\n\n#islam #koran #muslim #wissen #deutsch",
+  "first_comment": "Lästern und Zählen stehen im selben Abschnitt — beides misst, wer mehr hat. Wie oft schaust du nach?",
+  "thumb_offset": 4500,
+  "vo_full": "Du schaust jeden Abend auf dein Konto. Genau dieser Mensch steht im Koran. [pause] In einer Sure mit nur neun Versen. Und der zweite trifft sofort. [pause] Sure hundertvier, Vers zwei. Der Vermögen sammelt und es immer wieder zählt. [pause] Das Zählen ist hier kein Überblick. Es ist ein Verhältnis. [pause] Und der Vers davor nennt den Grund. Es beginnt mit dem Reden über andere. [pause] Lästern und Zählen stehen nebeneinander. Beides misst, wer mehr hat. [pause] Deshalb endet die Sure nicht mit Armut. Sie endet mit etwas, das sich schließt. [pause] Du schaust jeden Abend auf dein Konto. Wie oft am Tag schaust du nach?",
+  "sources": [
+    "Koran 104:1-2 (andere Zählung 104:2-3)"
+  ],
+  "blocks": [
+    {
+      "top": "Du schaust jeden Abend auf dein *Konto*.",
+      "big": "Genau dieser Mensch steht im *Koran*.",
+      "visual": "none"
+    },
+    {
+      "top": "In einer Sure mit nur neun *Versen*.",
+      "big": "Und der zweite trifft *sofort*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Sure hundertvier, Vers *zwei*.",
+      "big": "Der Vermögen sammelt und es immer wieder *zählt*.",
+      "visual": "ayah",
+      "ar": "*ٱلَّذِى جَمَعَ مَالًا وَعَدَّدَهُۥ*",
+      "de": "Der Vermögen sammelt und es immer wieder zählt.",
+      "ref": "SURE 104 · VERS 2"
+    },
+    {
+      "top": "Das Zählen ist hier kein *Überblick*.",
+      "big": "Es ist ein *Verhältnis*.",
+      "visual": "slider"
+    },
+    {
+      "top": "Und der Vers davor nennt den *Grund*.",
+      "big": "Es beginnt mit dem Reden über *andere*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Lästern und Zählen stehen *nebeneinander*.",
+      "big": "Beides misst, wer mehr *hat*.",
+      "visual": "slider"
+    },
+    {
+      "top": "Deshalb endet die Sure nicht mit *Armut*.",
+      "big": "Sie endet mit etwas, das sich *schließt*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Du schaust jeden Abend auf dein Konto.",
+      "big": "Wie oft am Tag schaust du *nach*?",
+      "visual": "question"
+    },
+    {
+      "top": "",
+      "big": "",
+      "visual": "sources",
+      "sources": [
+        "Koran 104:1-2 (andere Zählung 104:2-3)"
+      ]
+    }
+  ],
+  "handle": "@nurwissen_official",
+  "theme": "dark",
+  "captions": false,
+  "variant": "A-essay-wordsync",
+  "align": "left",
+  "voice": "robert"
+}

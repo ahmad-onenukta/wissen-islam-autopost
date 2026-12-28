@@ -1,0 +1,73 @@
+{
+  "id": "084",
+  "thema": "Geld",
+  "title": "Der Koran unterscheidet beim Sparen zwischen zwei Dingen",
+  "hook": "Du legst Geld zurück und rührst es nicht an. Dabei geht es um zwei verschiedene Dinge.",
+  "appeal": "Du legst Geld zurück und rührst es nicht an. Wann ist zuletzt etwas hinausgegangen?",
+  "caption": "Du legst Geld zurück und rührst es nicht an. Dabei geht es um zwei verschiedene Dinge.\n\nDer Koran unterscheidet beim Sparen zwei Dinge. Sparen ist nicht das Problem — das Wort im Vers heißt horten:\n\n„Und die Gold und Silber horten und es nicht auf dem Weg Gottes ausgeben.\" (9:34, andere Zählung 9:35)\n\nDer Vers hat zwei Hälften, und nur zusammen ergeben sie den Vorwurf. Deshalb kennt der Koran auch das Vorsorgen: Josef legt sieben Jahre zurück. Der Unterschied liegt nicht in der Summe, sondern darin, ob etwas hinausgeht.\n\nDu legst Geld zurück und rührst es nicht an. Wann ist zuletzt etwas hinausgegangen?\n\nHier gibt es jeden Abend einen Vers mit Quelle und Zählung — @nurwissen_official\n\nQuellen: Koran 9:34 (andere Zählung 9:35)\n\n#islam #koran #muslim #wissen #deutsch",
+  "first_comment": "Der Vorwurf hat zwei Hälften: horten UND nicht ausgeben. Rücklage allein steht da nicht.",
+  "thumb_offset": 4500,
+  "vo_full": "Du legst Geld zurück und rührst es nicht an. Dabei geht es um zwei verschiedene Dinge. [pause] Sparen ist nicht das Problem. Das Wort im Vers heißt horten. [pause] Sure neun, Vers vierunddreißig. Die Gold und Silber horten und nicht ausgeben. [pause] Der Vers hat zwei Hälften. Horten und nicht ausgeben. [pause] Nur zusammen ergeben sie den Vorwurf. Rücklage allein steht da nicht. [pause] Deshalb kennt der Koran auch das Vorsorgen. Josef legt sieben Jahre zurück. [pause] Der Unterschied liegt nicht in der Summe. Er liegt darin, ob etwas hinausgeht. [pause] Du legst Geld zurück und rührst es nicht an. Wann ist zuletzt etwas hinausgegangen?",
+  "sources": [
+    "Koran 9:34 (andere Zählung 9:35)"
+  ],
+  "blocks": [
+    {
+      "top": "Du legst Geld zurück und rührst es nicht *an*.",
+      "big": "Dabei geht es um zwei verschiedene *Dinge*.",
+      "visual": "none"
+    },
+    {
+      "top": "Sparen ist nicht das *Problem*.",
+      "big": "Das Wort im Vers heißt *horten*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Sure neun, Vers *vierunddreißig*.",
+      "big": "Die Gold und Silber horten und nicht *ausgeben*.",
+      "visual": "ayah",
+      "ar": "*وَٱلَّذِينَ يَكْنِزُونَ ٱلذَّهَبَ وَٱلْفِضَّةَ وَلَا يُنفِقُونَهَا فِى سَبِيلِ ٱللَّهِ*",
+      "de": "Und die Gold und Silber horten und es nicht auf dem Weg Gottes ausgeben.",
+      "ref": "SURE 9 · VERS 34"
+    },
+    {
+      "top": "Der Vers hat zwei *Hälften*.",
+      "big": "Horten *und* nicht ausgeben.",
+      "visual": "slider"
+    },
+    {
+      "top": "Nur zusammen ergeben sie den *Vorwurf*.",
+      "big": "Rücklage allein steht da *nicht*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Deshalb kennt der Koran auch das *Vorsorgen*.",
+      "big": "Josef legt sieben Jahre *zurück*.",
+      "visual": "slider"
+    },
+    {
+      "top": "Der Unterschied liegt nicht in der *Summe*.",
+      "big": "Er liegt darin, ob etwas *hinausgeht*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Du legst Geld zurück und rührst es nicht an.",
+      "big": "Wann ist zuletzt etwas *hinausgegangen*?",
+      "visual": "question"
+    },
+    {
+      "top": "",
+      "big": "",
+      "visual": "sources",
+      "sources": [
+        "Koran 9:34 (andere Zählung 9:35)"
+      ]
+    }
+  ],
+  "handle": "@nurwissen_official",
+  "theme": "dark",
+  "captions": false,
+  "variant": "A-essay-wordsync",
+  "align": "left",
+  "voice": "robert"
+}

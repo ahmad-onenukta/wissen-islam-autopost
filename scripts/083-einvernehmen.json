@@ -1,0 +1,73 @@
+{
+  "id": "083",
+  "thema": "Geld",
+  "title": "Ein Kauf ist laut diesem Vers nur gültig, wenn beide ihn wirklich wollten",
+  "hook": "Jemand hat dir etwas verkauft, was du nicht wolltest. Dafür gibt es eine Bedingung.",
+  "appeal": "Jemand hat dir etwas verkauft, was du nicht wolltest. Warst du damals zufrieden?",
+  "caption": "Jemand hat dir etwas verkauft, was du nicht wolltest. Dafür gibt es eine Bedingung.\n\nDer Koran kennt für einen Kauf eine Bedingung, die weder Preis noch Vertrag ist:\n\n„Es sei denn, es ist ein Handel in gegenseitigem Einvernehmen.\" (4:29, andere Zählung 4:30)\n\nDas Wort kommt von zufrieden, nicht von zugestimmt. Wer unter Druck zustimmt, stimmt zu — zufrieden ist er nicht. Davor steht das Verbot, zu Unrecht zu nehmen; der Handel ist die Ausnahme davon.\n\nJemand hat dir etwas verkauft, was du nicht wolltest. Warst du damals zufrieden?\n\nHier gibt es jeden Abend einen Vers mit Quelle und Zählung — @nurwissen_official\n\nQuellen: Koran 4:29 (andere Zählung 4:30)\n\n#islam #koran #muslim #wissen #deutsch",
+  "first_comment": "Das Wort kommt von zufrieden, nicht von zugestimmt. Warst du bei deinem letzten Kauf zufrieden?",
+  "thumb_offset": 4500,
+  "vo_full": "Jemand hat dir etwas verkauft, was du nicht wolltest. Dafür gibt es eine Bedingung. [pause] Nicht Preis, nicht Vertrag. Gegenseitiges Einvernehmen. [pause] Sure vier, Vers neunundzwanzig. Es sei denn, es ist Handel in gegenseitigem Einvernehmen. [pause] Das Wort kommt von zufrieden. Nicht von zugestimmt. [pause] Wer unter Druck zustimmt, stimmt zu. Zufrieden ist er nicht. [pause] Deshalb steht davor das Verbot, zu Unrecht zu nehmen. Der Handel ist die Ausnahme davon. [pause] Ein Kauf ist also keine Unterschrift. Er ist ein Zustand bei beiden. [pause] Jemand hat dir etwas verkauft, was du nicht wolltest. Warst du damals zufrieden?",
+  "sources": [
+    "Koran 4:29 (andere Zählung 4:30)"
+  ],
+  "blocks": [
+    {
+      "top": "Jemand hat dir etwas verkauft, was du nicht *wolltest*.",
+      "big": "Dafür gibt es eine *Bedingung*.",
+      "visual": "none"
+    },
+    {
+      "top": "Nicht Preis, nicht *Vertrag*.",
+      "big": "Gegenseitiges *Einvernehmen*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Sure vier, Vers *neunundzwanzig*.",
+      "big": "Es sei denn, es ist Handel in gegenseitigem *Einvernehmen*.",
+      "visual": "ayah",
+      "ar": "*إِلَّآ أَن تَكُونَ تِجَـٰرَةً عَن تَرَاضٍ مِّنكُمْ*",
+      "de": "Es sei denn, es ist ein Handel in gegenseitigem Einvernehmen.",
+      "ref": "SURE 4 · VERS 29"
+    },
+    {
+      "top": "Das Wort kommt von *zufrieden*.",
+      "big": "Nicht von *zugestimmt*.",
+      "visual": "slider"
+    },
+    {
+      "top": "Wer unter Druck zustimmt, stimmt *zu*.",
+      "big": "Zufrieden ist er *nicht*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Deshalb steht davor das Verbot, zu Unrecht zu *nehmen*.",
+      "big": "Der Handel ist die *Ausnahme* davon.",
+      "visual": "slider"
+    },
+    {
+      "top": "Ein Kauf ist also keine *Unterschrift*.",
+      "big": "Er ist ein *Zustand* bei beiden.",
+      "visual": "compare"
+    },
+    {
+      "top": "Jemand hat dir etwas verkauft, was du nicht wolltest.",
+      "big": "Warst du damals *zufrieden*?",
+      "visual": "question"
+    },
+    {
+      "top": "",
+      "big": "",
+      "visual": "sources",
+      "sources": [
+        "Koran 4:29 (andere Zählung 4:30)"
+      ]
+    }
+  ],
+  "handle": "@nurwissen_official",
+  "theme": "dark",
+  "captions": false,
+  "variant": "A-essay-wordsync",
+  "align": "left",
+  "voice": "robert"
+}

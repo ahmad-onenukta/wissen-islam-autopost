@@ -1,0 +1,73 @@
+{
+  "id": "081",
+  "thema": "Geld",
+  "title": "Was der Koran über verwaltetes Geld von Kindern sagt, ist unmissverständlich",
+  "hook": "In der Familie verwaltet jemand das Geld eines Kindes. Dafür gibt es ein Bild, das bleibt.",
+  "appeal": "In der Familie verwaltet jemand das Geld eines Kindes. Wer rechnet bei euch ab?",
+  "caption": "In der Familie verwaltet jemand das Geld eines Kindes. Dafür gibt es ein Bild, das bleibt.\n\nDer Koran formuliert hier kein Verbot und keine Strafandrohung, sondern eine Beschreibung:\n\n„Die das Gut der Waisen zu Unrecht verzehren.\" (4:10, andere Zählung 4:11)\n\nWeiter heißt es: sie verzehren Feuer — nicht später, sondern jetzt. Und verzehren meint nicht stehlen, sondern verbrauchen: auch das langsame Aufbrauchen, ein Teil hier, ein Teil dort.\n\nIn der Familie verwaltet jemand das Geld eines Kindes. Wer rechnet bei euch ab?\n\nHier gibt es jeden Abend einen Vers mit Quelle und Zählung — @nurwissen_official\n\nQuellen: Koran 4:10 (andere Zählung 4:11)\n\n#islam #koran #muslim #wissen #deutsch",
+  "first_comment": "Verzehren meint nicht stehlen, sondern verbrauchen — auch das langsame Aufbrauchen. Wer rechnet bei euch ab?",
+  "thumb_offset": 4500,
+  "vo_full": "In der Familie verwaltet jemand das Geld eines Kindes. Dafür gibt es ein Bild, das bleibt. [pause] Kein Verbot, keine Strafandrohung. Eine Beschreibung. [pause] Sure vier, Vers zehn. Die das Gut der Waisen zu Unrecht verzehren. [pause] Weiter heißt es: sie verzehren Feuer. Nicht später, sondern jetzt. [pause] Das Wort verzehren meint nicht stehlen. Es meint verbrauchen. [pause] Also auch das langsame Aufbrauchen. Ein Teil hier, ein Teil dort. [pause] Deshalb steht im selben Abschnitt eine Pflicht. Abrechnen, sobald das Kind erwachsen ist. [pause] In der Familie verwaltet jemand das Geld eines Kindes. Wer rechnet bei euch ab?",
+  "sources": [
+    "Koran 4:10 (andere Zählung 4:11)"
+  ],
+  "blocks": [
+    {
+      "top": "In der Familie verwaltet jemand das Geld eines *Kindes*.",
+      "big": "Dafür gibt es ein Bild, das *bleibt*.",
+      "visual": "none"
+    },
+    {
+      "top": "Kein Verbot, keine *Strafandrohung*.",
+      "big": "Eine *Beschreibung*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Sure vier, Vers *zehn*.",
+      "big": "Die das Gut der Waisen zu Unrecht *verzehren*.",
+      "visual": "ayah",
+      "ar": "*إِنَّ ٱلَّذِينَ يَأْكُلُونَ أَمْوَٰلَ ٱلْيَتَـٰمَىٰ ظُلْمًا*",
+      "de": "Die das Gut der Waisen zu Unrecht verzehren.",
+      "ref": "SURE 4 · VERS 10"
+    },
+    {
+      "top": "Weiter heißt es: sie verzehren *Feuer*.",
+      "big": "Nicht später, sondern *jetzt*.",
+      "visual": "slider"
+    },
+    {
+      "top": "Das Wort verzehren meint nicht *stehlen*.",
+      "big": "Es meint *verbrauchen*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Also auch das langsame *Aufbrauchen*.",
+      "big": "Ein Teil hier, ein Teil *dort*.",
+      "visual": "slider"
+    },
+    {
+      "top": "Deshalb steht im selben Abschnitt eine *Pflicht*.",
+      "big": "Abrechnen, sobald das Kind *erwachsen* ist.",
+      "visual": "compare"
+    },
+    {
+      "top": "In der Familie verwaltet jemand das Geld eines Kindes.",
+      "big": "Wer rechnet bei euch *ab*?",
+      "visual": "question"
+    },
+    {
+      "top": "",
+      "big": "",
+      "visual": "sources",
+      "sources": [
+        "Koran 4:10 (andere Zählung 4:11)"
+      ]
+    }
+  ],
+  "handle": "@nurwissen_official",
+  "theme": "dark",
+  "captions": false,
+  "variant": "A-essay-wordsync",
+  "align": "left",
+  "voice": "robert"
+}

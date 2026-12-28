@@ -1,0 +1,73 @@
+{
+  "id": "079",
+  "thema": "Geld",
+  "title": "Wer ein Pfand nimmt, hat laut diesem Vers die schwächere Position",
+  "hook": "Du leihst dir Geld und gibst etwas als Pfand. Die Rollen sind dabei vertauscht.",
+  "appeal": "Du leihst dir Geld und gibst etwas als Pfand. Was hast du damals hinterlegt?",
+  "caption": "Du leihst dir Geld und gibst etwas als Pfand. Die Rollen sind dabei vertauscht.\n\nMan denkt, ein Pfand sichert den Geldgeber. Der Vers spricht von seiner Pflicht:\n\n„Wenn einer dem anderen vertraut, soll der, dem vertraut wurde, das Anvertraute zurückgeben.\" (2:283, andere Zählung 2:284)\n\nDas Pfand ist kein Besitz, es ist etwas Anvertrautes. Wer es behält, obwohl die Schuld bezahlt ist, hat nicht gesichert, sondern genommen.\n\nDu leihst dir Geld und gibst etwas als Pfand. Was hast du damals hinterlegt?\n\nHier gibt es jeden Abend einen Vers mit Quelle und Zählung — @nurwissen_official\n\nQuellen: Koran 2:283 (andere Zählung 2:284)\n\n#islam #koran #muslim #wissen #deutsch",
+  "first_comment": "Das Pfand ist kein Besitz, sondern etwas Anvertrautes. Was hast du schon mal hinterlegt?",
+  "thumb_offset": 4500,
+  "vo_full": "Du leihst dir Geld und gibst etwas als Pfand. Die Rollen sind dabei vertauscht. [pause] Man denkt, das Pfand sichert den Geldgeber. Der Vers spricht von seiner Pflicht. [pause] Sure zwei, Vers zweihundertdreiundachtzig. Wer vertraut wird, soll das Anvertraute zurückgeben. [pause] Das Pfand ist kein Besitz. Es ist etwas Anvertrautes. [pause] Wer es behält, obwohl die Schuld bezahlt ist. Der hat nicht gesichert, sondern genommen. [pause] Deshalb steht daneben kein Wort über Zinsen. Daneben steht die Rückgabe. [pause] Der Vers schützt also nicht den Stärkeren. Er bindet ihn. [pause] Du leihst dir Geld und gibst etwas als Pfand. Was hast du damals hinterlegt?",
+  "sources": [
+    "Koran 2:283 (andere Zählung 2:284)"
+  ],
+  "blocks": [
+    {
+      "top": "Du leihst dir Geld und gibst etwas als *Pfand*.",
+      "big": "Die Rollen sind dabei *vertauscht*.",
+      "visual": "none"
+    },
+    {
+      "top": "Man denkt, das Pfand sichert den *Geldgeber*.",
+      "big": "Der Vers spricht von seiner *Pflicht*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Sure zwei, Vers *zweihundertdreiundachtzig*.",
+      "big": "Wer vertraut wird, soll das Anvertraute *zurückgeben*.",
+      "visual": "ayah",
+      "ar": "*فَإِنْ أَمِنَ بَعْضُكُم بَعْضًا فَلْيُؤَدِّ ٱلَّذِى ٱؤْتُمِنَ أَمَـٰنَتَهُۥ*",
+      "de": "Wenn einer dem anderen vertraut, soll der, dem vertraut wurde, das Anvertraute zurückgeben.",
+      "ref": "SURE 2 · VERS 283"
+    },
+    {
+      "top": "Das Pfand ist kein *Besitz*.",
+      "big": "Es ist etwas *Anvertrautes*.",
+      "visual": "slider"
+    },
+    {
+      "top": "Wer es behält, obwohl die Schuld bezahlt *ist*.",
+      "big": "Der hat nicht gesichert, sondern *genommen*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Deshalb steht daneben kein Wort über *Zinsen*.",
+      "big": "Daneben steht die *Rückgabe*.",
+      "visual": "slider"
+    },
+    {
+      "top": "Der Vers schützt also nicht den *Stärkeren*.",
+      "big": "Er bindet *ihn*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Du leihst dir Geld und gibst etwas als Pfand.",
+      "big": "Was hast du damals *hinterlegt*?",
+      "visual": "question"
+    },
+    {
+      "top": "",
+      "big": "",
+      "visual": "sources",
+      "sources": [
+        "Koran 2:283 (andere Zählung 2:284)"
+      ]
+    }
+  ],
+  "handle": "@nurwissen_official",
+  "theme": "dark",
+  "captions": false,
+  "variant": "A-essay-wordsync",
+  "align": "left",
+  "voice": "robert"
+}

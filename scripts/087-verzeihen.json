@@ -1,0 +1,73 @@
+{
+  "id": "087",
+  "thema": "Streit",
+  "title": "Der Vers über das Verzeihen wurde nach einem echten Streit offenbart",
+  "hook": "Jemand hat dich hintergangen, und du könntest ihn fertigmachen. Genau so ein Fall steht hinter einem Vers.",
+  "appeal": "Jemand hat dich hintergangen. Hast du es verziehen oder nur nicht mehr erwähnt?",
+  "caption": "Jemand hat dich hintergangen, und du könntest ihn fertigmachen. Genau so ein Fall steht hinter einem Vers.\n\nDieser Vers entstand nach einem echten Fall: ein Mann hatte einen Verwandten unterstützt und schwor danach, es nie wieder zu tun.\n\n„Sie sollen verzeihen und nachsehen. Wollt ihr nicht, dass Gott euch vergibt?\" (24:22, andere Zählung 24:23)\n\nEs stehen zwei Wörter da. Verzeihen heißt: die Strafe lassen. Nachsehen heißt: nicht mehr davon reden. Das zweite ist das schwerere — man kann verzeihen und trotzdem erzählen.\n\nJemand hat dich hintergangen. Hast du es verziehen oder nur nicht mehr erwähnt?\n\nHier gibt es jeden Abend einen Vers mit Quelle und Zählung — @nurwissen_official\n\nQuellen: Koran 24:22 (andere Zählung 24:23)\n\n#islam #koran #muslim #wissen #deutsch",
+  "first_comment": "Verzeihen heißt die Strafe lassen, nachsehen heißt nicht mehr davon reden. Das zweite ist das schwerere.",
+  "thumb_offset": 4500,
+  "vo_full": "Jemand hat dich hintergangen, und du könntest ihn fertigmachen. Genau so ein Fall steht hinter einem Vers. [pause] Ein Mann hatte einen Verwandten unterstützt. Und schwor danach, es nie wieder zu tun. [pause] Sure vierundzwanzig, Vers zweiundzwanzig. Sie sollen verzeihen und nachsehen. [pause] Es stehen zwei Wörter da. Verzeihen und nachsehen. [pause] Verzeihen heißt: die Strafe lassen. Nachsehen heißt: nicht mehr davon reden. [pause] Das zweite ist das schwerere. Man kann verzeihen und trotzdem erzählen. [pause] Und die Frage am Ende dreht die Richtung. Sie fragt nicht nach ihm. [pause] Jemand hat dich hintergangen. Hast du es verziehen oder nur nicht mehr erwähnt?",
+  "sources": [
+    "Koran 24:22 (andere Zählung 24:23)"
+  ],
+  "blocks": [
+    {
+      "top": "Jemand hat dich hintergangen, und du könntest ihn *fertigmachen*.",
+      "big": "Genau so ein Fall steht hinter einem *Vers*.",
+      "visual": "none"
+    },
+    {
+      "top": "Ein Mann hatte einen Verwandten *unterstützt*.",
+      "big": "Und schwor danach, es nie wieder zu *tun*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Sure vierundzwanzig, Vers *zweiundzwanzig*.",
+      "big": "Sie sollen verzeihen und *nachsehen*.",
+      "visual": "ayah",
+      "ar": "*وَلْيَعْفُوا۟ وَلْيَصْفَحُوٓا۟ ۗ أَلَا تُحِبُّونَ أَن يَغْفِرَ ٱللَّهُ لَكُمْ*",
+      "de": "Sie sollen verzeihen und nachsehen. Wollt ihr nicht, dass Gott euch vergibt?",
+      "ref": "SURE 24 · VERS 22"
+    },
+    {
+      "top": "Es stehen zwei Wörter *da*.",
+      "big": "Verzeihen und *nachsehen*.",
+      "visual": "slider"
+    },
+    {
+      "top": "Verzeihen heißt: die Strafe *lassen*.",
+      "big": "Nachsehen heißt: nicht mehr davon *reden*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Das zweite ist das *schwerere*.",
+      "big": "Man kann verzeihen und trotzdem *erzählen*.",
+      "visual": "slider"
+    },
+    {
+      "top": "Und die Frage am Ende dreht die *Richtung*.",
+      "big": "Sie fragt nicht nach *ihm*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Jemand hat dich hintergangen.",
+      "big": "Hast du es verziehen oder nur nicht mehr *erwähnt*?",
+      "visual": "question"
+    },
+    {
+      "top": "",
+      "big": "",
+      "visual": "sources",
+      "sources": [
+        "Koran 24:22 (andere Zählung 24:23)"
+      ]
+    }
+  ],
+  "handle": "@nurwissen_official",
+  "theme": "dark",
+  "captions": false,
+  "variant": "A-essay-wordsync",
+  "align": "left",
+  "voice": "robert"
+}

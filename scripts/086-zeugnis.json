@@ -1,0 +1,73 @@
+{
+  "id": "086",
+  "thema": "Streit",
+  "title": "Gerechtigkeit gilt laut diesem Vers auch gegen die eigene Familie",
+  "hook": "Dein Bruder hat Unrecht, und du weißt es. Trotzdem stellt dich ein Vers auf eine Seite.",
+  "appeal": "Dein Bruder hat Unrecht, und du weißt es. Wann hast du zuletzt geschwiegen?",
+  "caption": "Dein Bruder hat Unrecht, und du weißt es. Trotzdem stellt dich ein Vers auf eine Seite.\n\nDer Koran stellt dich weder auf die Seite deines Bruders noch auf die seines Gegners:\n\n„Zeugen für Gott, auch wenn es gegen euch selbst geht, gegen die Eltern und die Verwandten.\" (4:135, andere Zählung 4:136)\n\nDie Reihenfolge ist hart: erst du selbst, dann die Eltern. Der Vers nimmt das Nächste zuerst, nicht den Fremden. Und er nennt den Grund, es nicht zu tun: reich oder arm, beides verführt — für den einen schweigt man aus Vorteil, für den anderen aus Mitleid.\n\nDein Bruder hat Unrecht, und du weißt es. Wann hast du zuletzt geschwiegen?\n\nHier gibt es jeden Abend einen Vers mit Quelle und Zählung — @nurwissen_official\n\nQuellen: Koran 4:135 (andere Zählung 4:136)\n\n#islam #koran #muslim #wissen #deutsch",
+  "first_comment": "Für den Reichen schweigt man aus Vorteil, für den Armen aus Mitleid. Wann hast du zuletzt geschwiegen?",
+  "thumb_offset": 4500,
+  "vo_full": "Dein Bruder hat Unrecht, und du weißt es. Trotzdem stellt dich ein Vers auf eine Seite. [pause] Nicht auf seine. Auch nicht auf die des Gegners. [pause] Sure vier, Vers hundertfünfunddreißig. Zeugen für Gott, auch gegen euch selbst. [pause] Die Reihenfolge ist hart. Erst du selbst, dann die Eltern. [pause] Der Vers nimmt also das Nächste zuerst. Nicht den Fremden. [pause] Und er nennt einen Grund, es nicht zu tun. Reich oder arm, beides verführt. [pause] Für den Reichen schweigt man aus Vorteil. Für den Armen aus Mitleid. [pause] Dein Bruder hat Unrecht, und du weißt es. Wann hast du zuletzt geschwiegen?",
+  "sources": [
+    "Koran 4:135 (andere Zählung 4:136)"
+  ],
+  "blocks": [
+    {
+      "top": "Dein Bruder hat Unrecht, und du weißt *es*.",
+      "big": "Trotzdem stellt dich ein Vers auf eine *Seite*.",
+      "visual": "none"
+    },
+    {
+      "top": "Nicht auf *seine*.",
+      "big": "Auch nicht auf die des *Gegners*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Sure vier, Vers *hundertfünfunddreißig*.",
+      "big": "Zeugen für Gott, auch gegen euch *selbst*.",
+      "visual": "ayah",
+      "ar": "*شُهَدَآءَ لِلَّهِ وَلَوْ عَلَىٰٓ أَنفُسِكُمْ أَوِ ٱلْوَٰلِدَيْنِ وَٱلْأَقْرَبِينَ*",
+      "de": "Zeugen für Gott, auch wenn es gegen euch selbst geht, gegen die Eltern und die Verwandten.",
+      "ref": "SURE 4 · VERS 135"
+    },
+    {
+      "top": "Die Reihenfolge ist *hart*.",
+      "big": "Erst du selbst, dann die *Eltern*.",
+      "visual": "slider"
+    },
+    {
+      "top": "Der Vers nimmt also das *Nächste* zuerst.",
+      "big": "Nicht den *Fremden*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Und er nennt einen *Grund*, es nicht zu tun.",
+      "big": "Reich oder arm, beides *verführt*.",
+      "visual": "slider"
+    },
+    {
+      "top": "Für den Reichen schweigt man aus *Vorteil*.",
+      "big": "Für den Armen aus *Mitleid*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Dein Bruder hat Unrecht, und du weißt es.",
+      "big": "Wann hast du zuletzt *geschwiegen*?",
+      "visual": "question"
+    },
+    {
+      "top": "",
+      "big": "",
+      "visual": "sources",
+      "sources": [
+        "Koran 4:135 (andere Zählung 4:136)"
+      ]
+    }
+  ],
+  "handle": "@nurwissen_official",
+  "theme": "dark",
+  "captions": false,
+  "variant": "A-essay-wordsync",
+  "align": "left",
+  "voice": "robert"
+}

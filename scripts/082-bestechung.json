@@ -1,0 +1,73 @@
+{
+  "id": "082",
+  "thema": "Geld",
+  "title": "Der Koran nennt beim Thema Bestechung nicht den Richter zuerst",
+  "hook": "Du könntest einen Streit mit Geld beenden. Der Richter kommt darin erst an zweiter Stelle.",
+  "appeal": "Du könntest einen Streit mit Geld beenden. Wem gehört das Geld in diesem Streit?",
+  "caption": "Du könntest einen Streit mit Geld beenden. Der Richter kommt darin erst an zweiter Stelle.\n\nDer Koran nennt beim Thema Bestechung nicht den Richter zuerst, sondern dich und das Geld des anderen:\n\n„Und verzehrt euer Gut nicht untereinander zu Unrecht.\" (2:188, andere Zählung 2:189)\n\nEuer Gut, nicht sein Gut — als wäre es ein gemeinsamer Topf. Erst danach kommen die Richter und die Absicht, damit etwas zu erreichen. Die Reihenfolge sagt etwas über die Sache: Bestechung ist die zweite Stufe, die erste ist das Wegnehmen.\n\nDu könntest einen Streit mit Geld beenden. Wem gehört das Geld in diesem Streit?\n\nHier gibt es jeden Abend einen Vers mit Quelle und Zählung — @nurwissen_official\n\nQuellen: Koran 2:188 (andere Zählung 2:189)\n\n#islam #koran #muslim #wissen #deutsch",
+  "first_comment": "Euer Gut, nicht sein Gut — als wäre es ein gemeinsamer Topf. Wem gehört das Geld in eurem Streit?",
+  "thumb_offset": 4500,
+  "vo_full": "Du könntest einen Streit mit Geld beenden. Der Richter kommt darin erst an zweiter Stelle. [pause] Er nennt dich. Und das Geld des anderen. [pause] Sure zwei, Vers hundertachtundachtzig. Verzehrt euer Gut nicht zu Unrecht. [pause] Euer Gut, nicht sein Gut. Als wäre es ein gemeinsamer Topf. [pause] Erst danach kommen die Richter. Und die Absicht, damit etwas zu erreichen. [pause] Die Reihenfolge sagt etwas über die Sache. Bestechung ist die zweite Stufe. [pause] Die erste ist das Wegnehmen. Mit dem Wissen, dass es Unrecht ist. [pause] Du könntest einen Streit mit Geld beenden. Wem gehört das Geld in diesem Streit?",
+  "sources": [
+    "Koran 2:188 (andere Zählung 2:189)"
+  ],
+  "blocks": [
+    {
+      "top": "Du könntest einen Streit mit Geld *beenden*.",
+      "big": "Der Richter kommt darin erst an zweiter *Stelle*.",
+      "visual": "none"
+    },
+    {
+      "top": "Er nennt *dich*.",
+      "big": "Und das Geld des *anderen*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Sure zwei, Vers *hundertachtundachtzig*.",
+      "big": "Verzehrt euer Gut nicht zu *Unrecht*.",
+      "visual": "ayah",
+      "ar": "*وَلَا تَأْكُلُوٓا۟ أَمْوَٰلَكُم بَيْنَكُم بِٱلْبَـٰطِلِ*",
+      "de": "Und verzehrt euer Gut nicht untereinander zu Unrecht.",
+      "ref": "SURE 2 · VERS 188"
+    },
+    {
+      "top": "Euer Gut, nicht sein *Gut*.",
+      "big": "Als wäre es ein gemeinsamer *Topf*.",
+      "visual": "slider"
+    },
+    {
+      "top": "Erst danach kommen die *Richter*.",
+      "big": "Und die Absicht, damit etwas zu *erreichen*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Die Reihenfolge sagt etwas über die *Sache*.",
+      "big": "Bestechung ist die zweite *Stufe*.",
+      "visual": "slider"
+    },
+    {
+      "top": "Die erste ist das *Wegnehmen*.",
+      "big": "Mit dem Wissen, dass es Unrecht *ist*.",
+      "visual": "compare"
+    },
+    {
+      "top": "Du könntest einen Streit mit Geld beenden.",
+      "big": "Wem gehört das Geld in diesem *Streit*?",
+      "visual": "question"
+    },
+    {
+      "top": "",
+      "big": "",
+      "visual": "sources",
+      "sources": [
+        "Koran 2:188 (andere Zählung 2:189)"
+      ]
+    }
+  ],
+  "handle": "@nurwissen_official",
+  "theme": "dark",
+  "captions": false,
+  "variant": "A-essay-wordsync",
+  "align": "left",
+  "voice": "robert"
+}
