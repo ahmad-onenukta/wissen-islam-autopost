@@ -1780,14 +1780,28 @@
     "brand": "nurwissen",
     "file": "nurwissen-081-geld.mp4",
     "publish_at": "2026-12-29T18:00:00.000Z",
-    "status": "ready",
+    "status": "posted",
     "targets": [
       "instagram",
       "youtube"
     ],
     "caption": "In der Familie verwaltet jemand das Geld eines Kindes. Dafür gibt es ein Bild, das bleibt.\n\nDer Koran formuliert hier kein Verbot und keine Strafandrohung, sondern eine Beschreibung:\n\n„Die das Gut der Waisen zu Unrecht verzehren.\" (4:10, andere Zählung 4:11)\n\nWeiter heißt es: sie verzehren Feuer — nicht später, sondern jetzt. Und verzehren meint nicht stehlen, sondern verbrauchen: auch das langsame Aufbrauchen, ein Teil hier, ein Teil dort.\n\nIn der Familie verwaltet jemand das Geld eines Kindes. Wer rechnet bei euch ab?\n\nHier gibt es jeden Abend einen Vers mit Quelle und Zählung — @nurwissen_official\n\nQuellen: Koran 4:10 (andere Zählung 4:11)\n\n#islam #koran #muslim #wissen #deutsch",
     "first_comment": "Verzehren meint nicht stehlen, sondern verbrauchen — auch das langsame Aufbrauchen. Wer rechnet bei euch ab?",
-    "thumb_offset": 4500
+    "thumb_offset": 4500,
+    "results": {
+      "instagram": {
+        "media_id": "18120303406848748",
+        "trial": false,
+        "cover": true
+      },
+      "youtube": {
+        "video_id": "IdXZvmT15hk"
+      }
+    },
+    "media_id": "18120303406848748",
+    "first_comment_id": "18018263477766055",
+    "youtube_id": "IdXZvmT15hk",
+    "posted_at": "2026-12-29T18:29:51.749Z"
   },
   {
     "id": "082",
