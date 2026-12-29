@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T03:38:02.724Z",
+  "generated_at": "2026-12-29T12:21:31.449Z",
   "brands": [
     {
       "slug": "nurwissen",
@@ -20,22 +20,22 @@
         "facebook": ""
       },
       "voice": "robert",
-      "followers": 1463,
+      "followers": 1465,
       "counts": {
-        "script": 8,
+        "script": 5,
         "checked": 0,
         "voice": 0,
         "video": 0,
-        "queued": 1,
+        "queued": 3,
         "paused": 0,
-        "live": 72,
+        "live": 73,
         "archive": 0
       },
-      "runway_days": 1,
-      "next": "2026-12-29T12:00:00.000Z",
-      "views_total": 14541,
-      "avg_views": 632,
-      "engagement_rate": 5.7
+      "runway_days": 3,
+      "next": "2026-12-29T18:00:00.000Z",
+      "views_total": 12846,
+      "avg_views": 559,
+      "engagement_rate": 5.2
     }
   ],
   "pipeline": [
@@ -2287,15 +2287,8 @@
         }
       },
       "media_id": "18098451578680177",
-      "permalink": "https://www.instagram.com/reel/DgieBr-Rcsc/",
-      "metrics": {
-        "views": 1743,
-        "reach": 1456,
-        "likes": 84,
-        "comments": 2,
-        "shares": 19,
-        "saved": 28
-      },
+      "permalink": null,
+      "metrics": null,
       "order_rank": 999
     },
     {
@@ -2612,8 +2605,8 @@
       "media_id": "18104364158435751",
       "permalink": "https://www.instagram.com/reel/DhDxaldxXZm/",
       "metrics": {
-        "views": 221,
-        "reach": 178,
+        "views": 222,
+        "reach": 179,
         "likes": 4,
         "comments": 1,
         "shares": 1,
@@ -2882,7 +2875,7 @@
       "media_id": "17982932526157243",
       "permalink": "https://www.instagram.com/reel/DhI7ACGzRIi/",
       "metrics": {
-        "views": 1552,
+        "views": 1553,
         "reach": 1277,
         "likes": 23,
         "comments": 1,
@@ -2990,8 +2983,8 @@
       "media_id": "17913374520330200",
       "permalink": "https://www.instagram.com/reel/DhQUCYlMnjP/",
       "metrics": {
-        "views": 237,
-        "reach": 172,
+        "views": 239,
+        "reach": 173,
         "likes": 3,
         "comments": 1,
         "shares": 4,
@@ -3098,7 +3091,7 @@
       "media_id": "17961802452301972",
       "permalink": "https://www.instagram.com/reel/DhS35i1B6ml/",
       "metrics": {
-        "views": 1331,
+        "views": 1332,
         "reach": 1138,
         "likes": 44,
         "comments": 1,
@@ -3152,8 +3145,8 @@
       "media_id": "18084326141721276",
       "permalink": "https://www.instagram.com/reel/DhLf2lEQiZM/",
       "metrics": {
-        "views": 201,
-        "reach": 158,
+        "views": 203,
+        "reach": 161,
         "likes": 1,
         "comments": 1,
         "shares": 0,
@@ -3260,8 +3253,8 @@
       "media_id": "17928259218451698",
       "permalink": "https://www.instagram.com/reel/DhTOSDTBCC-/",
       "metrics": {
-        "views": 210,
-        "reach": 167,
+        "views": 211,
+        "reach": 168,
         "likes": 2,
         "comments": 1,
         "shares": 0,
@@ -3368,8 +3361,8 @@
       "media_id": "18091872446687439",
       "permalink": "https://www.instagram.com/reel/DhYBd03TZvk/",
       "metrics": {
-        "views": 212,
-        "reach": 163,
+        "views": 218,
+        "reach": 165,
         "likes": 0,
         "comments": 1,
         "shares": 0,
@@ -3476,8 +3469,8 @@
       "media_id": "18008049503800564",
       "permalink": "https://www.instagram.com/reel/DhgdLaHB2z-/",
       "metrics": {
-        "views": 186,
-        "reach": 154,
+        "views": 205,
+        "reach": 169,
         "likes": 4,
         "comments": 1,
         "shares": 2,
@@ -3492,7 +3485,7 @@
       "thema": "Geld",
       "hook": "Du verkaufst etwas und rundest zu deinen Gunsten. Damit beginnt eine ganze Sure.",
       "voice": "robert",
-      "stage": "queued",
+      "stage": "live",
       "fact_check": "offen",
       "sources": {
         "total": 1,
@@ -3517,10 +3510,26 @@
         "instagram",
         "youtube"
       ],
-      "results": null,
-      "media_id": null,
-      "permalink": null,
-      "metrics": null,
+      "results": {
+        "instagram": {
+          "media_id": "18109283267565400",
+          "trial": false,
+          "cover": true
+        },
+        "youtube": {
+          "video_id": "T7gpDktEB1k"
+        }
+      },
+      "media_id": "18109283267565400",
+      "permalink": "https://www.instagram.com/reel/DhiCWrwx_kB/",
+      "metrics": {
+        "views": 15,
+        "reach": 0,
+        "likes": 0,
+        "comments": 1,
+        "shares": 0,
+        "saved": 0
+      },
       "order_rank": 999
     },
     {
@@ -3530,7 +3539,7 @@
       "thema": "Geld",
       "hook": "In der Familie verwaltet jemand das Geld eines Kindes. Dafür gibt es ein Bild, das bleibt.",
       "voice": "robert",
-      "stage": "script",
+      "stage": "queued",
       "fact_check": "offen",
       "sources": {
         "total": 1,
@@ -3546,11 +3555,11 @@
       ],
       "file": "scripts/081-waisengut.json",
       "script_url": "https://raw.githubusercontent.com/ahmad-onenukta/wissen-islam-autopost/main/scripts/081-waisengut.json",
-      "vo_at": null,
+      "vo_at": "2026-12-29T11:59:17.615Z",
       "archived": false,
       "blocks": 9,
       "dauer": null,
-      "publish_at": null,
+      "publish_at": "2026-12-29T18:00:00.000Z",
       "targets": [
         "instagram",
         "youtube"
@@ -3568,7 +3577,7 @@
       "thema": "Geld",
       "hook": "Du könntest einen Streit mit Geld beenden. Der Richter kommt darin erst an zweiter Stelle.",
       "voice": "robert",
-      "stage": "script",
+      "stage": "queued",
       "fact_check": "offen",
       "sources": {
         "total": 1,
@@ -3584,11 +3593,11 @@
       ],
       "file": "scripts/082-bestechung.json",
       "script_url": "https://raw.githubusercontent.com/ahmad-onenukta/wissen-islam-autopost/main/scripts/082-bestechung.json",
-      "vo_at": null,
+      "vo_at": "2026-12-29T12:03:28.582Z",
       "archived": false,
       "blocks": 9,
       "dauer": null,
-      "publish_at": null,
+      "publish_at": "2026-12-30T12:00:00.000Z",
       "targets": [
         "instagram",
         "youtube"
@@ -3606,7 +3615,7 @@
       "thema": "Geld",
       "hook": "Jemand hat dir etwas verkauft, was du nicht wolltest. Dafür gibt es eine Bedingung.",
       "voice": "robert",
-      "stage": "script",
+      "stage": "queued",
       "fact_check": "offen",
       "sources": {
         "total": 1,
@@ -3622,11 +3631,11 @@
       ],
       "file": "scripts/083-einvernehmen.json",
       "script_url": "https://raw.githubusercontent.com/ahmad-onenukta/wissen-islam-autopost/main/scripts/083-einvernehmen.json",
-      "vo_at": null,
+      "vo_at": "2026-12-29T12:07:11.089Z",
       "archived": false,
       "blocks": 9,
       "dauer": null,
-      "publish_at": null,
+      "publish_at": "2026-12-30T18:00:00.000Z",
       "targets": [
         "instagram",
         "youtube"
@@ -3793,18 +3802,13 @@
   "stats": {
     "account": {
       "username": "nurwissen_official",
-      "followers_count": 1463,
+      "followers_count": 1465,
       "follows_count": 0,
-      "media_count": 72,
+      "media_count": 73,
       "id": "28768435396155579",
-      "at": "2026-12-29T03:37:39.534Z"
+      "at": "2026-12-29T12:21:03.905Z"
     },
     "history": [
-      {
-        "at": "2026-10-27T07:54:42.427Z",
-        "followers": 544,
-        "views_total": 131446
-      },
       {
         "at": "2026-10-27T14:33:41.005Z",
         "followers": 545,
@@ -4799,38 +4803,58 @@
         "at": "2026-12-29T03:37:39.534Z",
         "followers": 1463,
         "views_total": 14996
+      },
+      {
+        "at": "2026-12-29T12:21:03.905Z",
+        "followers": 1465,
+        "views_total": 13303
       }
     ],
     "reels": [
+      {
+        "id": "18109283267565400",
+        "permalink": "https://www.instagram.com/reel/DhiCWrwx_kB/",
+        "posted": "2026-12-29T12:06:14+0000",
+        "caption": "Du verkaufst etwas und rundest zu deinen Gunsten. Damit begi",
+        "views": 15,
+        "reach": 0,
+        "likes": 0,
+        "comments": 1,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 1,
+        "ig_reels_avg_watch_time": 0,
+        "ig_reels_video_view_total_time": 0
+      },
       {
         "id": "18008049503800564",
         "permalink": "https://www.instagram.com/reel/DhgdLaHB2z-/",
         "posted": "2026-12-28T21:22:11+0000",
         "caption": "Du leihst dir Geld und gibst etwas als Pfand. Die Rollen sin",
-        "views": 186,
-        "reach": 154,
+        "views": 205,
+        "reach": 169,
         "likes": 4,
         "comments": 1,
         "shares": 2,
         "saved": 0,
         "total_interactions": 7,
-        "ig_reels_avg_watch_time": 5631,
-        "ig_reels_video_view_total_time": 872819
+        "ig_reels_avg_watch_time": 5657,
+        "ig_reels_video_view_total_time": 956132
       },
       {
         "id": "18091872446687439",
         "permalink": "https://www.instagram.com/reel/DhYBd03TZvk/",
         "posted": "2026-12-25T14:46:08+0000",
         "caption": "Du kommst rein, und im Wohnzimmer steht ein Tannenbaum. Niem",
-        "views": 212,
-        "reach": 163,
+        "views": 218,
+        "reach": 165,
         "likes": 0,
         "comments": 1,
         "shares": 0,
         "saved": 0,
         "total_interactions": 1,
-        "ig_reels_avg_watch_time": 7733,
-        "ig_reels_video_view_total_time": 1275970
+        "ig_reels_avg_watch_time": 7661,
+        "ig_reels_video_view_total_time": 1279520
       },
       {
         "id": "17889046977523410",
@@ -4867,30 +4891,30 @@
         "permalink": "https://www.instagram.com/reel/DhTOSDTBCC-/",
         "posted": "2026-12-23T18:01:53+0000",
         "caption": "In eurer Gruppe wird gerade für Böller gesammelt. In zehn Mi",
-        "views": 210,
-        "reach": 167,
+        "views": 211,
+        "reach": 168,
         "likes": 2,
         "comments": 1,
         "shares": 0,
         "saved": 0,
         "total_interactions": 3,
-        "ig_reels_avg_watch_time": 5012,
-        "ig_reels_video_view_total_time": 847074
+        "ig_reels_avg_watch_time": 4991,
+        "ig_reels_video_view_total_time": 848475
       },
       {
         "id": "17961802452301972",
         "permalink": "https://www.instagram.com/reel/DhS35i1B6ml/",
         "posted": "2026-12-23T14:46:08+0000",
         "caption": "Jemand sagt dir etwas zu und hält es nicht. Der Koran zählt ",
-        "views": 1331,
+        "views": 1332,
         "reach": 1138,
         "likes": 44,
         "comments": 1,
         "shares": 7,
         "saved": 22,
         "total_interactions": 78,
-        "ig_reels_avg_watch_time": 30676,
-        "ig_reels_video_view_total_time": 35461648
+        "ig_reels_avg_watch_time": 30658,
+        "ig_reels_video_view_total_time": 35472408
       },
       {
         "id": "17999377788085328",
@@ -4912,15 +4936,15 @@
         "permalink": "https://www.instagram.com/reel/DhQUCYlMnjP/",
         "posted": "2026-12-22T14:54:27+0000",
         "caption": "Jemand hat dir geholfen und erinnert dich seitdem daran. Der",
-        "views": 237,
-        "reach": 172,
+        "views": 239,
+        "reach": 173,
         "likes": 3,
         "comments": 1,
         "shares": 4,
         "saved": 1,
         "total_interactions": 9,
-        "ig_reels_avg_watch_time": 8648,
-        "ig_reels_video_view_total_time": 1513456
+        "ig_reels_avg_watch_time": 8616,
+        "ig_reels_video_view_total_time": 1516434
       },
       {
         "id": "18658047958027886",
@@ -4942,30 +4966,30 @@
         "permalink": "https://www.instagram.com/reel/DhLgDLzBRf-/",
         "posted": "2026-12-20T18:03:14+0000",
         "caption": "Dein Kollege fragt, was du Silvester machst. Du suchst drei ",
-        "views": 244,
-        "reach": 188,
+        "views": 245,
+        "reach": 189,
         "likes": 3,
         "comments": 1,
         "shares": 0,
         "saved": 1,
         "total_interactions": 5,
-        "ig_reels_avg_watch_time": 8225,
-        "ig_reels_video_view_total_time": 1538183
+        "ig_reels_avg_watch_time": 8186,
+        "ig_reels_video_view_total_time": 1539000
       },
       {
         "id": "18084326141721276",
         "permalink": "https://www.instagram.com/reel/DhLf2lEQiZM/",
         "posted": "2026-12-20T18:01:25+0000",
         "caption": "Dein Kollege fragt, was du Silvester machst. Du suchst drei ",
-        "views": 201,
-        "reach": 158,
+        "views": 203,
+        "reach": 161,
         "likes": 1,
         "comments": 1,
         "shares": 0,
         "saved": 0,
         "total_interactions": 2,
-        "ig_reels_avg_watch_time": 7178,
-        "ig_reels_video_view_total_time": 1141312
+        "ig_reels_avg_watch_time": 7074,
+        "ig_reels_video_view_total_time": 1145996
       },
       {
         "id": "18384859801246867",
@@ -4987,30 +5011,30 @@
         "permalink": "https://www.instagram.com/reel/DhI7SOqPH1D/",
         "posted": "2026-12-19T18:03:09+0000",
         "caption": "Jemand fragt dich, ob du ihm Geld leihst. Der Koran nennt da",
-        "views": 211,
-        "reach": 169,
+        "views": 212,
+        "reach": 170,
         "likes": 2,
         "comments": 1,
         "shares": 0,
         "saved": 2,
         "total_interactions": 5,
-        "ig_reels_avg_watch_time": 7224,
-        "ig_reels_video_view_total_time": 1199200
+        "ig_reels_avg_watch_time": 7188,
+        "ig_reels_video_view_total_time": 1200538
       },
       {
         "id": "17982932526157243",
         "permalink": "https://www.instagram.com/reel/DhI7ACGzRIi/",
         "posted": "2026-12-19T18:01:00+0000",
         "caption": "Jemand fragt dich, ob du ihm Geld leihst. Der Koran nennt da",
-        "views": 1552,
+        "views": 1553,
         "reach": 1277,
         "likes": 23,
         "comments": 1,
         "shares": 17,
         "saved": 16,
         "total_interactions": 58,
-        "ig_reels_avg_watch_time": 14620,
-        "ig_reels_video_view_total_time": 18918571
+        "ig_reels_avg_watch_time": 14609,
+        "ig_reels_video_view_total_time": 18919314
       },
       {
         "id": "18124904873084798",
@@ -5062,15 +5086,15 @@
         "permalink": "https://www.instagram.com/reel/DhDxaldxXZm/",
         "posted": "2026-12-17T18:01:03+0000",
         "caption": "Dein Vater ruft an, wenn du keine Zeit hast. Der Koran verbi",
-        "views": 221,
-        "reach": 178,
+        "views": 222,
+        "reach": 179,
         "likes": 4,
         "comments": 1,
         "shares": 1,
         "saved": 0,
         "total_interactions": 6,
-        "ig_reels_avg_watch_time": 10784,
-        "ig_reels_video_view_total_time": 1854859
+        "ig_reels_avg_watch_time": 10726,
+        "ig_reels_video_view_total_time": 1855644
       },
       {
         "id": "18118807328273595",
@@ -5161,21 +5185,6 @@
         "total_interactions": 2,
         "ig_reels_avg_watch_time": 6772,
         "ig_reels_video_view_total_time": 1422320
-      },
-      {
-        "id": "18098451578680177",
-        "permalink": "https://www.instagram.com/reel/DgieBr-Rcsc/",
-        "posted": "2026-12-04T19:36:22+0000",
-        "caption": "Jemand macht dich wütend. Und du schluckst es runter.\n\nDer K",
-        "views": 1743,
-        "reach": 1456,
-        "likes": 84,
-        "comments": 2,
-        "shares": 19,
-        "saved": 28,
-        "total_interactions": 135,
-        "ig_reels_avg_watch_time": 10774,
-        "ig_reels_video_view_total_time": 16205229
       }
     ]
   },
@@ -5184,7 +5193,7 @@
     "done": 0,
     "skip": 0
   },
-  "posted_total": 73,
+  "posted_total": 74,
   "channels": [
     {
       "platform": "instagram",
@@ -5192,9 +5201,9 @@
       "handle": "nurwissen_official",
       "geplant": true,
       "status": "laeuft",
-      "posts": 65,
+      "posts": 66,
       "fehler": 0,
-      "last_ok": "2026-12-28T21:21:18.105Z",
+      "last_ok": "2026-12-29T12:04:51.379Z",
       "last_error": null
     },
     {
@@ -5203,9 +5212,9 @@
       "handle": "NurWissen",
       "geplant": true,
       "status": "laeuft",
-      "posts": 60,
+      "posts": 61,
       "fehler": 5,
-      "last_ok": "2026-12-28T21:21:18.105Z",
+      "last_ok": "2026-12-29T12:04:51.379Z",
       "last_error": "YouTube-Token: {\"error\":\"invalid_grant\",\"error_description\":\"Token has been expired or revoked.\"}"
     },
     {
@@ -5232,30 +5241,23 @@
     }
   ],
   "credits": {
-    "at": "2026-12-28T14:25:07.190Z",
-    "rest": 146792,
+    "at": "2026-12-29T12:06:57.039Z",
+    "rest": 145645,
     "limit": 166597,
     "tier": "creator",
-    "reicht_fuer": 73,
+    "reicht_fuer": 72,
     "erneuert_am": "2027-01-04T14:09:11.000Z"
   },
   "health": {
     "min_runway": 3,
-    "last_post": "2026-12-28T21:21:18.105Z",
-    "last_post_hours": 6,
-    "last_engage": "2026-12-29T03:37:39.534Z",
+    "last_post": "2026-12-29T12:04:51.379Z",
+    "last_post_hours": 0,
+    "last_engage": "2026-12-29T12:21:03.905Z",
     "last_engage_hours": 0,
     "scripts_total": 81,
-    "videos_ready": 1,
-    "alerts": [
-      {
-        "level": "error",
-        "brand": "nurwissen",
-        "text": "Vorrat nur 1 Tag(e) in der Queue (Soll 3). 0 gepruefte Scripts warten auf Produktion.",
-        "action": "produce"
-      }
-    ],
-    "status": "error"
+    "videos_ready": 3,
+    "alerts": [],
+    "status": "ok"
   },
   "jobs": [
     {
