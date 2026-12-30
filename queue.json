@@ -1808,14 +1808,28 @@
     "brand": "nurwissen",
     "file": "nurwissen-082-geld.mp4",
     "publish_at": "2026-12-30T12:00:00.000Z",
-    "status": "ready",
+    "status": "posted",
     "targets": [
       "instagram",
       "youtube"
     ],
     "caption": "Du könntest einen Streit mit Geld beenden. Der Richter kommt darin erst an zweiter Stelle.\n\nDer Koran nennt beim Thema Bestechung nicht den Richter zuerst, sondern dich und das Geld des anderen:\n\n„Und verzehrt euer Gut nicht untereinander zu Unrecht.\" (2:188, andere Zählung 2:189)\n\nEuer Gut, nicht sein Gut — als wäre es ein gemeinsamer Topf. Erst danach kommen die Richter und die Absicht, damit etwas zu erreichen. Die Reihenfolge sagt etwas über die Sache: Bestechung ist die zweite Stufe, die erste ist das Wegnehmen.\n\nDu könntest einen Streit mit Geld beenden. Wem gehört das Geld in diesem Streit?\n\nHier gibt es jeden Abend einen Vers mit Quelle und Zählung — @nurwissen_official\n\nQuellen: Koran 2:188 (andere Zählung 2:189)\n\n#islam #koran #muslim #wissen #deutsch",
     "first_comment": "Euer Gut, nicht sein Gut — als wäre es ein gemeinsamer Topf. Wem gehört das Geld in eurem Streit?",
-    "thumb_offset": 4500
+    "thumb_offset": 4500,
+    "results": {
+      "instagram": {
+        "media_id": "17924903889493244",
+        "trial": false,
+        "cover": true
+      },
+      "youtube": {
+        "video_id": "d4k3Cxd-Ea8"
+      }
+    },
+    "media_id": "17924903889493244",
+    "first_comment_id": "18128159356938557",
+    "youtube_id": "d4k3Cxd-Ea8",
+    "posted_at": "2026-12-30T14:58:19.599Z"
   },
   {
     "id": "083",
