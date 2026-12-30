@@ -1164,6 +1164,11 @@
       "at": "2026-12-30T01:33:18.882Z",
       "followers": 1464,
       "views_total": 14044
+    },
+    {
+      "at": "2026-12-30T08:36:08.757Z",
+      "followers": 1464,
+      "views_total": 14475
     }
   ],
   "account": {
@@ -1172,7 +1177,7 @@
     "follows_count": 0,
     "media_count": 74,
     "id": "28768435396155579",
-    "at": "2026-12-30T01:33:18.882Z"
+    "at": "2026-12-30T08:36:08.757Z"
   },
   "reels": [
     {
@@ -1180,45 +1185,45 @@
       "permalink": "https://www.instagram.com/reel/DhiuWsYRrCF/",
       "posted": "2026-12-29T18:30:56+0000",
       "caption": "In der Familie verwaltet jemand das Geld eines Kindes. Dafür",
-      "views": 170,
-      "reach": 136,
+      "views": 176,
+      "reach": 139,
       "likes": 0,
       "comments": 1,
       "shares": 0,
       "saved": 0,
       "total_interactions": 1,
-      "ig_reels_avg_watch_time": 6671,
-      "ig_reels_video_view_total_time": 907383
+      "ig_reels_avg_watch_time": 6568,
+      "ig_reels_video_view_total_time": 913016
     },
     {
       "id": "18109283267565400",
       "permalink": "https://www.instagram.com/reel/DhiCWrwx_kB/",
       "posted": "2026-12-29T12:06:14+0000",
       "caption": "Du verkaufst etwas und rundest zu deinen Gunsten. Damit begi",
-      "views": 811,
-      "reach": 674,
-      "likes": 14,
+      "views": 1231,
+      "reach": 1073,
+      "likes": 26,
       "comments": 1,
-      "shares": 11,
-      "saved": 6,
-      "total_interactions": 34,
-      "ig_reels_avg_watch_time": 9779,
-      "ig_reels_video_view_total_time": 6669593
+      "shares": 12,
+      "saved": 10,
+      "total_interactions": 52,
+      "ig_reels_avg_watch_time": 11147,
+      "ig_reels_video_view_total_time": 11871845
     },
     {
       "id": "18008049503800564",
       "permalink": "https://www.instagram.com/reel/DhgdLaHB2z-/",
       "posted": "2026-12-28T21:22:11+0000",
       "caption": "Du leihst dir Geld und gibst etwas als Pfand. Die Rollen sin",
-      "views": 216,
-      "reach": 178,
+      "views": 217,
+      "reach": 179,
       "likes": 4,
       "comments": 1,
       "shares": 2,
       "saved": 0,
       "total_interactions": 7,
-      "ig_reels_avg_watch_time": 5672,
-      "ig_reels_video_view_total_time": 1015292
+      "ig_reels_avg_watch_time": 5644,
+      "ig_reels_video_view_total_time": 1016055
     },
     {
       "id": "18091872446687439",
@@ -1240,15 +1245,15 @@
       "permalink": "https://www.instagram.com/reel/DhVy-xBgFfJ/",
       "posted": "2026-12-24T18:01:02+0000",
       "caption": "Du schreibst dir die Liste jedes Jahr neu. Jedes Jahr hält s",
-      "views": 208,
-      "reach": 162,
+      "views": 209,
+      "reach": 163,
       "likes": 1,
       "comments": 1,
       "shares": 0,
       "saved": 0,
       "total_interactions": 2,
-      "ig_reels_avg_watch_time": 3194,
-      "ig_reels_video_view_total_time": 530230
+      "ig_reels_avg_watch_time": 3184,
+      "ig_reels_video_view_total_time": 531746
     },
     {
       "id": "18003433089029100",
@@ -1285,15 +1290,15 @@
       "permalink": "https://www.instagram.com/reel/DhS35i1B6ml/",
       "posted": "2026-12-23T14:46:08+0000",
       "caption": "Jemand sagt dir etwas zu und hält es nicht. Der Koran zählt ",
-      "views": 1342,
-      "reach": 1141,
+      "views": 1344,
+      "reach": 1143,
       "likes": 45,
       "comments": 1,
       "shares": 7,
       "saved": 22,
       "total_interactions": 79,
-      "ig_reels_avg_watch_time": 30487,
-      "ig_reels_video_view_total_time": 35487711
+      "ig_reels_avg_watch_time": 30462,
+      "ig_reels_video_view_total_time": 35488844
     },
     {
       "id": "17999377788085328",
@@ -1330,15 +1335,15 @@
       "permalink": "https://www.instagram.com/reel/DhOSru3Kl01/",
       "posted": "2026-12-21T20:03:47+0000",
       "caption": "Deine Kollegin fragt, ob ihr an Jesus glaubt. Seine Geburt s",
-      "views": 250,
+      "views": 251,
       "reach": 192,
       "likes": 4,
       "comments": 1,
       "shares": 2,
       "saved": 1,
       "total_interactions": 9,
-      "ig_reels_avg_watch_time": 8858,
-      "ig_reels_video_view_total_time": 1709600
+      "ig_reels_avg_watch_time": 8818,
+      "ig_reels_video_view_total_time": 1710722
     },
     {
       "id": "18033132710928256",
@@ -1552,11 +1557,11 @@
     }
   ],
   "konto_tag": {
-    "reach": 1507,
-    "profile_views": 10,
-    "accounts_engaged": 64,
-    "total_interactions": 83,
-    "at": "2026-12-30T01:33:18.882Z"
+    "reach": 1505,
+    "profile_views": 5,
+    "accounts_engaged": 60,
+    "total_interactions": 74,
+    "at": "2026-12-30T08:36:08.757Z"
   },
   "trichter": [
     {
@@ -2246,6 +2251,14 @@
       "profile_views": 10,
       "accounts_engaged": 64,
       "total_interactions": 83
+    },
+    {
+      "at": "2026-12-30T08:36:08.757Z",
+      "followers": 1464,
+      "reach": 1505,
+      "profile_views": 5,
+      "accounts_engaged": 60,
+      "total_interactions": 74
     }
   ]
 }
