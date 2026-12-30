@@ -1836,14 +1836,28 @@
     "brand": "nurwissen",
     "file": "nurwissen-083-geld.mp4",
     "publish_at": "2026-12-30T18:00:00.000Z",
-    "status": "ready",
+    "status": "posted",
     "targets": [
       "instagram",
       "youtube"
     ],
     "caption": "Jemand hat dir etwas verkauft, was du nicht wolltest. Dafür gibt es eine Bedingung.\n\nDer Koran kennt für einen Kauf eine Bedingung, die weder Preis noch Vertrag ist:\n\n„Es sei denn, es ist ein Handel in gegenseitigem Einvernehmen.\" (4:29, andere Zählung 4:30)\n\nDas Wort kommt von zufrieden, nicht von zugestimmt. Wer unter Druck zustimmt, stimmt zu — zufrieden ist er nicht. Davor steht das Verbot, zu Unrecht zu nehmen; der Handel ist die Ausnahme davon.\n\nJemand hat dir etwas verkauft, was du nicht wolltest. Warst du damals zufrieden?\n\nHier gibt es jeden Abend einen Vers mit Quelle und Zählung — @nurwissen_official\n\nQuellen: Koran 4:29 (andere Zählung 4:30)\n\n#islam #koran #muslim #wissen #deutsch",
     "first_comment": "Das Wort kommt von zufrieden, nicht von zugestimmt. Warst du bei deinem letzten Kauf zufrieden?",
-    "thumb_offset": 4500
+    "thumb_offset": 4500,
+    "results": {
+      "instagram": {
+        "media_id": "18125931419319727",
+        "trial": false,
+        "cover": true
+      },
+      "youtube": {
+        "video_id": "uB_iVo8_ns0"
+      }
+    },
+    "media_id": "18125931419319727",
+    "first_comment_id": "18139513426788825",
+    "youtube_id": "uB_iVo8_ns0",
+    "posted_at": "2026-12-30T18:15:35.412Z"
   },
   {
     "id": "084",
