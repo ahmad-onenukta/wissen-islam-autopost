@@ -1184,15 +1184,20 @@
       "at": "2026-12-31T03:01:27.708Z",
       "followers": 1464,
       "views_total": 14410
+    },
+    {
+      "at": "2026-12-31T10:37:56.903Z",
+      "followers": 1463,
+      "views_total": 14422
     }
   ],
   "account": {
     "username": "nurwissen_official",
-    "followers_count": 1464,
+    "followers_count": 1463,
     "follows_count": 0,
     "media_count": 76,
     "id": "28768435396155579",
-    "at": "2026-12-31T03:01:27.708Z"
+    "at": "2026-12-31T10:37:56.903Z"
   },
   "reels": [
     {
@@ -1200,30 +1205,30 @@
       "permalink": "https://www.instagram.com/reel/DhlRmO6BZNC/",
       "posted": "2026-12-30T18:17:28+0000",
       "caption": "Jemand hat dir etwas verkauft, was du nicht wolltest. Dafür ",
-      "views": 172,
-      "reach": 133,
+      "views": 175,
+      "reach": 136,
       "likes": 2,
       "comments": 1,
       "shares": 0,
       "saved": 1,
       "total_interactions": 4,
-      "ig_reels_avg_watch_time": 6027,
-      "ig_reels_video_view_total_time": 807668
+      "ig_reels_avg_watch_time": 5954,
+      "ig_reels_video_view_total_time": 809818
     },
     {
       "id": "17924903889493244",
       "permalink": "https://www.instagram.com/reel/Dhk68IWBPRA/",
       "posted": "2026-12-30T14:59:43+0000",
       "caption": "Du könntest einen Streit mit Geld beenden. Der Richter kommt",
-      "views": 160,
-      "reach": 138,
+      "views": 163,
+      "reach": 139,
       "likes": 1,
       "comments": 1,
       "shares": 0,
       "saved": 0,
       "total_interactions": 2,
-      "ig_reels_avg_watch_time": 3845,
-      "ig_reels_video_view_total_time": 530710
+      "ig_reels_avg_watch_time": 3850,
+      "ig_reels_video_view_total_time": 535261
     },
     {
       "id": "18120303406848748",
@@ -1245,15 +1250,15 @@
       "permalink": "https://www.instagram.com/reel/DhiCWrwx_kB/",
       "posted": "2026-12-29T12:06:14+0000",
       "caption": "Du verkaufst etwas und rundest zu deinen Gunsten. Damit begi",
-      "views": 1252,
-      "reach": 1095,
-      "likes": 26,
+      "views": 1256,
+      "reach": 1097,
+      "likes": 27,
       "comments": 1,
       "shares": 12,
       "saved": 10,
-      "total_interactions": 52,
-      "ig_reels_avg_watch_time": 11125,
-      "ig_reels_video_view_total_time": 12082489
+      "total_interactions": 53,
+      "ig_reels_avg_watch_time": 11143,
+      "ig_reels_video_view_total_time": 12124438
     },
     {
       "id": "18008049503800564",
@@ -1365,15 +1370,15 @@
       "permalink": "https://www.instagram.com/reel/DhQUCYlMnjP/",
       "posted": "2026-12-22T14:54:27+0000",
       "caption": "Jemand hat dir geholfen und erinnert dich seitdem daran. Der",
-      "views": 244,
-      "reach": 178,
+      "views": 246,
+      "reach": 179,
       "likes": 3,
       "comments": 1,
       "shares": 4,
       "saved": 1,
       "total_interactions": 9,
-      "ig_reels_avg_watch_time": 8454,
-      "ig_reels_video_view_total_time": 1530354
+      "ig_reels_avg_watch_time": 8439,
+      "ig_reels_video_view_total_time": 1535975
     },
     {
       "id": "18658047958027886",
@@ -1572,11 +1577,11 @@
     }
   ],
   "konto_tag": {
-    "reach": 1900,
-    "profile_views": 6,
-    "accounts_engaged": 75,
-    "total_interactions": 94,
-    "at": "2026-12-31T03:01:27.708Z"
+    "reach": 572,
+    "profile_views": 1,
+    "accounts_engaged": 19,
+    "total_interactions": 22,
+    "at": "2026-12-31T10:37:56.903Z"
   },
   "trichter": [
     {
@@ -2298,6 +2303,14 @@
       "profile_views": 6,
       "accounts_engaged": 75,
       "total_interactions": 94
+    },
+    {
+      "at": "2026-12-31T10:37:56.903Z",
+      "followers": 1463,
+      "reach": 572,
+      "profile_views": 1,
+      "accounts_engaged": 19,
+      "total_interactions": 22
     }
   ]
 }
