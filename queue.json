@@ -1892,14 +1892,28 @@
     "brand": "nurwissen",
     "file": "nurwissen-085-geld.mp4",
     "publish_at": "2026-12-31T18:00:00.000Z",
-    "status": "ready",
+    "status": "posted",
     "targets": [
       "instagram",
       "youtube"
     ],
     "caption": "Du schaust jeden Abend auf dein Konto. Genau dieser Mensch steht im Koran.\n\nDer Koran beschreibt diesen Menschen in einer Sure mit neun Versen, und der zweite trifft sofort:\n\n„Der Vermögen sammelt und es immer wieder zählt.\" (104:2, andere Zählung 104:3)\n\nDas Zählen ist hier kein Überblick, sondern ein Verhältnis. Der Vers davor nennt den Grund: es beginnt mit dem Reden über andere. Lästern und Zählen stehen nebeneinander — beides misst, wer mehr hat.\n\nDu schaust jeden Abend auf dein Konto. Wie oft am Tag schaust du nach?\n\nHier gibt es jeden Abend einen Vers mit Quelle und Zählung — @nurwissen_official\n\nQuellen: Koran 104:1-2 (andere Zählung 104:2-3)\n\n#islam #koran #muslim #wissen #deutsch",
     "first_comment": "Lästern und Zählen stehen im selben Abschnitt — beides misst, wer mehr hat. Wie oft schaust du nach?",
-    "thumb_offset": 4500
+    "thumb_offset": 4500,
+    "results": {
+      "instagram": {
+        "media_id": "18121343099037580",
+        "trial": false,
+        "cover": true
+      },
+      "youtube": {
+        "video_id": "rzrvWMR7xac"
+      }
+    },
+    "media_id": "18121343099037580",
+    "first_comment_id": "18464764561122919",
+    "youtube_id": "rzrvWMR7xac",
+    "posted_at": "2026-12-31T18:23:22.378Z"
   },
   {
     "id": "086",
