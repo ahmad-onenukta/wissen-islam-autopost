@@ -1189,91 +1189,126 @@
       "at": "2026-12-31T10:37:56.903Z",
       "followers": 1463,
       "views_total": 14422
+    },
+    {
+      "at": "2026-12-31T18:37:51.551Z",
+      "followers": 1462,
+      "views_total": 14154
     }
   ],
   "account": {
     "username": "nurwissen_official",
-    "followers_count": 1463,
+    "followers_count": 1462,
     "follows_count": 0,
-    "media_count": 76,
+    "media_count": 78,
     "id": "28768435396155579",
-    "at": "2026-12-31T10:37:56.903Z"
+    "at": "2026-12-31T18:37:51.551Z"
   },
   "reels": [
+    {
+      "id": "18121343099037580",
+      "permalink": "https://www.instagram.com/reel/Dhn3M0oPtHH/",
+      "posted": "2026-12-31T18:24:45+0000",
+      "caption": "Du schaust jeden Abend auf dein Konto. Genau dieser Mensch s",
+      "views": 15,
+      "reach": 0,
+      "likes": 0,
+      "comments": 1,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 1,
+      "ig_reels_avg_watch_time": 0,
+      "ig_reels_video_view_total_time": 0
+    },
+    {
+      "id": "18201309898397871",
+      "permalink": "https://www.instagram.com/reel/DhnhV6ZxHaV/",
+      "posted": "2026-12-31T15:13:06+0000",
+      "caption": "Du legst Geld zurück und rührst es nicht an. Dabei geht es u",
+      "views": 150,
+      "reach": 125,
+      "likes": 0,
+      "comments": 1,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 1,
+      "ig_reels_avg_watch_time": 7087,
+      "ig_reels_video_view_total_time": 878844
+    },
     {
       "id": "18125931419319727",
       "permalink": "https://www.instagram.com/reel/DhlRmO6BZNC/",
       "posted": "2026-12-30T18:17:28+0000",
       "caption": "Jemand hat dir etwas verkauft, was du nicht wolltest. Dafür ",
-      "views": 175,
-      "reach": 136,
+      "views": 181,
+      "reach": 141,
       "likes": 2,
       "comments": 1,
       "shares": 0,
       "saved": 1,
       "total_interactions": 4,
-      "ig_reels_avg_watch_time": 5954,
-      "ig_reels_video_view_total_time": 809818
+      "ig_reels_avg_watch_time": 5821,
+      "ig_reels_video_view_total_time": 820853
     },
     {
       "id": "17924903889493244",
       "permalink": "https://www.instagram.com/reel/Dhk68IWBPRA/",
       "posted": "2026-12-30T14:59:43+0000",
       "caption": "Du könntest einen Streit mit Geld beenden. Der Richter kommt",
-      "views": 163,
-      "reach": 139,
+      "views": 167,
+      "reach": 142,
       "likes": 1,
       "comments": 1,
       "shares": 0,
       "saved": 0,
       "total_interactions": 2,
-      "ig_reels_avg_watch_time": 3850,
-      "ig_reels_video_view_total_time": 535261
+      "ig_reels_avg_watch_time": 3792,
+      "ig_reels_video_view_total_time": 538564
     },
     {
       "id": "18120303406848748",
       "permalink": "https://www.instagram.com/reel/DhiuWsYRrCF/",
       "posted": "2026-12-29T18:30:56+0000",
       "caption": "In der Familie verwaltet jemand das Geld eines Kindes. Dafür",
-      "views": 196,
-      "reach": 149,
+      "views": 197,
+      "reach": 150,
       "likes": 2,
       "comments": 1,
       "shares": 0,
       "saved": 0,
       "total_interactions": 3,
-      "ig_reels_avg_watch_time": 6630,
-      "ig_reels_video_view_total_time": 987891
+      "ig_reels_avg_watch_time": 6588,
+      "ig_reels_video_view_total_time": 988214
     },
     {
       "id": "18109283267565400",
       "permalink": "https://www.instagram.com/reel/DhiCWrwx_kB/",
       "posted": "2026-12-29T12:06:14+0000",
       "caption": "Du verkaufst etwas und rundest zu deinen Gunsten. Damit begi",
-      "views": 1256,
-      "reach": 1097,
+      "views": 1258,
+      "reach": 1101,
       "likes": 27,
       "comments": 1,
       "shares": 12,
       "saved": 10,
       "total_interactions": 53,
-      "ig_reels_avg_watch_time": 11143,
-      "ig_reels_video_view_total_time": 12124438
+      "ig_reels_avg_watch_time": 11120,
+      "ig_reels_video_view_total_time": 12132102
     },
     {
       "id": "18008049503800564",
       "permalink": "https://www.instagram.com/reel/DhgdLaHB2z-/",
       "posted": "2026-12-28T21:22:11+0000",
       "caption": "Du leihst dir Geld und gibst etwas als Pfand. Die Rollen sin",
-      "views": 224,
-      "reach": 182,
+      "views": 226,
+      "reach": 184,
       "likes": 4,
       "comments": 1,
       "shares": 2,
       "saved": 0,
       "total_interactions": 7,
-      "ig_reels_avg_watch_time": 6151,
-      "ig_reels_video_view_total_time": 1131854
+      "ig_reels_avg_watch_time": 6128,
+      "ig_reels_video_view_total_time": 1133799
     },
     {
       "id": "18091872446687439",
@@ -1295,30 +1330,30 @@
       "permalink": "https://www.instagram.com/reel/DhVy-xBgFfJ/",
       "posted": "2026-12-24T18:01:02+0000",
       "caption": "Du schreibst dir die Liste jedes Jahr neu. Jedes Jahr hält s",
-      "views": 212,
-      "reach": 166,
+      "views": 216,
+      "reach": 167,
       "likes": 1,
       "comments": 1,
       "shares": 0,
       "saved": 0,
       "total_interactions": 2,
-      "ig_reels_avg_watch_time": 3202,
-      "ig_reels_video_view_total_time": 544481
+      "ig_reels_avg_watch_time": 3178,
+      "ig_reels_video_view_total_time": 546743
     },
     {
       "id": "18003433089029100",
       "permalink": "https://www.instagram.com/reel/DhVcwGFvH4_/",
       "posted": "2026-12-24T14:46:48+0000",
       "caption": "Jemand fragt dich, wie dein Jahr war. Du zählst auf, und es ",
-      "views": 208,
-      "reach": 151,
+      "views": 209,
+      "reach": 152,
       "likes": 0,
       "comments": 1,
       "shares": 0,
       "saved": 0,
       "total_interactions": 1,
-      "ig_reels_avg_watch_time": 4453,
-      "ig_reels_video_view_total_time": 681378
+      "ig_reels_avg_watch_time": 4424,
+      "ig_reels_video_view_total_time": 681384
     },
     {
       "id": "17928259218451698",
@@ -1340,15 +1375,15 @@
       "permalink": "https://www.instagram.com/reel/DhS35i1B6ml/",
       "posted": "2026-12-23T14:46:08+0000",
       "caption": "Jemand sagt dir etwas zu und hält es nicht. Der Koran zählt ",
-      "views": 1345,
+      "views": 1346,
       "reach": 1143,
       "likes": 45,
       "comments": 1,
       "shares": 7,
       "saved": 22,
       "total_interactions": 79,
-      "ig_reels_avg_watch_time": 30418,
-      "ig_reels_video_view_total_time": 35498595
+      "ig_reels_avg_watch_time": 30393,
+      "ig_reels_video_view_total_time": 35499371
     },
     {
       "id": "17999377788085328",
@@ -1370,15 +1405,15 @@
       "permalink": "https://www.instagram.com/reel/DhQUCYlMnjP/",
       "posted": "2026-12-22T14:54:27+0000",
       "caption": "Jemand hat dir geholfen und erinnert dich seitdem daran. Der",
-      "views": 246,
-      "reach": 179,
+      "views": 247,
+      "reach": 180,
       "likes": 3,
       "comments": 1,
       "shares": 4,
       "saved": 1,
       "total_interactions": 9,
-      "ig_reels_avg_watch_time": 8439,
-      "ig_reels_video_view_total_time": 1535975
+      "ig_reels_avg_watch_time": 8453,
+      "ig_reels_video_view_total_time": 1547005
     },
     {
       "id": "18658047958027886",
@@ -1400,15 +1435,15 @@
       "permalink": "https://www.instagram.com/reel/DhLgDLzBRf-/",
       "posted": "2026-12-20T18:03:14+0000",
       "caption": "Dein Kollege fragt, was du Silvester machst. Du suchst drei ",
-      "views": 246,
-      "reach": 190,
+      "views": 247,
+      "reach": 191,
       "likes": 3,
       "comments": 1,
       "shares": 0,
       "saved": 1,
       "total_interactions": 5,
-      "ig_reels_avg_watch_time": 8148,
-      "ig_reels_video_view_total_time": 1540061
+      "ig_reels_avg_watch_time": 8129,
+      "ig_reels_video_view_total_time": 1544584
     },
     {
       "id": "18084326141721276",
@@ -1460,15 +1495,15 @@
       "permalink": "https://www.instagram.com/reel/DhI7ACGzRIi/",
       "posted": "2026-12-19T18:01:00+0000",
       "caption": "Jemand fragt dich, ob du ihm Geld leihst. Der Koran nennt da",
-      "views": 1554,
-      "reach": 1277,
+      "views": 1556,
+      "reach": 1280,
       "likes": 23,
       "comments": 1,
       "shares": 17,
       "saved": 16,
       "total_interactions": 58,
-      "ig_reels_avg_watch_time": 14603,
-      "ig_reels_video_view_total_time": 18926256
+      "ig_reels_avg_watch_time": 14604,
+      "ig_reels_video_view_total_time": 18956683
     },
     {
       "id": "18124904873084798",
@@ -1544,44 +1579,14 @@
       "total_interactions": 30,
       "ig_reels_avg_watch_time": 15008,
       "ig_reels_video_view_total_time": 17274840
-    },
-    {
-      "id": "18132129269477845",
-      "permalink": "https://www.instagram.com/reel/Dg0mLX8gP2w/",
-      "posted": "2026-12-11T20:33:53+0000",
-      "caption": "Du verdienst mehr als früher. Und es reicht trotzdem nicht.\n",
-      "views": 226,
-      "reach": 181,
-      "likes": 2,
-      "comments": 1,
-      "shares": 2,
-      "saved": 0,
-      "total_interactions": 5,
-      "ig_reels_avg_watch_time": 4957,
-      "ig_reels_video_view_total_time": 892366
-    },
-    {
-      "id": "18114011177349548",
-      "permalink": "https://www.instagram.com/reel/Dgx5Fp1R3TU/",
-      "posted": "2026-12-10T19:21:20+0000",
-      "caption": "Du hast einen Vertrag mit Handschlag geschlossen. Der längst",
-      "views": 232,
-      "reach": 180,
-      "likes": 2,
-      "comments": 1,
-      "shares": 0,
-      "saved": 0,
-      "total_interactions": 3,
-      "ig_reels_avg_watch_time": 7148,
-      "ig_reels_video_view_total_time": 1329679
     }
   ],
   "konto_tag": {
-    "reach": 572,
-    "profile_views": 1,
-    "accounts_engaged": 19,
-    "total_interactions": 22,
-    "at": "2026-12-31T10:37:56.903Z"
+    "reach": 744,
+    "profile_views": 4,
+    "accounts_engaged": 22,
+    "total_interactions": 27,
+    "at": "2026-12-31T18:37:51.551Z"
   },
   "trichter": [
     {
@@ -2311,6 +2316,14 @@
       "profile_views": 1,
       "accounts_engaged": 19,
       "total_interactions": 22
+    },
+    {
+      "at": "2026-12-31T18:37:51.551Z",
+      "followers": 1462,
+      "reach": 744,
+      "profile_views": 4,
+      "accounts_engaged": 22,
+      "total_interactions": 27
     }
   ]
 }
