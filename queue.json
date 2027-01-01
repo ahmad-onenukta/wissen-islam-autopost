@@ -1948,13 +1948,27 @@
     "brand": "nurwissen",
     "file": "nurwissen-087-streit.mp4",
     "publish_at": "2027-01-01T18:00:00.000Z",
-    "status": "ready",
+    "status": "posted",
     "targets": [
       "instagram",
       "youtube"
     ],
     "caption": "Jemand hat dich hintergangen, und du könntest ihn fertigmachen. Genau so ein Fall steht hinter einem Vers.\n\nDieser Vers entstand nach einem echten Fall: ein Mann hatte einen Verwandten unterstützt und schwor danach, es nie wieder zu tun.\n\n„Sie sollen verzeihen und nachsehen. Wollt ihr nicht, dass Gott euch vergibt?\" (24:22, andere Zählung 24:23)\n\nEs stehen zwei Wörter da. Verzeihen heißt: die Strafe lassen. Nachsehen heißt: nicht mehr davon reden. Das zweite ist das schwerere — man kann verzeihen und trotzdem erzählen.\n\nJemand hat dich hintergangen. Hast du es verziehen oder nur nicht mehr erwähnt?\n\nHier gibt es jeden Abend einen Vers mit Quelle und Zählung — @nurwissen_official\n\nQuellen: Koran 24:22 (andere Zählung 24:23)\n\n#islam #koran #muslim #wissen #deutsch",
     "first_comment": "Verzeihen heißt die Strafe lassen, nachsehen heißt nicht mehr davon reden. Das zweite ist das schwerere.",
-    "thumb_offset": 4500
+    "thumb_offset": 4500,
+    "results": {
+      "instagram": {
+        "media_id": "18100416731174804",
+        "trial": false,
+        "cover": true
+      },
+      "youtube": {
+        "video_id": "Tbgsy4-h7es"
+      }
+    },
+    "media_id": "18100416731174804",
+    "first_comment_id": "18084689996409866",
+    "youtube_id": "Tbgsy4-h7es",
+    "posted_at": "2027-01-01T18:43:26.618Z"
   }
 ]
