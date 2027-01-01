@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T00:20:42.094Z",
+  "generated_at": "2027-01-01T07:35:20.800Z",
   "brands": [
     {
       "slug": "nurwissen",
@@ -20,7 +20,7 @@
         "facebook": ""
       },
       "voice": "robert",
-      "followers": 1463,
+      "followers": 1465,
       "counts": {
         "script": 1,
         "checked": 0,
@@ -33,9 +33,9 @@
       },
       "runway_days": 2,
       "next": "2027-01-01T12:00:00.000Z",
-      "views_total": 14538,
-      "avg_views": 632,
-      "engagement_rate": 5.1
+      "views_total": 15056,
+      "avg_views": 655,
+      "engagement_rate": 5
     }
   ],
   "pipeline": [
@@ -3164,8 +3164,8 @@
       "media_id": "18003433089029100",
       "permalink": "https://www.instagram.com/reel/DhVcwGFvH4_/",
       "metrics": {
-        "views": 209,
-        "reach": 152,
+        "views": 210,
+        "reach": 153,
         "likes": 0,
         "comments": 1,
         "shares": 0,
@@ -3435,7 +3435,7 @@
       "permalink": "https://www.instagram.com/reel/DhgdLaHB2z-/",
       "metrics": {
         "views": 226,
-        "reach": 184,
+        "reach": 185,
         "likes": 4,
         "comments": 1,
         "shares": 2,
@@ -3542,8 +3542,8 @@
       "media_id": "18120303406848748",
       "permalink": "https://www.instagram.com/reel/DhiuWsYRrCF/",
       "metrics": {
-        "views": 199,
-        "reach": 151,
+        "views": 201,
+        "reach": 153,
         "likes": 2,
         "comments": 1,
         "shares": 0,
@@ -3596,8 +3596,8 @@
       "media_id": "17924903889493244",
       "permalink": "https://www.instagram.com/reel/Dhk68IWBPRA/",
       "metrics": {
-        "views": 171,
-        "reach": 145,
+        "views": 173,
+        "reach": 146,
         "likes": 1,
         "comments": 1,
         "shares": 0,
@@ -3650,8 +3650,8 @@
       "media_id": "18125931419319727",
       "permalink": "https://www.instagram.com/reel/DhlRmO6BZNC/",
       "metrics": {
-        "views": 184,
-        "reach": 143,
+        "views": 185,
+        "reach": 145,
         "likes": 2,
         "comments": 1,
         "shares": 0,
@@ -3704,8 +3704,8 @@
       "media_id": "18201309898397871",
       "permalink": "https://www.instagram.com/reel/DhnhV6ZxHaV/",
       "metrics": {
-        "views": 159,
-        "reach": 132,
+        "views": 166,
+        "reach": 137,
         "likes": 0,
         "comments": 1,
         "shares": 0,
@@ -3758,12 +3758,12 @@
       "media_id": "18121343099037580",
       "permalink": "https://www.instagram.com/reel/Dhn3M0oPtHH/",
       "metrics": {
-        "views": 839,
-        "reach": 619,
-        "likes": 13,
+        "views": 1344,
+        "reach": 1090,
+        "likes": 21,
         "comments": 1,
-        "shares": 1,
-        "saved": 8
+        "shares": 10,
+        "saved": 9
       },
       "order_rank": 999
     },
@@ -3847,18 +3847,13 @@
   "stats": {
     "account": {
       "username": "nurwissen_official",
-      "followers_count": 1463,
+      "followers_count": 1465,
       "follows_count": 0,
       "media_count": 78,
       "id": "28768435396155579",
-      "at": "2027-01-01T00:20:19.649Z"
+      "at": "2027-01-01T07:35:03.319Z"
     },
     "history": [
-      {
-        "at": "2026-10-29T23:57:38.095Z",
-        "followers": 652,
-        "views_total": 154174
-      },
       {
         "at": "2026-10-30T05:52:12.035Z",
         "followers": 655,
@@ -4853,6 +4848,11 @@
         "at": "2027-01-01T00:20:19.649Z",
         "followers": 1463,
         "views_total": 15000
+      },
+      {
+        "at": "2027-01-01T07:35:03.319Z",
+        "followers": 1465,
+        "views_total": 15519
       }
     ],
     "reels": [
@@ -4861,75 +4861,75 @@
         "permalink": "https://www.instagram.com/reel/Dhn3M0oPtHH/",
         "posted": "2026-12-31T18:24:45+0000",
         "caption": "Du schaust jeden Abend auf dein Konto. Genau dieser Mensch s",
-        "views": 839,
-        "reach": 619,
-        "likes": 13,
+        "views": 1344,
+        "reach": 1090,
+        "likes": 21,
         "comments": 1,
-        "shares": 1,
-        "saved": 8,
-        "total_interactions": 23,
-        "ig_reels_avg_watch_time": 9434,
-        "ig_reels_video_view_total_time": 5858786
+        "shares": 10,
+        "saved": 9,
+        "total_interactions": 41,
+        "ig_reels_avg_watch_time": 11567,
+        "ig_reels_video_view_total_time": 12828429
       },
       {
         "id": "18201309898397871",
         "permalink": "https://www.instagram.com/reel/DhnhV6ZxHaV/",
         "posted": "2026-12-31T15:13:06+0000",
         "caption": "Du legst Geld zurück und rührst es nicht an. Dabei geht es u",
-        "views": 159,
-        "reach": 132,
+        "views": 166,
+        "reach": 137,
         "likes": 0,
         "comments": 1,
         "shares": 0,
         "saved": 0,
         "total_interactions": 1,
-        "ig_reels_avg_watch_time": 6796,
-        "ig_reels_video_view_total_time": 890328
+        "ig_reels_avg_watch_time": 6628,
+        "ig_reels_video_view_total_time": 901519
       },
       {
         "id": "18125931419319727",
         "permalink": "https://www.instagram.com/reel/DhlRmO6BZNC/",
         "posted": "2026-12-30T18:17:28+0000",
         "caption": "Jemand hat dir etwas verkauft, was du nicht wolltest. Dafür ",
-        "views": 184,
-        "reach": 143,
+        "views": 185,
+        "reach": 145,
         "likes": 2,
         "comments": 1,
         "shares": 0,
         "saved": 1,
         "total_interactions": 4,
-        "ig_reels_avg_watch_time": 5757,
-        "ig_reels_video_view_total_time": 823326
+        "ig_reels_avg_watch_time": 5703,
+        "ig_reels_video_view_total_time": 826993
       },
       {
         "id": "17924903889493244",
         "permalink": "https://www.instagram.com/reel/Dhk68IWBPRA/",
         "posted": "2026-12-30T14:59:43+0000",
         "caption": "Du könntest einen Streit mit Geld beenden. Der Richter kommt",
-        "views": 171,
-        "reach": 145,
+        "views": 173,
+        "reach": 146,
         "likes": 1,
         "comments": 1,
         "shares": 0,
         "saved": 0,
         "total_interactions": 2,
-        "ig_reels_avg_watch_time": 3745,
-        "ig_reels_video_view_total_time": 543059
+        "ig_reels_avg_watch_time": 3734,
+        "ig_reels_video_view_total_time": 545218
       },
       {
         "id": "18120303406848748",
         "permalink": "https://www.instagram.com/reel/DhiuWsYRrCF/",
         "posted": "2026-12-29T18:30:56+0000",
         "caption": "In der Familie verwaltet jemand das Geld eines Kindes. Dafür",
-        "views": 199,
-        "reach": 151,
+        "views": 201,
+        "reach": 153,
         "likes": 2,
         "comments": 1,
         "shares": 0,
         "saved": 0,
         "total_interactions": 3,
-        "ig_reels_avg_watch_time": 6554,
-        "ig_reels_video_view_total_time": 989772
+        "ig_reels_avg_watch_time": 6523,
+        "ig_reels_video_view_total_time": 998099
       },
       {
         "id": "18109283267565400",
@@ -4952,7 +4952,7 @@
         "posted": "2026-12-28T21:22:11+0000",
         "caption": "Du leihst dir Geld und gibst etwas als Pfand. Die Rollen sin",
         "views": 226,
-        "reach": 184,
+        "reach": 185,
         "likes": 4,
         "comments": 1,
         "shares": 2,
@@ -4996,15 +4996,15 @@
         "permalink": "https://www.instagram.com/reel/DhVcwGFvH4_/",
         "posted": "2026-12-24T14:46:48+0000",
         "caption": "Jemand fragt dich, wie dein Jahr war. Du zählst auf, und es ",
-        "views": 209,
-        "reach": 152,
+        "views": 210,
+        "reach": 153,
         "likes": 0,
         "comments": 1,
         "shares": 0,
         "saved": 0,
         "total_interactions": 1,
-        "ig_reels_avg_watch_time": 4424,
-        "ig_reels_video_view_total_time": 681384
+        "ig_reels_avg_watch_time": 4400,
+        "ig_reels_video_view_total_time": 682012
       },
       {
         "id": "17928259218451698",
@@ -5086,15 +5086,15 @@
         "permalink": "https://www.instagram.com/reel/DhLgDLzBRf-/",
         "posted": "2026-12-20T18:03:14+0000",
         "caption": "Dein Kollege fragt, was du Silvester machst. Du suchst drei ",
-        "views": 250,
-        "reach": 194,
+        "views": 251,
+        "reach": 195,
         "likes": 3,
         "comments": 1,
         "shares": 0,
         "saved": 1,
         "total_interactions": 5,
-        "ig_reels_avg_watch_time": 8075,
-        "ig_reels_video_view_total_time": 1550410
+        "ig_reels_avg_watch_time": 8040,
+        "ig_reels_video_view_total_time": 1551854
       },
       {
         "id": "18084326141721276",
@@ -5296,8 +5296,8 @@
   "health": {
     "min_runway": 3,
     "last_post": "2026-12-31T18:23:22.378Z",
-    "last_post_hours": 6,
-    "last_engage": "2027-01-01T00:20:19.649Z",
+    "last_post_hours": 13,
+    "last_engage": "2027-01-01T07:35:03.319Z",
     "last_engage_hours": 0,
     "scripts_total": 81,
     "videos_ready": 2,
