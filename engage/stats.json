@@ -1209,76 +1209,96 @@
       "at": "2027-01-01T16:02:48.730Z",
       "followers": 1465,
       "views_total": 14326
+    },
+    {
+      "at": "2027-01-01T22:12:04.755Z",
+      "followers": 1465,
+      "views_total": 14304
     }
   ],
   "account": {
     "username": "nurwissen_official",
     "followers_count": 1465,
     "follows_count": 0,
-    "media_count": 79,
+    "media_count": 80,
     "id": "28768435396155579",
-    "at": "2027-01-01T16:02:48.730Z"
+    "at": "2027-01-01T22:12:04.755Z"
   },
   "reels": [
+    {
+      "id": "18100416731174804",
+      "permalink": "https://www.instagram.com/reel/DhqeSwZNB3k/",
+      "posted": "2027-01-01T18:43:58+0000",
+      "caption": "Jemand hat dich hintergangen, und du könntest ihn fertigmach",
+      "views": 183,
+      "reach": 140,
+      "likes": 2,
+      "comments": 1,
+      "shares": 1,
+      "saved": 1,
+      "total_interactions": 5,
+      "ig_reels_avg_watch_time": 9460,
+      "ig_reels_video_view_total_time": 1324472
+    },
     {
       "id": "18135632992882388",
       "permalink": "https://www.instagram.com/reel/DhpyB1_h6HD/",
       "posted": "2027-01-01T12:17:34+0000",
       "caption": "Dein Bruder hat Unrecht, und du weißt es. Trotzdem stellt di",
-      "views": 166,
-      "reach": 137,
+      "views": 174,
+      "reach": 144,
       "likes": 0,
       "comments": 1,
       "shares": 0,
       "saved": 0,
       "total_interactions": 1,
-      "ig_reels_avg_watch_time": 7833,
-      "ig_reels_video_view_total_time": 1057463
+      "ig_reels_avg_watch_time": 7574,
+      "ig_reels_video_view_total_time": 1083114
     },
     {
       "id": "18121343099037580",
       "permalink": "https://www.instagram.com/reel/Dhn3M0oPtHH/",
       "posted": "2026-12-31T18:24:45+0000",
       "caption": "Du schaust jeden Abend auf dein Konto. Genau dieser Mensch s",
-      "views": 1359,
+      "views": 1364,
       "reach": 1100,
       "likes": 21,
       "comments": 1,
-      "shares": 10,
+      "shares": 11,
       "saved": 9,
-      "total_interactions": 41,
-      "ig_reels_avg_watch_time": 11572,
-      "ig_reels_video_view_total_time": 12961319
+      "total_interactions": 42,
+      "ig_reels_avg_watch_time": 11571,
+      "ig_reels_video_view_total_time": 13006261
     },
     {
       "id": "18201309898397871",
       "permalink": "https://www.instagram.com/reel/DhnhV6ZxHaV/",
       "posted": "2026-12-31T15:13:06+0000",
       "caption": "Du legst Geld zurück und rührst es nicht an. Dabei geht es u",
-      "views": 172,
-      "reach": 139,
+      "views": 176,
+      "reach": 140,
       "likes": 0,
       "comments": 1,
       "shares": 0,
       "saved": 0,
       "total_interactions": 1,
-      "ig_reels_avg_watch_time": 6589,
-      "ig_reels_video_view_total_time": 909360
+      "ig_reels_avg_watch_time": 6602,
+      "ig_reels_video_view_total_time": 917746
     },
     {
       "id": "18125931419319727",
       "permalink": "https://www.instagram.com/reel/DhlRmO6BZNC/",
       "posted": "2026-12-30T18:17:28+0000",
       "caption": "Jemand hat dir etwas verkauft, was du nicht wolltest. Dafür ",
-      "views": 185,
-      "reach": 146,
+      "views": 187,
+      "reach": 147,
       "likes": 2,
       "comments": 1,
       "shares": 0,
       "saved": 1,
       "total_interactions": 4,
-      "ig_reels_avg_watch_time": 5703,
-      "ig_reels_video_view_total_time": 826993
+      "ig_reels_avg_watch_time": 5657,
+      "ig_reels_video_view_total_time": 831586
     },
     {
       "id": "17924903889493244",
@@ -1579,29 +1599,14 @@
       "total_interactions": 4,
       "ig_reels_avg_watch_time": 6506,
       "ig_reels_video_view_total_time": 1145185
-    },
-    {
-      "id": "18104364158435751",
-      "permalink": "https://www.instagram.com/reel/DhDxaldxXZm/",
-      "posted": "2026-12-17T18:01:03+0000",
-      "caption": "Dein Vater ruft an, wenn du keine Zeit hast. Der Koran verbi",
-      "views": 224,
-      "reach": 181,
-      "likes": 4,
-      "comments": 1,
-      "shares": 1,
-      "saved": 0,
-      "total_interactions": 6,
-      "ig_reels_avg_watch_time": 10611,
-      "ig_reels_video_view_total_time": 1857069
     }
   ],
   "konto_tag": {
-    "reach": 1648,
-    "profile_views": 8,
-    "accounts_engaged": 47,
-    "total_interactions": 72,
-    "at": "2027-01-01T16:02:48.730Z"
+    "reach": 1855,
+    "profile_views": 9,
+    "accounts_engaged": 59,
+    "total_interactions": 107,
+    "at": "2027-01-01T22:12:04.755Z"
   },
   "trichter": [
     {
@@ -2363,6 +2368,14 @@
       "profile_views": 8,
       "accounts_engaged": 47,
       "total_interactions": 72
+    },
+    {
+      "at": "2027-01-01T22:12:04.755Z",
+      "followers": 1465,
+      "reach": 1855,
+      "profile_views": 9,
+      "accounts_engaged": 59,
+      "total_interactions": 107
     }
   ]
 }
