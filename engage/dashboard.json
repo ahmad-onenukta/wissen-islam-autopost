@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T22:12:27.648Z",
+  "generated_at": "2027-01-02T02:54:25.616Z",
   "brands": [
     {
       "slug": "nurwissen",
@@ -20,7 +20,7 @@
         "facebook": ""
       },
       "voice": "robert",
-      "followers": 1465,
+      "followers": 1464,
       "counts": {
         "script": 1,
         "checked": 0,
@@ -33,8 +33,8 @@
       },
       "runway_days": 0,
       "next": null,
-      "views_total": 13841,
-      "avg_views": 602,
+      "views_total": 13862,
+      "avg_views": 603,
       "engagement_rate": 5.2
     }
   ],
@@ -3474,8 +3474,8 @@
       "media_id": "18109283267565400",
       "permalink": "https://www.instagram.com/reel/DhiCWrwx_kB/",
       "metrics": {
-        "views": 1259,
-        "reach": 1102,
+        "views": 1260,
+        "reach": 1103,
         "likes": 27,
         "comments": 1,
         "shares": 12,
@@ -3690,8 +3690,8 @@
       "media_id": "18201309898397871",
       "permalink": "https://www.instagram.com/reel/DhnhV6ZxHaV/",
       "metrics": {
-        "views": 176,
-        "reach": 140,
+        "views": 177,
+        "reach": 141,
         "likes": 0,
         "comments": 1,
         "shares": 0,
@@ -3744,8 +3744,8 @@
       "media_id": "18121343099037580",
       "permalink": "https://www.instagram.com/reel/Dhn3M0oPtHH/",
       "metrics": {
-        "views": 1364,
-        "reach": 1100,
+        "views": 1368,
+        "reach": 1103,
         "likes": 21,
         "comments": 1,
         "shares": 11,
@@ -3798,8 +3798,8 @@
       "media_id": "18135632992882388",
       "permalink": "https://www.instagram.com/reel/DhpyB1_h6HD/",
       "metrics": {
-        "views": 174,
-        "reach": 144,
+        "views": 179,
+        "reach": 147,
         "likes": 0,
         "comments": 1,
         "shares": 0,
@@ -3852,8 +3852,8 @@
       "media_id": "18100416731174804",
       "permalink": "https://www.instagram.com/reel/DhqeSwZNB3k/",
       "metrics": {
-        "views": 183,
-        "reach": 140,
+        "views": 193,
+        "reach": 148,
         "likes": 2,
         "comments": 1,
         "shares": 1,
@@ -3865,18 +3865,13 @@
   "stats": {
     "account": {
       "username": "nurwissen_official",
-      "followers_count": 1465,
+      "followers_count": 1464,
       "follows_count": 0,
       "media_count": 80,
       "id": "28768435396155579",
-      "at": "2027-01-01T22:12:04.755Z"
+      "at": "2027-01-02T02:53:55.871Z"
     },
     "history": [
-      {
-        "at": "2026-10-30T19:24:53.973Z",
-        "followers": 657,
-        "views_total": 156879
-      },
       {
         "at": "2026-10-30T23:49:33.285Z",
         "followers": 663,
@@ -4871,6 +4866,11 @@
         "at": "2027-01-01T22:12:04.755Z",
         "followers": 1465,
         "views_total": 14304
+      },
+      {
+        "at": "2027-01-02T02:53:55.871Z",
+        "followers": 1464,
+        "views_total": 14325
       }
     ],
     "reels": [
@@ -4879,60 +4879,60 @@
         "permalink": "https://www.instagram.com/reel/DhqeSwZNB3k/",
         "posted": "2027-01-01T18:43:58+0000",
         "caption": "Jemand hat dich hintergangen, und du könntest ihn fertigmach",
-        "views": 183,
-        "reach": 140,
+        "views": 193,
+        "reach": 148,
         "likes": 2,
         "comments": 1,
         "shares": 1,
         "saved": 1,
         "total_interactions": 5,
-        "ig_reels_avg_watch_time": 9460,
-        "ig_reels_video_view_total_time": 1324472
+        "ig_reels_avg_watch_time": 9047,
+        "ig_reels_video_view_total_time": 1339026
       },
       {
         "id": "18135632992882388",
         "permalink": "https://www.instagram.com/reel/DhpyB1_h6HD/",
         "posted": "2027-01-01T12:17:34+0000",
         "caption": "Dein Bruder hat Unrecht, und du weißt es. Trotzdem stellt di",
-        "views": 174,
-        "reach": 144,
+        "views": 179,
+        "reach": 147,
         "likes": 0,
         "comments": 1,
         "shares": 0,
         "saved": 0,
         "total_interactions": 1,
-        "ig_reels_avg_watch_time": 7574,
-        "ig_reels_video_view_total_time": 1083114
+        "ig_reels_avg_watch_time": 7420,
+        "ig_reels_video_view_total_time": 1090819
       },
       {
         "id": "18121343099037580",
         "permalink": "https://www.instagram.com/reel/Dhn3M0oPtHH/",
         "posted": "2026-12-31T18:24:45+0000",
         "caption": "Du schaust jeden Abend auf dein Konto. Genau dieser Mensch s",
-        "views": 1364,
-        "reach": 1100,
+        "views": 1368,
+        "reach": 1103,
         "likes": 21,
         "comments": 1,
         "shares": 11,
         "saved": 9,
         "total_interactions": 42,
-        "ig_reels_avg_watch_time": 11571,
-        "ig_reels_video_view_total_time": 13006261
+        "ig_reels_avg_watch_time": 11534,
+        "ig_reels_video_view_total_time": 13010496
       },
       {
         "id": "18201309898397871",
         "permalink": "https://www.instagram.com/reel/DhnhV6ZxHaV/",
         "posted": "2026-12-31T15:13:06+0000",
         "caption": "Du legst Geld zurück und rührst es nicht an. Dabei geht es u",
-        "views": 176,
-        "reach": 140,
+        "views": 177,
+        "reach": 141,
         "likes": 0,
         "comments": 1,
         "shares": 0,
         "saved": 0,
         "total_interactions": 1,
-        "ig_reels_avg_watch_time": 6602,
-        "ig_reels_video_view_total_time": 917746
+        "ig_reels_avg_watch_time": 6573,
+        "ig_reels_video_view_total_time": 920255
       },
       {
         "id": "18125931419319727",
@@ -4984,15 +4984,15 @@
         "permalink": "https://www.instagram.com/reel/DhiCWrwx_kB/",
         "posted": "2026-12-29T12:06:14+0000",
         "caption": "Du verkaufst etwas und rundest zu deinen Gunsten. Damit begi",
-        "views": 1259,
-        "reach": 1102,
+        "views": 1260,
+        "reach": 1103,
         "likes": 27,
         "comments": 1,
         "shares": 12,
         "saved": 10,
         "total_interactions": 53,
-        "ig_reels_avg_watch_time": 11113,
-        "ig_reels_video_view_total_time": 12135738
+        "ig_reels_avg_watch_time": 11103,
+        "ig_reels_video_view_total_time": 12136443
       },
       {
         "id": "18008049503800564",
@@ -5314,8 +5314,8 @@
   "health": {
     "min_runway": 3,
     "last_post": "2027-01-01T18:43:26.618Z",
-    "last_post_hours": 3,
-    "last_engage": "2027-01-01T22:12:04.755Z",
+    "last_post_hours": 8,
+    "last_engage": "2027-01-02T02:53:55.871Z",
     "last_engage_hours": 0,
     "scripts_total": 81,
     "videos_ready": 0,
