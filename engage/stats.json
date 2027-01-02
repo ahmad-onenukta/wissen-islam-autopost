@@ -1224,6 +1224,11 @@
       "at": "2027-01-02T10:11:35.945Z",
       "followers": 1464,
       "views_total": 14341
+    },
+    {
+      "at": "2027-01-02T17:04:12.403Z",
+      "followers": 1464,
+      "views_total": 14353
     }
   ],
   "account": {
@@ -1232,7 +1237,7 @@
     "follows_count": 0,
     "media_count": 80,
     "id": "28768435396155579",
-    "at": "2027-01-02T10:11:35.945Z"
+    "at": "2027-01-02T17:04:12.403Z"
   },
   "reels": [
     {
@@ -1240,60 +1245,60 @@
       "permalink": "https://www.instagram.com/reel/DhqeSwZNB3k/",
       "posted": "2027-01-01T18:43:58+0000",
       "caption": "Jemand hat dich hintergangen, und du könntest ihn fertigmach",
-      "views": 198,
-      "reach": 151,
+      "views": 201,
+      "reach": 154,
       "likes": 2,
       "comments": 1,
       "shares": 1,
       "saved": 1,
       "total_interactions": 5,
-      "ig_reels_avg_watch_time": 8900,
-      "ig_reels_video_view_total_time": 1352911
+      "ig_reels_avg_watch_time": 8747,
+      "ig_reels_video_view_total_time": 1355795
     },
     {
       "id": "18135632992882388",
       "permalink": "https://www.instagram.com/reel/DhpyB1_h6HD/",
       "posted": "2027-01-01T12:17:34+0000",
       "caption": "Dein Bruder hat Unrecht, und du weißt es. Trotzdem stellt di",
-      "views": 180,
-      "reach": 148,
+      "views": 182,
+      "reach": 150,
       "likes": 0,
       "comments": 1,
       "shares": 0,
       "saved": 0,
       "total_interactions": 1,
-      "ig_reels_avg_watch_time": 7343,
-      "ig_reels_video_view_total_time": 1094216
+      "ig_reels_avg_watch_time": 7267,
+      "ig_reels_video_view_total_time": 1097344
     },
     {
       "id": "18121343099037580",
       "permalink": "https://www.instagram.com/reel/Dhn3M0oPtHH/",
       "posted": "2026-12-31T18:24:45+0000",
       "caption": "Du schaust jeden Abend auf dein Konto. Genau dieser Mensch s",
-      "views": 1368,
-      "reach": 1103,
+      "views": 1369,
+      "reach": 1105,
       "likes": 21,
       "comments": 1,
       "shares": 11,
       "saved": 9,
       "total_interactions": 42,
-      "ig_reels_avg_watch_time": 11528,
-      "ig_reels_video_view_total_time": 13015352
+      "ig_reels_avg_watch_time": 11518,
+      "ig_reels_video_view_total_time": 13016013
     },
     {
       "id": "18201309898397871",
       "permalink": "https://www.instagram.com/reel/DhnhV6ZxHaV/",
       "posted": "2026-12-31T15:13:06+0000",
       "caption": "Du legst Geld zurück und rührst es nicht an. Dabei geht es u",
-      "views": 180,
-      "reach": 143,
+      "views": 181,
+      "reach": 144,
       "likes": 0,
       "comments": 1,
       "shares": 0,
       "saved": 0,
       "total_interactions": 1,
-      "ig_reels_avg_watch_time": 6477,
-      "ig_reels_video_view_total_time": 926298
+      "ig_reels_avg_watch_time": 6439,
+      "ig_reels_video_view_total_time": 927280
     },
     {
       "id": "18125931419319727",
@@ -1330,15 +1335,15 @@
       "permalink": "https://www.instagram.com/reel/DhiuWsYRrCF/",
       "posted": "2026-12-29T18:30:56+0000",
       "caption": "In der Familie verwaltet jemand das Geld eines Kindes. Dafür",
-      "views": 201,
-      "reach": 153,
+      "views": 202,
+      "reach": 154,
       "likes": 2,
       "comments": 1,
       "shares": 0,
       "saved": 0,
       "total_interactions": 3,
-      "ig_reels_avg_watch_time": 6523,
-      "ig_reels_video_view_total_time": 998099
+      "ig_reels_avg_watch_time": 6500,
+      "ig_reels_video_view_total_time": 1001014
     },
     {
       "id": "18109283267565400",
@@ -1360,15 +1365,15 @@
       "permalink": "https://www.instagram.com/reel/DhgdLaHB2z-/",
       "posted": "2026-12-28T21:22:11+0000",
       "caption": "Du leihst dir Geld und gibst etwas als Pfand. Die Rollen sin",
-      "views": 230,
-      "reach": 188,
+      "views": 231,
+      "reach": 189,
       "likes": 4,
       "comments": 1,
       "shares": 2,
       "saved": 0,
       "total_interactions": 7,
-      "ig_reels_avg_watch_time": 6124,
-      "ig_reels_video_view_total_time": 1157567
+      "ig_reels_avg_watch_time": 6099,
+      "ig_reels_video_view_total_time": 1158963
     },
     {
       "id": "18091872446687439",
@@ -1405,15 +1410,15 @@
       "permalink": "https://www.instagram.com/reel/DhVcwGFvH4_/",
       "posted": "2026-12-24T14:46:48+0000",
       "caption": "Jemand fragt dich, wie dein Jahr war. Du zählst auf, und es ",
-      "views": 211,
-      "reach": 154,
+      "views": 212,
+      "reach": 155,
       "likes": 0,
       "comments": 1,
       "shares": 0,
       "saved": 0,
       "total_interactions": 1,
-      "ig_reels_avg_watch_time": 4376,
-      "ig_reels_video_view_total_time": 682676
+      "ig_reels_avg_watch_time": 4350,
+      "ig_reels_video_view_total_time": 683032
     },
     {
       "id": "17928259218451698",
@@ -1540,15 +1545,15 @@
       "permalink": "https://www.instagram.com/reel/DhI7SOqPH1D/",
       "posted": "2026-12-19T18:03:09+0000",
       "caption": "Jemand fragt dich, ob du ihm Geld leihst. Der Koran nennt da",
-      "views": 212,
-      "reach": 170,
+      "views": 213,
+      "reach": 171,
       "likes": 2,
       "comments": 1,
       "shares": 0,
       "saved": 2,
       "total_interactions": 5,
-      "ig_reels_avg_watch_time": 7188,
-      "ig_reels_video_view_total_time": 1200538
+      "ig_reels_avg_watch_time": 7151,
+      "ig_reels_video_view_total_time": 1201404
     },
     {
       "id": "17982932526157243",
@@ -1570,15 +1575,15 @@
       "permalink": "https://www.instagram.com/reel/DhIZIGpOanA/",
       "posted": "2026-12-19T13:04:50+0000",
       "caption": "Über dich wird geredet, wenn du nicht dabei bist. Der Koran ",
-      "views": 320,
-      "reach": 245,
+      "views": 321,
+      "reach": 246,
       "likes": 7,
       "comments": 1,
       "shares": 1,
       "saved": 3,
       "total_interactions": 12,
-      "ig_reels_avg_watch_time": 9768,
-      "ig_reels_video_view_total_time": 2481151
+      "ig_reels_avg_watch_time": 9922,
+      "ig_reels_video_view_total_time": 2530333
     },
     {
       "id": "18110876663456885",
@@ -1612,11 +1617,11 @@
     }
   ],
   "konto_tag": {
-    "reach": 697,
-    "profile_views": 1,
-    "accounts_engaged": 27,
-    "total_interactions": 49,
-    "at": "2027-01-02T10:11:35.945Z"
+    "reach": 772,
+    "profile_views": 2,
+    "accounts_engaged": 28,
+    "total_interactions": 50,
+    "at": "2027-01-02T17:04:12.403Z"
   },
   "trichter": [
     {
@@ -2402,6 +2407,14 @@
       "profile_views": 1,
       "accounts_engaged": 27,
       "total_interactions": 49
+    },
+    {
+      "at": "2027-01-02T17:04:12.403Z",
+      "followers": 1464,
+      "reach": 772,
+      "profile_views": 2,
+      "accounts_engaged": 28,
+      "total_interactions": 50
     }
   ]
 }
